@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Test av OCR-priskobling med tekstlinjer og koordinater. Endrer ingen produksjonsfiler."""
 import re
+from pathlib import Path
 import subprocess
 import requests
 from collections import defaultdict
