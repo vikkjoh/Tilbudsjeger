@@ -1,0 +1,31 @@
+name: Skann alle kundeavissider
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scan-catalogs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Hent koden fra GitHub
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer Python-avhengigheter
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Installer Tesseract OCR med norsk språk
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-nor
+
+      - name: Skann alle kundeavissider
+        run: python skann_alle_kundeavissider.py
