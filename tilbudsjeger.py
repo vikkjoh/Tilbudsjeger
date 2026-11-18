@@ -83,42 +83,100 @@ def fetch_offers():
                 f"Uventet svarformat fra tilbudskilden for {store}."
             )
 
-        # Midlertidig tekstfeilsøking: undersøk om førpris finnes i andre
-        # tekstfelt enn description. Eksempler velges automatisk fra tilbudene.
+        # Midlertidig feilsøking: skriv ut bilde-/kundeavisfelter for
+        # sjokoladetilbudet (hvis det finnes) og de to første tilbudene.
         debug_candidates = [
             item for item in payload
-            if any(term in str(item.get("heading", "")).lower()
-                   for term in ("sjokolade", "storplate"))
-        ][:3]
+            if "sjokolade" in str(item.get("heading", "")).lower()
+            or "storplate" in str(item.get("heading", "")).lower()
+        ][:2]
         debug_candidates += [
-            item for item in payload[:3] if item not in debug_candidates
+            item for item in payload[:2] if item not in debug_candidates
         ]
 
-        def find_text_fields(value, path=""):
+        def find_media_fields(value, path=""):
             found = []
+            interesting = (
+                "image", "catalog", "page", "url", "media",
+                "flyer", "campaign", "picture", "asset"
+            )
             if isinstance(value, dict):
                 for field, child in value.items():
                     child_path = f"{path}.{field}" if path else field
-                    if isinstance(child, str):
+                    if any(word in field.lower() for word in interesting):
                         found.append((child_path, child))
-                    else:
-                        found.extend(find_text_fields(child, child_path))
+                    found.extend(find_media_fields(child, child_path))
             elif isinstance(value, list):
                 for index, child in enumerate(value[:10]):
-                    found.extend(find_text_fields(child, f"{path}[{index}]"))
+                    found.extend(find_media_fields(child, f"{path}[{index}]"))
             return found
 
+        # Undersøk også katalog-endepunktet én gang per butikk.
+        # Vi skriver bare ut strukturen, ikke hele kataloginnholdet.
+        catalog_sample = next(
+            (item for item in debug_candidates if item.get("catalog_url")),
+            None,
+        )
+        if catalog_sample:
+            catalog_url = catalog_sample.get("catalog_url")
+            print(f"DEBUG CATALOG URL [{store}]: {catalog_url}")
+            try:
+                catalog_data = get_json(catalog_url)
+                if isinstance(catalog_data, dict):
+                    print("DEBUG CATALOG TOP KEYS:", list(catalog_data.keys()))
+                    for key_name, value in catalog_data.items():
+                        if isinstance(value, list):
+                            print(
+                                f"DEBUG CATALOG {key_name}: list length "
+                                f"{len(value)}"
+                            )
+                            if value and isinstance(value[0], dict):
+                                print(
+                                    f"DEBUG CATALOG {key_name}[0] KEYS:",
+                                    list(value[0].keys())
+                                )
+                                print(
+                                    f"DEBUG CATALOG {key_name}[0] SAMPLE:",
+                                    json.dumps(value[0], ensure_ascii=False)[:1200]
+                                )
+                        elif isinstance(value, dict):
+                            print(
+                                f"DEBUG CATALOG {key_name} KEYS:",
+                                list(value.keys())
+                            )
+                        else:
+                            print(
+                                f"DEBUG CATALOG {key_name}:",
+                                str(value)[:300]
+                            )
+                elif isinstance(catalog_data, list):
+                    print("DEBUG CATALOG: list length", len(catalog_data))
+                    if catalog_data and isinstance(catalog_data[0], dict):
+                        print(
+                            "DEBUG CATALOG [0] KEYS:",
+                            list(catalog_data[0].keys())
+                        )
+                        print(
+                            "DEBUG CATALOG [0] SAMPLE:",
+                            json.dumps(catalog_data[0], ensure_ascii=False)[:1200]
+                        )
+                else:
+                    print("DEBUG CATALOG TYPE:", type(catalog_data).__name__)
+            except Exception as exc:
+                print("DEBUG CATALOG ERROR:", repr(exc))
+
         for sample in debug_candidates:
-            print("\\nDEBUG TEXT OFFER:", sample.get("heading", "Ukjent"))
-            print("DEBUG DESCRIPTION:", repr(sample.get("description")))
-            for field_path, field_value in find_text_fields(sample):
-                if field_path == "description":
-                    continue
-                print(
-                    "DEBUG TEXT FIELD:",
-                    field_path,
-                    repr(field_value[:1000])
-                )
+            print(f"DEBUG MEDIA [{store}] {sample.get('heading', 'Ukjent')}")
+            fields = find_media_fields(sample)
+            if fields:
+                for field_path, field_value in fields:
+                    print(
+                        "DEBUG FIELD:",
+                        field_path,
+                        json.dumps(field_value, ensure_ascii=False)[:1500]
+                    )
+            else:
+                print("DEBUG MEDIA: Ingen relevante bildefelt funnet.")
 
         for raw in payload:
             pricing = raw.get("pricing") or {}
