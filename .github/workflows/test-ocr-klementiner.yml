@@ -1,0 +1,27 @@
+name: Test OCR klementiner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hent kode
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer Tesseract og norsk språk
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-nor
+
+      - name: Installer Python-pakker
+        run: pip install requests pillow
+
+      - name: Kjør klementintest
+        run: python test_ocr_klementiner.py
