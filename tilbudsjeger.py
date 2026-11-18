@@ -123,6 +123,39 @@ def fetch_offers():
             print(f"DEBUG CATALOG URL [{store}]: {catalog_url}")
             try:
                 catalog_data = get_json(catalog_url)
+
+                # Tjek har også et eget katalogside-endepunkt:
+                # /v2/catalogs/{catalog_id}/pages
+                catalog_id = catalog_sample.get("catalog_id")
+                if catalog_id:
+                    pages_url = (
+                        f"https://squid-api.tjek.com/v2/catalogs/"
+                        f"{catalog_id}/pages"
+                    )
+                    print(f"DEBUG CATALOG PAGES URL [{store}]: {pages_url}")
+                    try:
+                        pages_data = get_json(pages_url)
+                        print(
+                            "DEBUG CATALOG PAGES RESPONSE TYPE:",
+                            type(pages_data).__name__
+                        )
+                        if isinstance(pages_data, dict):
+                            print(
+                                "DEBUG CATALOG PAGES KEYS:",
+                                list(pages_data.keys())
+                            )
+                        print(
+                            "DEBUG CATALOG PAGES SAMPLE:",
+                            json.dumps(
+                                pages_data, ensure_ascii=False
+                            )[:5000]
+                        )
+                    except Exception as pages_exc:
+                        print(
+                            "DEBUG CATALOG PAGES ERROR:",
+                            repr(pages_exc)
+                        )
+
                 if isinstance(catalog_data, dict):
                     print("DEBUG CATALOG TOP KEYS:", list(catalog_data.keys()))
                     for key_name, value in catalog_data.items():
