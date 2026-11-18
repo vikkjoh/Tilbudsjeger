@@ -6,6 +6,7 @@ unexpected responses rather than emailing an empty or misleading digest.
 """
 import os
 import re
+import json
 import sqlite3
 import smtplib
 import time
@@ -81,6 +82,47 @@ def fetch_offers():
             raise RuntimeError(
                 f"Uventet svarformat fra tilbudskilden for {store}."
             )
+
+        # Midlertidig feilsøking: skriv ut bilde-/kundeavisfelter for
+        # sjokoladetilbudet (hvis det finnes) og de to første tilbudene.
+        debug_candidates = [
+            item for item in payload
+            if "sjokolade" in str(item.get("heading", "")).lower()
+            or "storplate" in str(item.get("heading", "")).lower()
+        ][:2]
+        debug_candidates += [
+            item for item in payload[:2] if item not in debug_candidates
+        ]
+
+        def find_media_fields(value, path=""):
+            found = []
+            interesting = (
+                "image", "catalog", "page", "url", "media",
+                "flyer", "campaign", "picture", "asset"
+            )
+            if isinstance(value, dict):
+                for field, child in value.items():
+                    child_path = f"{path}.{field}" if path else field
+                    if any(word in field.lower() for word in interesting):
+                        found.append((child_path, child))
+                    found.extend(find_media_fields(child, child_path))
+            elif isinstance(value, list):
+                for index, child in enumerate(value[:10]):
+                    found.extend(find_media_fields(child, f"{path}[{index}]"))
+            return found
+
+        for sample in debug_candidates:
+            print(f"DEBUG MEDIA [{store}] {sample.get('heading', 'Ukjent')}")
+            fields = find_media_fields(sample)
+            if fields:
+                for field_path, field_value in fields:
+                    print(
+                        "DEBUG FIELD:",
+                        field_path,
+                        json.dumps(field_value, ensure_ascii=False)[:1500]
+                    )
+            else:
+                print("DEBUG MEDIA: Ingen relevante bildefelt funnet.")
 
         for raw in payload:
             pricing = raw.get("pricing") or {}
