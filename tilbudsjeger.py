@@ -36,14 +36,16 @@ def fetch_offers():
         if not isinstance(payload, list):
             raise RuntimeError(f"Uventet svarformat fra tilbudskilden for {store}.")
         for raw in payload:
-            pricing = raw.get("pricing") or {}pricing = raw.get("pricing") or {}
-if "sjokolade" in str(raw).lower():
-    print("DEBUG SJOKOLADE:", raw)
+                    for raw in payload:
+            pricing = raw.get("pricing") or {}
 
-price = pricing.get("price")
+            if "sjokolade" in str(raw).lower():
+                print("DEBUG SJOKOLADE:", raw)
+
             price = pricing.get("price")
             if price is None:
                 continue
+
             price = float(price)
             pre = pricing.get("pre_price")
             pre = float(pre) if pre is not None else None
