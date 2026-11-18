@@ -83,46 +83,42 @@ def fetch_offers():
                 f"Uventet svarformat fra tilbudskilden for {store}."
             )
 
-        # Midlertidig feilsøking: skriv ut bilde-/kundeavisfelter for
-        # sjokoladetilbudet (hvis det finnes) og de to første tilbudene.
+        # Midlertidig tekstfeilsøking: undersøk om førpris finnes i andre
+        # tekstfelt enn description. Eksempler velges automatisk fra tilbudene.
         debug_candidates = [
             item for item in payload
-            if "sjokolade" in str(item.get("heading", "")).lower()
-            or "storplate" in str(item.get("heading", "")).lower()
-        ][:2]
+            if any(term in str(item.get("heading", "")).lower()
+                   for term in ("sjokolade", "storplate"))
+        ][:3]
         debug_candidates += [
-            item for item in payload[:2] if item not in debug_candidates
+            item for item in payload[:3] if item not in debug_candidates
         ]
 
-        def find_media_fields(value, path=""):
+        def find_text_fields(value, path=""):
             found = []
-            interesting = (
-                "image", "catalog", "page", "url", "media",
-                "flyer", "campaign", "picture", "asset"
-            )
             if isinstance(value, dict):
                 for field, child in value.items():
                     child_path = f"{path}.{field}" if path else field
-                    if any(word in field.lower() for word in interesting):
+                    if isinstance(child, str):
                         found.append((child_path, child))
-                    found.extend(find_media_fields(child, child_path))
+                    else:
+                        found.extend(find_text_fields(child, child_path))
             elif isinstance(value, list):
                 for index, child in enumerate(value[:10]):
-                    found.extend(find_media_fields(child, f"{path}[{index}]"))
+                    found.extend(find_text_fields(child, f"{path}[{index}]"))
             return found
 
         for sample in debug_candidates:
-            print(f"DEBUG MEDIA [{store}] {sample.get('heading', 'Ukjent')}")
-            fields = find_media_fields(sample)
-            if fields:
-                for field_path, field_value in fields:
-                    print(
-                        "DEBUG FIELD:",
-                        field_path,
-                        json.dumps(field_value, ensure_ascii=False)[:1500]
-                    )
-            else:
-                print("DEBUG MEDIA: Ingen relevante bildefelt funnet.")
+            print("\\nDEBUG TEXT OFFER:", sample.get("heading", "Ukjent"))
+            print("DEBUG DESCRIPTION:", repr(sample.get("description")))
+            for field_path, field_value in find_text_fields(sample):
+                if field_path == "description":
+                    continue
+                print(
+                    "DEBUG TEXT FIELD:",
+                    field_path,
+                    repr(field_value[:1000])
+                )
 
         for raw in payload:
             pricing = raw.get("pricing") or {}
