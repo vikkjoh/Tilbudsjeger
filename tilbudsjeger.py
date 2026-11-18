@@ -7,6 +7,7 @@ unexpected responses rather than emailing an empty or misleading digest.
 import os
 import re
 import json
+from urllib.parse import urlparse, parse_qs, urlencode, urlunparse
 import sqlite3
 import smtplib
 import time
@@ -172,6 +173,33 @@ def fetch_offers():
 
         for sample in debug_candidates:
             print(f"DEBUG MEDIA [{store}] {sample.get('heading', 'Ukjent')}")
+            # Test om produktbildets underliggende sidebilde kan hentes uten
+            # utsnitt-koordinatene. Dette er kun diagnostikk.
+            image_data = sample.get("images") or {}
+            zoom_url = image_data.get("zoom")
+            if zoom_url:
+                parsed = urlparse(zoom_url)
+                params = parse_qs(parsed.query)
+                source_asset = params.get("u", [None])[0]
+                if source_asset:
+                    full_params = {"u": source_asset, "w": "1400"}
+                    candidate_url = urlunparse((
+                        parsed.scheme, parsed.netloc, parsed.path, "",
+                        urlencode(full_params), ""
+                    ))
+                    print("DEBUG FULLPAGE CANDIDATE:", candidate_url)
+                    try:
+                        image_response = requests.get(
+                            candidate_url, headers=HEADERS, timeout=20
+                        )
+                        print(
+                            "DEBUG FULLPAGE RESPONSE:",
+                            image_response.status_code,
+                            image_response.headers.get("Content-Type"),
+                            len(image_response.content),
+                        )
+                    except requests.RequestException as exc:
+                        print("DEBUG FULLPAGE ERROR:", repr(exc))
             fields = find_media_fields(sample)
             if fields:
                 for field_path, field_value in fields:
