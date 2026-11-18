@@ -1,0 +1,25 @@
+name: Test Gemini finner kundeavisene selv
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-gemini-web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Hent repo
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer avhengigheter
+        run: python -m pip install --upgrade requests
+
+      - name: Test Gemini Search og URL Context
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python test_gemini_web.py
