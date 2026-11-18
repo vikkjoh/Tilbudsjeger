@@ -82,7 +82,7 @@ def rank_offers(offers, conn):
         avg, count = old
         hist = max(0.0, (avg-item["price"])/avg*100) if count >= 3 and avg else 0.0
         item["score"] = round(max(item["discount_pct"], hist), 1)
-        conn.execute("INSERT INTO price_history VALUES (?, ?, ?, ?)",
+        conn.execute("INSERT OR IGNORE INTO price_history VALUES (?, ?, ?, ?)",,
                      (key(item["name"]), item["store"], now, item["price"]))
     conn.commit()
     return sorted(offers, key=lambda x: (x["score"], x["discount_pct"]), reverse=True)
