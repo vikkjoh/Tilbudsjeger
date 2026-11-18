@@ -144,6 +144,11 @@ def fetch_offers():
                                 f"DEBUG CATALOG {key_name} KEYS:",
                                 list(value.keys())
                             )
+                            if key_name in ("pages", "images"):
+                                print(
+                                    f"DEBUG CATALOG {key_name} VALUES:",
+                                    json.dumps(value, ensure_ascii=False)[:5000]
+                                )
                         else:
                             print(
                                 f"DEBUG CATALOG {key_name}:",
