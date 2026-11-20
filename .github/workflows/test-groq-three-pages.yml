@@ -1,0 +1,33 @@
+name: Groq systematisk test – Extra 16 og 26, REMA 4
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-groq-three-pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Hent repo
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer avhengigheter
+        run: python -m pip install --upgrade requests
+
+      - name: Kjør test på tre utvalgte sider
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python test_groq_three_pages.py
+
+      - name: Last opp testrapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: groq-three-page-validation-report
+          path: groq_three_page_validation_report.json
+          if-no-files-found: warn
