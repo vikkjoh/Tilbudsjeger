@@ -1,0 +1,35 @@
+name: REMA side 4 – kontroll av kremfløte
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install requests pillow
+
+      - name: Verify cream offer on page 4
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python test_groq_rema_page4_kremflote.py
+
+      - name: Upload verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rema-page4-kremflote-verification
+          path: groq_rema_page4_kremflote_verification.json
+          if-no-files-found: ignore
