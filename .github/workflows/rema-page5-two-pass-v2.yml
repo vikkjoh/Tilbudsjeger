@@ -1,0 +1,35 @@
+name: REMA page 5 – two-pass retest v2
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install requests pillow
+
+      - name: Run REMA page 5 two-pass test v2
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python test_groq_rema_page5_two_pass_v2.py
+
+      - name: Upload test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rema-page5-two-pass-v2-report
+          path: groq_rema_page5_two_pass_v2_report.json
+          if-no-files-found: ignore
