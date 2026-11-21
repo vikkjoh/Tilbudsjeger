@@ -3,6 +3,8 @@
 import os
 import json
 import base64
+import time
+import re
 import requests
 from io import BytesIO
 from PIL import Image
@@ -77,6 +79,25 @@ def call_groq(key, prompt, image_bytes, mime="image/webp", max_tokens=1800):
         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
         json=payload, timeout=TIMEOUT,
     )
+    # Groq free-tier output-token limits can reject the second call if the
+    # first call has consumed most of the per-minute allowance. Retry 429s
+    # after the wait suggested in the error message.
+    for attempt in range(4):
+        if r.ok:
+            break
+        if r.status_code == 429 and attempt < 3:
+            message = r.text
+            match = re.search(r"try again in ([0-9.]+)s", message, re.IGNORECASE)
+            wait_seconds = float(match.group(1)) + 3 if match else 35
+            print(f"Groq rate limit (429). Venter {wait_seconds:.1f} sekunder før nytt forsøk...")
+            time.sleep(wait_seconds)
+            r = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                json=payload, timeout=TIMEOUT,
+            )
+            continue
+        raise RuntimeError(f"Groq HTTP {r.status_code}: {r.text[:1600]}")
     if not r.ok:
         raise RuntimeError(f"Groq HTTP {r.status_code}: {r.text[:1600]}")
     body = r.json()
@@ -114,11 +135,11 @@ def main():
     first_prompt = EXTRACTION_PROMPT + f"\nButikk: {STORE}. Side: {PAGE_NO}."
     extraction, usage1 = call_groq(key, first_prompt, raw_image,
                                   image_response.headers.get("Content-Type", "image/webp").split(";")[0], 1800)
-    verification, usage2 = call_groq(key, VERIFY_PROMPT, crop_bytes, "image/jpeg", 500)
+    verification, usage2 = call_groq(key, VERIFY_PROMPT, crop_bytes, "image/jpeg", 250)
 
     report = {
         "store": STORE, "catalog_id": CATALOG_ID, "page": PAGE_NO,
-        "model": MODEL, "prompt_version": "rema-page5-two-pass-crop-v1",
+        "model": MODEL, "prompt_version": "rema-page5-two-pass-crop-v2-retry",
         "image_dimensions": {"width": w, "height": h},
         "extraction": extraction,
         "pepperkakedeig_crop_verification": verification,
