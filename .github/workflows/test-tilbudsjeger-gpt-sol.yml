@@ -1,0 +1,45 @@
+name: Test Tilbudsjeger – GPT-6.2 Sol
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install requests
+      - name: Run GPT-6.2 Sol candidate in dry-run mode
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          DRY_RUN: "true"
+          OPENAI_PAUSE_SECONDS: "2"
+          OPENAI_MAX_PAGES_PER_RUN: "2"
+        run: python tilbudsjeger_gpt_sol_candidate.py
+      - name: Upload GPT-6.2 Sol audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tilbudsjeger-gpt-sol-audit
+          path: gpt_sol_before_price_audit.json
+          if-no-files-found: ignore
+      - name: Save progress checkpoint
+        if: always()
+        run: |
+          if [ -f gpt_sol_before_price_checkpoint.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add gpt_sol_before_price_checkpoint.json
+            git diff --cached --quiet || git commit -m "Save GPT-6.2 Sol flyer analysis progress"
+            git push
+          fi
