@@ -90,7 +90,7 @@ def main():
     context = [{"name":x.get("heading"),"price":(x.get("pricing") or {}).get("price"),"description":x.get("description"),"page":x.get("catalog_page")} for x in offers if x.get("catalog_id")==catalog_id and str(x.get("catalog_page"))==str(TARGET_PAGE)]
     first, usage1 = ask(key, EXTRACT_PROMPT + f"\nButikk: Extra. Katalog: {catalog_id}. Side: {TARGET_PAGE}.\nAPI-treff (kun støtte, ikke avgrensning):\n" + json.dumps(context,ensure_ascii=False), img.content, mime)
     time.sleep(PAUSE)
-    second, usage2 = ask(key, VERIFY_PROMPT.format(first_json=json.dumps(first,ensure_ascii=False)), img.content, mime)
+    second, usage2 = ask(key, VERIFY_PROMPT.replace("{first_json}", json.dumps(first,ensure_ascii=False)), img.content, mime)
     report = {"model":MODEL,"store":STORE,"catalog_id":catalog_id,"page":TARGET_PAGE,"image_bytes":len(img.content),"api_offer_count_on_page":len(context),"api_offers_on_page":context,"first_pass":first,"verification_pass":second,"token_usage":{"first":usage1,"second":usage2}}
     with open(OUT,"w",encoding="utf-8") as f: json.dump(report,f,ensure_ascii=False,indent=2)
     print(json.dumps(report,ensure_ascii=False,indent=2))
