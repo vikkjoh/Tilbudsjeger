@@ -1,0 +1,40 @@
+name: Test Tilbudsjeger – full side GPT v2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analyze-one-page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requests
+        run: python -m pip install --disable-pip-version-check requests
+
+      - name: Analyze full Extra page 1
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gpt-6.2-sol
+          OPENAI_TEST_PAGE: "1"
+          OPENAI_TEST_CATALOG: 5wNnOfE9
+          OPENAI_PAUSE_SECONDS: "3"
+        run: python tilbudsjeger_fullside_gpt_test_v2.py
+
+      - name: Upload full-page audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tilbudsjeger-fullside-gpt-audit-v2
+          path: gpt_sol_fullpage_audit_v2.json
+          if-no-files-found: warn
