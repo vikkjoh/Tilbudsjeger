@@ -1,0 +1,47 @@
+name: Test API-paginering komplett
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_api_pages:
+        description: "Maks antall API-batcher per butikk (100 tilbud per batch)"
+        required: true
+        default: "10"
+      request_pause_seconds:
+        description: "Pause mellom forespørsler (sekunder)"
+        required: true
+        default: "1.0"
+
+permissions:
+  contents: read
+
+jobs:
+  pagination-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Hent repository
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer avhengigheter
+        run: python -m pip install --upgrade requests
+
+      - name: Kjør isolert pagineringsaudit
+        env:
+          MAX_API_PAGES: ${{ inputs.max_api_pages }}
+          REQUEST_PAUSE_SECONDS: ${{ inputs.request_pause_seconds }}
+          OUTPUT_FILE: api_paginated_audit.json
+        run: python test_api_paginering_full.py
+
+      - name: Last opp rapport
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-paginated-audit
+          path: api_paginated_audit.json
+          if-no-files-found: error
+          retention-days: 14
