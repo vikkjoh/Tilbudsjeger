@@ -1,0 +1,47 @@
+name: Tilbudsjeger – ny produksjonsversjon 25.11.2026
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 06:00 norsk vintertid. GitHub Actions bruker UTC; om sommeren blir dette 07:00.
+    - cron: "0 5 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tilbudsjeger-produksjon-clean
+  cancel-in-progress: false
+
+jobs:
+  send-daily-offers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Hent repository
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer avhengighet
+        run: python -m pip install --disable-pip-version-check requests
+
+      # Bevarer prishistorikken mellom kjøringer uten å endre filer i GitHub-repoet.
+      - name: Gjenopprett prishistorikk
+        uses: actions/cache@v4
+        with:
+          path: offers.sqlite3
+          key: tilbudsjeger-price-history-${{ github.run_id }}
+          restore-keys: |
+            tilbudsjeger-price-history-
+
+      - name: Hent tilbud og send e-post
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python tilbudsjeger_clean_20261125.py
