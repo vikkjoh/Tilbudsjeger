@@ -1,0 +1,29 @@
+name: Tilbudsjeger – sikker live-test uten e-post 25.11.2026
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live-dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Hent repository
+        uses: actions/checkout@v4
+
+      - name: Sett opp Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer avhengighet
+        run: python -m pip install requests
+
+      - name: Hent tilbud i sikker testmodus
+        env:
+          DRY_RUN: 'true'
+          DB_PATH: /tmp/tilbudsjeger_live_test_20261125.sqlite3
+        run: python tilbudsjeger_clean_20261125.py
