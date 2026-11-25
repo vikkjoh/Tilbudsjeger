@@ -1,0 +1,29 @@
+name: Test Extra catalogue comparison (no tokens)
+on:
+  workflow_dispatch:
+    inputs:
+      pause_seconds:
+        description: Pause between API requests
+        required: true
+        default: '0.5'
+        type: string
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependency
+        run: pip install -r requirements.txt
+      - name: Compare catalogues (read-only)
+        run: python test_extra_catalog_compare.py --pause "${{ inputs.pause_seconds }}" --output extra_catalog_comparison.json
+      - name: Upload audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: extra-catalog-comparison-audit
+          path: extra_catalog_comparison.json
+          if-no-files-found: error
