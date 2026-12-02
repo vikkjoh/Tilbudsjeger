@@ -1,0 +1,20 @@
+name: Test categories 20261202
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  categories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python test_categories_20261202.py candidate_fixture_20261202.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: category-report-20261202
+          path: |
+            category_report_20261202.json
+            category_preview_20261202.md
