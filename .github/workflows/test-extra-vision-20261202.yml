@@ -1,0 +1,29 @@
+name: Test Extra vision 20261202
+on:
+  workflow_dispatch:
+    inputs:
+      catalog_id:
+        description: 'Optional catalog ID (default: most API offers)'
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  vision:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - run: python test_extra_vision_20261202.py
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          CATALOG_ID: ${{ inputs.catalog_id }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: extra-vision-report-20261202
+          path: extra_vision_report_20261202.json
