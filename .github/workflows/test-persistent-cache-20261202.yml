@@ -1,0 +1,23 @@
+name: Test persistent vision cache 20261202
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: persistent-vision-cache-test-20261202
+  cancel-in-progress: false
+jobs:
+  persistence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .vision-cache-persistence-test
+          key: vision-persistence-test-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            vision-persistence-test-v1-${{ runner.os }}-
+      - run: python test_persistent_cache_20261202.py
