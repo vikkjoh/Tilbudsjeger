@@ -1,0 +1,18 @@
+name: Test legacy history 20261202
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python test_legacy_history_20261202.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: legacy-history-report-20261202
+          path: legacy_history_report_20261202.json
