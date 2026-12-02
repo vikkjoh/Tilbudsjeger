@@ -1,0 +1,27 @@
+name: Test Database V1 kandidatimport
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  database-import-v1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test skjema og kandidatimport
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python -m unittest -v test_database_v1 test_database_import_v1
+      - name: Verifiser gjentatt import i en midlertidig database
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python tilbudsjeger_database_import_v1.py candidate_fixture_20261202.json
