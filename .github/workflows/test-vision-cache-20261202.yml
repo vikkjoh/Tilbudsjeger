@@ -1,0 +1,14 @@
+name: Test vision cache 20261202
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cache-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python test_vision_cache_20261202.py
