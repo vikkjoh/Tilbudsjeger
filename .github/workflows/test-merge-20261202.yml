@@ -1,0 +1,17 @@
+name: Test merge 20261202
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python test_merge_20261202.py candidate_fixture_20261202.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merge-report-20261202
+          path: merge_report_20261202.json
