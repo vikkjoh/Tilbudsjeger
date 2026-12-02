@@ -1,0 +1,36 @@
+name: Tilbudsjeger kandidat 20261202
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tilbudsjeger-kandidat-20261202
+  cancel-in-progress: false
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - uses: actions/cache/restore@v4
+        with:
+          path: .vision-candidate-cache
+          key: vision-candidate-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: vision-candidate-v1-${{ runner.os }}-
+      - run: python tilbudsjeger_kandidat_20261202.py
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .vision-candidate-cache
+          key: vision-candidate-v1-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tilbudsjeger-candidate-report
+          path: candidate_report.json
