@@ -1,0 +1,39 @@
+name: Test Tilbudsjeger-eksport til mobilen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-mobil-eksport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Gjenskap de publiserte tilbudene for uke 49
+        run: |
+          python tilbudsjeger_mobil_export_v1.py candidate_fixture_20261202.json \
+            "${RUNNER_TEMP}/offers.json" --review dublettkontroll_20261203.json \
+            --dato 2026-12-03 --evidence mobil_kildekontroll_20261203.json
+          python - "${RUNNER_TEMP}/offers.json" <<'PY'
+          import hashlib
+          import json
+          import sys
+          from pathlib import Path
+
+          document = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          canonical = json.dumps(document, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+          expected = "6c7254064d7ce5b125b4fa0cd78d9acb5f7a31a3f5c3637bbe9805de9af10d0b"
+          if hashlib.sha256(canonical.encode("utf-8")).hexdigest() != expected:
+              raise SystemExit("Eksporten avviker fra de 64 publiserte tilbudene.")
+          print("MOBILEKSPORT_OK 64")
+          PY

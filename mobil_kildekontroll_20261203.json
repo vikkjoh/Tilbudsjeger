@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "fixture_sha256": "c6a7fa366bcfdc6b843f9ec99054b8cdc5cc46e069fa509903c022ed398a1068",
+  "fixture_canonical_sha256": "5d5e3a6cdef71c26618b19aa6707b6b30662dd373871b88611d4d6df105a6138",
+  "preview_row_sha256": "5e6b1c1a3fc1179e99000cebd58d456360a897a3a7c00ce8d8dd543936bd2dff",
+  "scope": "fixture-only:coverage-unverified",
+  "included_row_ids": [
+    "ac932f13f6f8a8ddc7d3524117ee4e31553a3b38f362d33eb773bd154fe69204",
+    "fc961c47666a736e6600ad4fa810b350db987773353d3da9153fec20ac99822f",
+    "9fb4858f4ff77ba39181577f6d34cedfe6654f661e25bc622809aac3721736d3",
+    "ef3ac075259e5659d3b95fbb70454a1957ebbaa72f7f0caa69f3809dacec97a3",
+    "29aca9dc57e2f1ec7fd1e0fdc200fdf6426c51b19589bb07c544cb9e3a4e38de",
+    "09b5493f0f1d078e0eef1f489a5ce0601a94f43e960cd2c3686a3d4fe6bd9724",
+    "0b5dfa7b2fd551148a9bba602e2f42ca19e22140ca17964dc5ac959fd88dab1e",
+    "04cd4e84359c4f20b89a5117f7f1e3827f92c32a3f26d44cdddeba3f7add28be",
+    "9f096d9433e8b891c6dfd5c5d74e6ae192beb55f50d1e4e3d4149a96660c45e2",
+    "4069dc4d200fd58ad47e50de10198e203cdf25e4b095cf4834465e2193f9c638",
+    "015f26dafdf6a7b955e9d6b1f07ac4297445490770e5363b6056a9956804a157",
+    "b464e4d0c1843ee4ae5c3cb7f69b2b3112139ecc0ee595e8b59573e78d1ad2be",
+    "c1d20c1d689c4fbb1536d7d30266d0ec502bd39063e3ed2d56cf323d9155fee0",
+    "7c10c868bdfdd3af820f33adf5196394e0b6cc331defc59268a8fb682bad1766",
+    "c5e97f189eb94aa77b917711e1e46071f9a4fa68c7f1d8825723c36548a61715",
+    "0d45ef2dd6ec7590633278b26017806947f6c5946f371daf3edf39dd9b55fd24",
+    "3fd34bd57d38f860a8e9c391321a13b74cb67a43c58d89dc7f07dd94cd5c6d9a",
+    "58aaf0e50d7a5c2b7a3f77fa7af862517a6008242771198e1434673505cd39b6",
+    "65b685f321af1d1a9c2f690a8fca3fabf83e1e296756e4b674fb59088fb8e9ee",
+    "ec454e8013fe9ceb6ff5756cd06858f799ca4f17198d4dc1ee41492ac3ef4307",
+    "796a8466e56830bdc25b1356380873ca539296a7db3d5ef3d7a1afc52e187085",
+    "0f851e482ee9bdfa3186390ae89d4f7448836993c85d657f579400b04613f4d1",
+    "49404cb07644d98eda8c4c5b2f24a6f30d1fcdc227303470d8c28fdea4933163",
+    "2fade4cea973497bc976044132830e95649c5af9d7f0854219458f2312749ad9",
+    "c0c747b998b970535e431eb45b2449ce472a6529e14a7d8f04fb605f1d93cc9e",
+    "453246f124d3dc0605e24e8550d0f3759a6f16fd5fabee92624d143bebc72ef7",
+    "7ef770d130fd0fdd474649e0711359cabcade3331609dd0c005bf9ab028df505",
+    "86411cfab843e85e1ceb1ddda228e6c601c1256740cb0b9c3b5c75bfaf2139e9",
+    "26b852cdaf829296e26590799925c6fe997a57e91bf1656e8dd7bc5c1b1e79ab",
+    "a6321f2cb0c4d5cd4508df3183ee5025d992e8a43ff1db3e25d1b739a14f994f",
+    "ada860687c54c0704d28707579ffe6ba66ac5ee75f6aebeae437d9b1bfe098ab",
+    "148d58fa9814fa3355d1ba56875a5eebeae4b41df1ce810f1fe30ccdc652d811",
+    "c9a8ab2cf213110d7dcb454998be60d79e6d925b65cf5ebd08c5045a38ff0699",
+    "5c433eab4f5910152d2f434257b8936acce85ba4ead4f8354f7a1c0f4e20458a",
+    "5a1d4c487ce3e9fde868daffce24d5d2cd64d46089c5b6bfbb9557a11319e3a6",
+    "9df6790e9a79f402221678de2cb47bfd4131f77f5b6e076aeedd26a51962d360",
+    "dec50972ae5331da03c5c76c9676bd1bc63e081892092a229c8983995bce1706",
+    "d55c8b16c4bac58ce40067ea16bf669845b3e0d67e04973e47fbec46a9a131fb",
+    "2de059e11fb613aeb0b4cc795836eb747d4727fade5bbfe7fdd744da6185180b",
+    "4601c2176f57ff6da5fa4f7159ff7089f35c3e78dd811b5ae11134f57e123e97",
+    "aba516616c6adcbdefe7a304196081fc78b8a995507abecb08026d855a9fec84",
+    "3b7e2dce0dbd5dd54e4233ec93fb43f716b518acc730cdf3359e00d5845a1f03",
+    "d86a73289710d27985e5cbae22ea34caaef6684bc5b3b8d0747bca442e4c3bee",
+    "4eab8cdd6b61d5f6013685df28369f6d96fc826b792e872b74b731934c67f76c",
+    "168e7913ae8053977a16a5ea92556159f6437f9f157f01201e7756b3cb0eb93f",
+    "4c0d0b4c427d7f80142105056bcac470d9a87d6e7e3a44823450420c726ab719",
+    "5e4e2036403590ef57ceebb3cfb3848998f8dc43134a41e7c774da0d70232032",
+    "3d6eb29912ad14165ea8de5d2f1c490d2f08c57f4ce001d09572b82a3e7ff9eb",
+    "f2a7b78e7cd2def8c82e7b7f6557127d7dd5d95be0aed3fb4ae88858ed2bb342",
+    "6435bfe5de2cb31b45ad8935254f803ad4267468c5177d732d6408fb946c6f52",
+    "e1cb9ecc951879d7247b3c99f3502a7c81a9a60f74c0219435df0b1b6426937a",
+    "0198973b66a39920e65188383b1f918aaf345109a185c6fb9c8db453816ef328",
+    "db8c8c47708ffe88209af1795945a3d7489ab831fbf694764f0c5ce9f1a6f319",
+    "d87a0ded7ec064b6518681eeab44c8777e386c786f037cc086b90da290294cac",
+    "5455699aa76e8e80ada961d85f671877923da538e500f3775cc0f4831b833d55",
+    "6ae520b7f09dc443c6c8b1a62d1cb8884efcae4a4491fc31d50aa001f974b2a9",
+    "468d15e5f55f278e494d00e7d33de8fd5f30a6c320957b3db4beb738bb667e1a",
+    "4746993a88b97185c342e3b6cb6ba76248a94c815bad3717132d55f41881db9b",
+    "08c38fa702eecba3785dcc328e49e808581df10af8b0f8e916bc79316dac7ace",
+    "538600250ea38e83b6afdee8a10114e7d3b8c7a104959076c5c99aeff642db30",
+    "deff5699259b3641ebf8243977cfac9e691960fbf5125494189303ebcd900762",
+    "c9c621cdd7347a9e51dd7b94558085340202cc5177884a02f2a40f2f6bec6ae9",
+    "a734deed65ef9f06d858cf0edd38d277ec9d29363fddca782f6a5cf0d87e2549",
+    "648f29f71270dce2a9db6447785b58c39e675df5db843d49a16a98a70602ff3a"
+  ],
+  "excluded_rows": [
+    {
+      "id": "07fa54c7e543d7c0be658672330354f6223edf7f273ce0780cfc773166603b8c",
+      "name": "KREMFLØTE",
+      "reason": "Q og Tine er samlet med enhetsprisintervall. Det finnes også en separat Tine kremfløte 37 %. Merke-/variantgrunnlaget for den samlede raden krever avklaring."
+    },
+    {
+      "id": "4c565ff5e9808a8b88b430846bffdf8fe5db1f373fbaf7b56c8febec03373183",
+      "name": "JIF BADEROM",
+      "reason": "Råbeviset omtaler flere avbildede sprayvarianter og et enhetsprisintervall. Varianttilknytningen er uavklart."
+    },
+    {
+      "id": "77041897bac8a0e3a9bec5910681402ee2bec6d5ff2ecfdd054ffb8347d7306c",
+      "name": "JIF SKUREKREM ORG",
+      "reason": "Råbeviset omtaler to avbildede varianter og et enhetsprisintervall. Varianttilknytningen er uavklart."
+    }
+  ],
+  "variants": [
+    {
+      "id": "0b5dfa7b2fd551148a9bba602e2f42ca19e22140ca17964dc5ac959fd88dab1e",
+      "name": "GRØTRIS",
+      "variant": "Geisha",
+      "evidence_fragment": "Geisha på pakken"
+    },
+    {
+      "id": "c9a8ab2cf213110d7dcb454998be60d79e6d925b65cf5ebd08c5045a38ff0699",
+      "name": "FISH",
+      "variant": "Fresh & Fine",
+      "evidence_fragment": "Sheba Fresh & Fine"
+    },
+    {
+      "id": "5c433eab4f5910152d2f434257b8936acce85ba4ead4f8354f7a1c0f4e20458a",
+      "name": "POULTRY",
+      "variant": "Fresh & Fine",
+      "evidence_fragment": "Sheba Fresh & Fine"
+    },
+    {
+      "id": "5455699aa76e8e80ada961d85f671877923da538e500f3775cc0f4831b833d55",
+      "name": "Coop kokt skinke",
+      "variant": "Renskåret",
+      "evidence_fragment": "Renskåret."
+    },
+    {
+      "id": "468d15e5f55f278e494d00e7d33de8fd5f30a6c320957b3db4beb738bb667e1a",
+      "name": "Friele frokostkaffe",
+      "variant": "Filtermalt",
+      "evidence_fragment": "Filtermalt."
+    }
+  ]
+}
