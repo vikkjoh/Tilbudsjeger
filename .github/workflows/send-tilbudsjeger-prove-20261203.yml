@@ -1,0 +1,40 @@
+name: Send én Tilbudsjeger-prøve fra lagrede data
+
+on:
+  workflow_dispatch:
+    inputs:
+      send_prove:
+        description: Send den ene godkjente prøveeposten
+        type: boolean
+        default: false
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tilbudsjeger-epost-prove-20261203
+  cancel-in-progress: false
+
+jobs:
+  send-prove:
+    if: github.repository == 'vikkjoh/Tilbudsjeger' && github.ref == 'refs/heads/main' && github.run_attempt == '1' && inputs.send_prove
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Bygg kontrollert prøve fra kandidatfilen
+        run: python tilbudsjeger_send_prove_20261203.py build "${RUNNER_TEMP}/tilbudsjeger-prove-20261203.html"
+      - name: Send prøve til konfigurert mottaker
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python tilbudsjeger_send_prove_20261203.py send "${RUNNER_TEMP}/tilbudsjeger-prove-20261203.html"
