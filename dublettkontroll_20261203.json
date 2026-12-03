@@ -1,0 +1,2329 @@
+{
+  "format_version": 1,
+  "fixture_path": "candidate_fixture_20261202.json",
+  "fixture_sha256": "c6a7fa366bcfdc6b843f9ec99054b8cdc5cc46e069fa509903c022ed398a1068",
+  "preview_row_sha256": "5e6b1c1a3fc1179e99000cebd58d456360a897a3a7c00ce8d8dd543936bd2dff",
+  "scope": "fixture-only:coverage-unverified",
+  "groups": [
+    {
+      "group": 1,
+      "store": "REMA 1000",
+      "name": "RIBBE MED SVOR",
+      "price_ore": 5900,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 gjelder samme REMA-katalog IZqhIpLl, side 2: Prima lavpris ribbe med svor, fryst, 59,00 pr. kg og før 139,00. API-beskrivelsen sier uttrykkelig 59,00 pr. kg, quantity er 1 kg, og pricing bekrefter begge beløp i NOK. API-perioden er 30.11.–05.12.2026. Ingen ulike medlems-, antalls- eller variantvilkår er dokumentert.",
+      "row_ids": [
+        "d0a00fe0a4c7c848f3eea4a18cd1e33b5d430d61876810c573310b31f2386895",
+        "42b678064f775dbd6b3c91f0db74b517099961f91553463ab2a51a746dfe7109"
+      ],
+      "merges": [
+        [
+          "d0a00fe0a4c7c848f3eea4a18cd1e33b5d430d61876810c573310b31f2386895",
+          "42b678064f775dbd6b3c91f0db74b517099961f91553463ab2a51a746dfe7109"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "d0a00fe0a4c7c848f3eea4a18cd1e33b5d430d61876810c573310b31f2386895",
+          "catalog": "IZqhIpLl",
+          "page": 2,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "42b678064f775dbd6b3c91f0db74b517099961f91553463ab2a51a746dfe7109",
+          "catalog": "IZqhIpLl",
+          "page": 2,
+          "source": "api_unverified",
+          "api_offer_id": "OEM4dSCAYovFfPbySVaMB"
+        }
+      ]
+    },
+    {
+      "group": 2,
+      "store": "REMA 1000",
+      "name": "RIBBE KJØTTRIK FR.",
+      "price_ore": 8900,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 2 dokumenterer Gilde ribbe kjøttrik, fryst, 89,00 pr. kg og før 149,00 i begge kilder. API-heading, beskrivelse, quantity 1 kg og NOK-priser samsvarer med vision. API-perioden er 30.11.–05.12.2026. Kiloprisgrunnlaget er eksplisitt i råteksten, ikke antatt fra feltet unknown.",
+      "row_ids": [
+        "4fee0d7810fabb996f1ceff22b754b4dcc38dcdc1a662e27f9deca3e056e906f",
+        "89ce8624288b8f5e93b24d5c95cad96d0f0427e49dbf91fd621a07d324150d94"
+      ],
+      "merges": [
+        [
+          "4fee0d7810fabb996f1ceff22b754b4dcc38dcdc1a662e27f9deca3e056e906f",
+          "89ce8624288b8f5e93b24d5c95cad96d0f0427e49dbf91fd621a07d324150d94"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "4fee0d7810fabb996f1ceff22b754b4dcc38dcdc1a662e27f9deca3e056e906f",
+          "catalog": "IZqhIpLl",
+          "page": 2,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "89ce8624288b8f5e93b24d5c95cad96d0f0427e49dbf91fd621a07d324150d94",
+          "catalog": "IZqhIpLl",
+          "page": 2,
+          "source": "api_unverified",
+          "api_offer_id": "sTbxyNenpp1lLIvQLJBid"
+        }
+      ]
+    },
+    {
+      "group": 3,
+      "store": "REMA 1000",
+      "name": "TYNNRIBBE",
+      "price_ore": 8900,
+      "status": "confirmed",
+      "reason": "Begge rader er REMA 1000 tynnribbe, fryst, på side 2 i samme katalog. Vision viser 89,00 pr. kg, før 149,00; API gjentar merke, tilstand og kilopris, har quantity 1 kg og samme nå- og førpris i NOK. API-perioden er 30.11.–05.12.2026 uten dokumenterte ulike kjøpsvilkår.",
+      "row_ids": [
+        "5fee4875eae11722710d5f98a950ed51304d5a2e7d36335715eddd41b5a52afb",
+        "fc3bcab4503926040e58814f8a37728cc5002121f358d44c841c52d9b54e93de"
+      ],
+      "merges": [
+        [
+          "5fee4875eae11722710d5f98a950ed51304d5a2e7d36335715eddd41b5a52afb",
+          "fc3bcab4503926040e58814f8a37728cc5002121f358d44c841c52d9b54e93de"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "5fee4875eae11722710d5f98a950ed51304d5a2e7d36335715eddd41b5a52afb",
+          "catalog": "IZqhIpLl",
+          "page": 2,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "fc3bcab4503926040e58814f8a37728cc5002121f358d44c841c52d9b54e93de",
+          "catalog": "IZqhIpLl",
+          "page": 2,
+          "source": "api_unverified",
+          "api_offer_id": "_yMGp25JI9b39h01r0lDR"
+        }
+      ]
+    },
+    {
+      "group": 4,
+      "store": "REMA 1000",
+      "name": "RIBBE",
+      "price_ore": 9900,
+      "status": "confirmed",
+      "reason": "På samme REMA-side 3 viser begge kilder Gilde ribbe, fryst, 99,00 pr. kg og før 159,00. API har identisk heading, beskrivelse med eksplisitt kilopris, quantity 1 kg og samme NOK-priser. Perioden i API er 30.11.–05.12.2026. Ingen konkret variant- eller vilkårsforskjell fremgår.",
+      "row_ids": [
+        "7d3e5f32494c07cd4dc0e679d3c704bf5296299697ba63d3da4aae79172e162b",
+        "2f59694f1b047efa23b42621ce92c287d870823af7e32f0fcad135697764978d"
+      ],
+      "merges": [
+        [
+          "7d3e5f32494c07cd4dc0e679d3c704bf5296299697ba63d3da4aae79172e162b",
+          "2f59694f1b047efa23b42621ce92c287d870823af7e32f0fcad135697764978d"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "7d3e5f32494c07cd4dc0e679d3c704bf5296299697ba63d3da4aae79172e162b",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "2f59694f1b047efa23b42621ce92c287d870823af7e32f0fcad135697764978d",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "api_unverified",
+          "api_offer_id": "fimMBonvO5-HIFj6HNW_W"
+        }
+      ]
+    },
+    {
+      "group": 5,
+      "store": "REMA 1000",
+      "name": "PRIMA PINNEKJØTT",
+      "price_ore": 19900,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 3 viser Prima lavpris pinnekjøtt i 1,5 kg-pakke med annonsert pris 199,00 pr. kg, før 279,00. Både vision-evidensen og API-beskrivelsen oppgir 1,5 kg og pris pr. kg; API quantity 1 kg er dermed prisgrunnlag, ikke en annen pakning. Beløp og API-periode 30.11.–05.12.2026 samsvarer.",
+      "row_ids": [
+        "8954d08558772e48389e4a4b0f9f78a1d1e52242c2dd31f18d2171bcf0d71272",
+        "2b08fe6b896ea6cb09e63b5c125e51aa7745ecb308d88f8c1b04277733ecb3bc"
+      ],
+      "merges": [
+        [
+          "8954d08558772e48389e4a4b0f9f78a1d1e52242c2dd31f18d2171bcf0d71272",
+          "2b08fe6b896ea6cb09e63b5c125e51aa7745ecb308d88f8c1b04277733ecb3bc"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "8954d08558772e48389e4a4b0f9f78a1d1e52242c2dd31f18d2171bcf0d71272",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "2b08fe6b896ea6cb09e63b5c125e51aa7745ecb308d88f8c1b04277733ecb3bc",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "api_unverified",
+          "api_offer_id": "BN_OXvWzEjH9GX6qemSwo"
+        }
+      ]
+    },
+    {
+      "group": 6,
+      "store": "REMA 1000",
+      "name": "STRIMLET KYLLINGFILET",
+      "price_ore": 6990,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 viser samme Solvinge strimlet kyllingfilet 450 g til 69,90 pr. pakke, før 89,90 og 155,33/kg på REMA-side 7 og 8 i samme katalog. Rad 3 er API-tilbudet på side 7 med samme heading, merke, 450 g, beløp og periode 30.11.–05.12.2026; 155,33/kg samsvarer med pakkeprisen. Rad 1 har et generelt forbehold om at prisene bare kan gå ned, ikke et annet medlems- eller antallsvilkår; dette forbeholdet tilhører den samlede dokumentasjonen.",
+      "row_ids": [
+        "2086e005420b12d6482bf1f33d7abd98def27e081dec66a1281bfa7b3b87897a",
+        "0f20d672b7312f3382621b485c36f3efd2d82b43b903f9f201ccdbd7991e48f8",
+        "efba368153224b929f49cc58a377de9d32d2d18651bb3c1e9e8b07e19ce7a683"
+      ],
+      "merges": [
+        [
+          "2086e005420b12d6482bf1f33d7abd98def27e081dec66a1281bfa7b3b87897a",
+          "0f20d672b7312f3382621b485c36f3efd2d82b43b903f9f201ccdbd7991e48f8",
+          "efba368153224b929f49cc58a377de9d32d2d18651bb3c1e9e8b07e19ce7a683"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "2086e005420b12d6482bf1f33d7abd98def27e081dec66a1281bfa7b3b87897a",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "0f20d672b7312f3382621b485c36f3efd2d82b43b903f9f201ccdbd7991e48f8",
+          "catalog": "IZqhIpLl",
+          "page": 8,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "efba368153224b929f49cc58a377de9d32d2d18651bb3c1e9e8b07e19ce7a683",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "api_unverified",
+          "api_offer_id": "53EyRDpf07ivcsW_gIMxO"
+        }
+      ]
+    },
+    {
+      "group": 7,
+      "store": "REMA 1000",
+      "name": "Hel landkylling",
+      "price_ore": 10990,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 14 dokumenterer Stange hel landkylling til 109,90 pr. kg, før 139,00. API-heading og beskrivelse gjentar merke og eksplisitt kilopris, quantity er 1 kg og NOK-prisene er identiske. API-perioden er 30.11.–05.12.2026. Ingen annen variant eller særvilkår er angitt.",
+      "row_ids": [
+        "16f21cada2c604a47c7ed0bc4962e60ece86f367b4bbe7037d7547d44b58434c",
+        "bc6789929138fdede1ea738bb65977eaeff3a3884cf91505af5e519c953af5cb"
+      ],
+      "merges": [
+        [
+          "16f21cada2c604a47c7ed0bc4962e60ece86f367b4bbe7037d7547d44b58434c",
+          "bc6789929138fdede1ea738bb65977eaeff3a3884cf91505af5e519c953af5cb"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "16f21cada2c604a47c7ed0bc4962e60ece86f367b4bbe7037d7547d44b58434c",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "bc6789929138fdede1ea738bb65977eaeff3a3884cf91505af5e519c953af5cb",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "api_unverified",
+          "api_offer_id": "tO169ZB-y6yz9wrbluUMV"
+        }
+      ]
+    },
+    {
+      "group": 8,
+      "store": "REMA 1000",
+      "name": "URØKT PINNEKJØTT",
+      "price_ore": 29900,
+      "status": "confirmed",
+      "reason": "Bare rad 1 og 3 er bekreftet samme tilbud: REMA-side 3, Spekeloftet urøkt pinnekjøtt, 299,00 pr. kg og før 329,00. API quantity 1 kg, tekst og NOK-priser bekrefter dette, med periode 30.11.–05.12.2026. Rad 2 på side 12 har samme nåpris og vare, men før 320,00; denne motstriden er uavklart og rad 2 inngår ikke i sammenslåingen.",
+      "row_ids": [
+        "bcf99f3cc098ab6a8381163b957908322fcf08677b14e09a8dcb7de7bdbeabc1",
+        "f60e1029dc8691d7d3b93219d7caeb0d8a42bc0283a7258ae9b87b44a59ec8c3",
+        "dbe62574e6477e91fc5871b994b4891acf0c45bbc02f2ef13c4823669ae02cd4"
+      ],
+      "merges": [
+        [
+          "bcf99f3cc098ab6a8381163b957908322fcf08677b14e09a8dcb7de7bdbeabc1",
+          "dbe62574e6477e91fc5871b994b4891acf0c45bbc02f2ef13c4823669ae02cd4"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "bcf99f3cc098ab6a8381163b957908322fcf08677b14e09a8dcb7de7bdbeabc1",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "f60e1029dc8691d7d3b93219d7caeb0d8a42bc0283a7258ae9b87b44a59ec8c3",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "dbe62574e6477e91fc5871b994b4891acf0c45bbc02f2ef13c4823669ae02cd4",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "api_unverified",
+          "api_offer_id": "GWzUwAOIgY79LnDtSxqjE"
+        }
+      ]
+    },
+    {
+      "group": 9,
+      "store": "REMA 1000",
+      "name": "URØKT PINNEKJØTT",
+      "price_ore": 27900,
+      "status": "confirmed",
+      "reason": "Vision på REMA-side 3 og 12 viser Nordfjord urøkt pinnekjøtt, 279,00 pr. kg og før 299,00, med samme merke og vilkår. API på side 12 dokumenterer samme vare, eksplisitt kilopris, quantity 1 kg og begge NOK-beløp i perioden 30.11.–05.12.2026. Henvisningen Dinside 14.11 på rad 1 endrer ikke den dokumenterte produktvarianten eller prisene.",
+      "row_ids": [
+        "a345c6f65d005c3cc2ca78a9eb7b76acee6c80ce7ebf969124605be6be59266a",
+        "ffe95fa967594a0e728ebc29bd8c4fcdcc6c6d5e6baa1885433046cb2e23a0ed",
+        "c0c83537d364176af8d60157ddbc83d855e3f824e6c2eebed0aba13a46bea636"
+      ],
+      "merges": [
+        [
+          "a345c6f65d005c3cc2ca78a9eb7b76acee6c80ce7ebf969124605be6be59266a",
+          "ffe95fa967594a0e728ebc29bd8c4fcdcc6c6d5e6baa1885433046cb2e23a0ed",
+          "c0c83537d364176af8d60157ddbc83d855e3f824e6c2eebed0aba13a46bea636"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "a345c6f65d005c3cc2ca78a9eb7b76acee6c80ce7ebf969124605be6be59266a",
+          "catalog": "IZqhIpLl",
+          "page": 3,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "ffe95fa967594a0e728ebc29bd8c4fcdcc6c6d5e6baa1885433046cb2e23a0ed",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "c0c83537d364176af8d60157ddbc83d855e3f824e6c2eebed0aba13a46bea636",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "api_unverified",
+          "api_offer_id": "HW6k94iNGin7AFxbr08Lg"
+        }
+      ]
+    },
+    {
+      "group": 10,
+      "store": "Extra",
+      "name": "Klementiner",
+      "price_ore": 1990,
+      "status": "unresolved",
+      "reason": "Tre vision-rader viser Extra klementiner til 19,90 pr. kg på side 2, 7 og 11. Bare side 2 dokumenterer førpris 39,90. Ingen av radene dokumenterer merke, opprinnelse eller nærmere variant, og det finnes ingen tilknyttet API-post som avklarer identiteten. Navn, kjede og kilopris alene er derfor ikke tilstrekkelig til å bekrefte ett og samme tilbud; konkrete ulike varer er heller ikke dokumentert.",
+      "row_ids": [
+        "09d846343ed7f004b1038a0b57ec59f0aaf985f2fce5db64d60a7943d5e54e29",
+        "5b0d0732c668258454777955f7c42e823e68e3f160cc46ee46c23f0916e35e15",
+        "120e32f85435aadae1ed504354f37924430ec93d59b8510030abcac785ecfab3"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "09d846343ed7f004b1038a0b57ec59f0aaf985f2fce5db64d60a7943d5e54e29",
+          "catalog": "s6oQX8Lk",
+          "page": 2,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "5b0d0732c668258454777955f7c42e823e68e3f160cc46ee46c23f0916e35e15",
+          "catalog": "s6oQX8Lk",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "120e32f85435aadae1ed504354f37924430ec93d59b8510030abcac785ecfab3",
+          "catalog": "s6oQX8Lk",
+          "page": 11,
+          "source": "vision",
+          "api_offer_id": null
+        }
+      ]
+    },
+    {
+      "group": 11,
+      "store": "REMA 1000",
+      "name": "KLEMENTINER",
+      "price_ore": 1990,
+      "status": "confirmed",
+      "reason": "Vision på REMA-side 1 og 9 viser BAMA klementiner med samme kilopris 19,90 og før 34,90 uten ulike kjøpsvilkår. API på side 9 dokumenterer samme merke, navn, 19,90 pr. kg, quantity 1 kg og førpris 34,90 i NOK. API-perioden er 30.11.–05.12.2026; råteksten avklarer det ellers ukjente API-prisgrunnlaget.",
+      "row_ids": [
+        "e534f970ff87f439b454f190935228f43a257f8bd0b44e6be28e485ef13869bd",
+        "f97057492af7a67a5ba85a2404c9039fc33baf9ae438cb187a5e5392a69241b2",
+        "2b2f8d1de64087f000716f2df17bc858357bda308931e2a743e9470d781fc9be"
+      ],
+      "merges": [
+        [
+          "e534f970ff87f439b454f190935228f43a257f8bd0b44e6be28e485ef13869bd",
+          "f97057492af7a67a5ba85a2404c9039fc33baf9ae438cb187a5e5392a69241b2",
+          "2b2f8d1de64087f000716f2df17bc858357bda308931e2a743e9470d781fc9be"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "e534f970ff87f439b454f190935228f43a257f8bd0b44e6be28e485ef13869bd",
+          "catalog": "IZqhIpLl",
+          "page": 1,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "f97057492af7a67a5ba85a2404c9039fc33baf9ae438cb187a5e5392a69241b2",
+          "catalog": "IZqhIpLl",
+          "page": 9,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "2b2f8d1de64087f000716f2df17bc858357bda308931e2a743e9470d781fc9be",
+          "catalog": "IZqhIpLl",
+          "page": 9,
+          "source": "api_unverified",
+          "api_offer_id": "-TdItnwfsUa8RkrZazdW3"
+        }
+      ]
+    },
+    {
+      "group": 12,
+      "store": "Extra",
+      "name": "Coop gräddost",
+      "price_ore": 3990,
+      "status": "confirmed",
+      "reason": "Samme Extra-side 3 dokumenterer Coop gräddost 400 g til 39,90, før 54,90 og 99,75/kg. API-teksten sier uttrykkelig 400 g. Pr pk, så pakkegrunnlaget er bekreftet; pricing og quantity samsvarer. API-perioden er 30.11.–06.12.2026. Det generelle førprisforbeholdet fra vision er del av kildedokumentasjonen.",
+      "row_ids": [
+        "a993289644fda454ad84861291c1b21074bcbe09308dbda95d0bdc996e6bd0c9",
+        "9569237d07c5b1feaae33152ed6a54a0e4a37b5699d23494964a19674e36088f"
+      ],
+      "merges": [
+        [
+          "a993289644fda454ad84861291c1b21074bcbe09308dbda95d0bdc996e6bd0c9",
+          "9569237d07c5b1feaae33152ed6a54a0e4a37b5699d23494964a19674e36088f"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "a993289644fda454ad84861291c1b21074bcbe09308dbda95d0bdc996e6bd0c9",
+          "catalog": "s6oQX8Lk",
+          "page": 3,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "9569237d07c5b1feaae33152ed6a54a0e4a37b5699d23494964a19674e36088f",
+          "catalog": "s6oQX8Lk",
+          "page": 3,
+          "source": "api_unverified",
+          "api_offer_id": "7x-41EP-jKLMIofUnS0y5"
+        }
+      ]
+    },
+    {
+      "group": 13,
+      "store": "REMA 1000",
+      "name": "MEIERISMØR",
+      "price_ore": 4490,
+      "status": "confirmed",
+      "reason": "Vision på REMA-side 6 og 22 viser samme Tine meierismør 500 g, pakkepris 44,90, før 61,40 og 89,80/kg uten ulike vilkår. API på side 22 bekrefter produkt, mengde og begge priser i samme katalog og perioden 30.11.–05.12.2026.",
+      "row_ids": [
+        "1e7b0fc8354d0103ffd370cec88e38ccae638a08c050e813a48c1a747cf001bc",
+        "5b4f6787e8596398469b64d8bb0d6b56bda8829065ea8a7193ddcd098125026e"
+      ],
+      "merges": [
+        [
+          "1e7b0fc8354d0103ffd370cec88e38ccae638a08c050e813a48c1a747cf001bc",
+          "5b4f6787e8596398469b64d8bb0d6b56bda8829065ea8a7193ddcd098125026e"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "1e7b0fc8354d0103ffd370cec88e38ccae638a08c050e813a48c1a747cf001bc",
+          "catalog": "IZqhIpLl",
+          "page": 6,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "5b4f6787e8596398469b64d8bb0d6b56bda8829065ea8a7193ddcd098125026e",
+          "catalog": "IZqhIpLl",
+          "page": 22,
+          "source": "vision",
+          "api_offer_id": "_duV4ZZya1hCjtWdFTKTY"
+        }
+      ]
+    },
+    {
+      "group": 14,
+      "store": "REMA 1000",
+      "name": "EDAMER VELLAGRET",
+      "price_ore": 14900,
+      "status": "confirmed",
+      "reason": "REMA-side 18 og 24 dokumenterer begge Tine Edamer vellagret 850 g med pakkepris 149,00, før 199,00 og 175,29/kg. Ingen forskjell i variant eller vilkår fremgår. API på side 18 bekrefter samme vare, mengde og priser med periode 30.11.–05.12.2026.",
+      "row_ids": [
+        "b18cec3cc0cb80948725544273e85bbd2749be3eda8400f46820745aa2e7b5d8",
+        "67a81e3a122dd69ef48c7a706786bd84b9a92253a4d7aac9469394ba597c41ad"
+      ],
+      "merges": [
+        [
+          "b18cec3cc0cb80948725544273e85bbd2749be3eda8400f46820745aa2e7b5d8",
+          "67a81e3a122dd69ef48c7a706786bd84b9a92253a4d7aac9469394ba597c41ad"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "b18cec3cc0cb80948725544273e85bbd2749be3eda8400f46820745aa2e7b5d8",
+          "catalog": "IZqhIpLl",
+          "page": 18,
+          "source": "vision",
+          "api_offer_id": "iriTUt5G8T4dFQh9i3UCy"
+        },
+        {
+          "row_id": "67a81e3a122dd69ef48c7a706786bd84b9a92253a4d7aac9469394ba597c41ad",
+          "catalog": "IZqhIpLl",
+          "page": 24,
+          "source": "vision",
+          "api_offer_id": null
+        }
+      ]
+    },
+    {
+      "group": 15,
+      "store": "REMA 1000",
+      "name": "JULEBRUNOST",
+      "price_ore": 4990,
+      "status": "confirmed",
+      "reason": "REMA-side 18 og 24 viser samme Tine julebrunost 500 g, pakkepris 49,90, før 64,90 og 99,80/kg uten ulike vilkår. API på side 18 bekrefter navn, merke, størrelse og begge priser i perioden 30.11.–05.12.2026.",
+      "row_ids": [
+        "0b5923f4afe74c2dcee5fbc2a5511af3b9026aa2e99c48142fa5d410b27cf796",
+        "580b6cf5319906468f4c814f5c7fd46cc64ad85c52402deaa3c62471b246503b"
+      ],
+      "merges": [
+        [
+          "0b5923f4afe74c2dcee5fbc2a5511af3b9026aa2e99c48142fa5d410b27cf796",
+          "580b6cf5319906468f4c814f5c7fd46cc64ad85c52402deaa3c62471b246503b"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "0b5923f4afe74c2dcee5fbc2a5511af3b9026aa2e99c48142fa5d410b27cf796",
+          "catalog": "IZqhIpLl",
+          "page": 18,
+          "source": "vision",
+          "api_offer_id": "D4q4MscwjPXrq7GFcPP8I"
+        },
+        {
+          "row_id": "580b6cf5319906468f4c814f5c7fd46cc64ad85c52402deaa3c62471b246503b",
+          "catalog": "IZqhIpLl",
+          "page": 24,
+          "source": "vision",
+          "api_offer_id": null
+        }
+      ]
+    },
+    {
+      "group": 16,
+      "store": "REMA 1000",
+      "name": "PARISERAGURKER",
+      "price_ore": 1990,
+      "status": "confirmed",
+      "reason": "Begge vision-rader på REMA-side 17 og 24 dokumenterer Nora pariseragurker 580 g til pakkepris 19,90, før 29,90, med identisk variant og vilkår. API på side 24 bekrefter vare, mengde og priser i perioden 30.11.–05.12.2026. Oppgitt 73,70/kg er lik i kildene; ingen avrent vekt utledes fra dette.",
+      "row_ids": [
+        "9a2c28b2a144b1dccf63eec1d06585fdcb1c91f4b79201d385b5c84e75cfd5f1",
+        "b6a2776790ca596efadb8da38a8fcc7112461385fb2660371b5bd96f6c0730f4"
+      ],
+      "merges": [
+        [
+          "9a2c28b2a144b1dccf63eec1d06585fdcb1c91f4b79201d385b5c84e75cfd5f1",
+          "b6a2776790ca596efadb8da38a8fcc7112461385fb2660371b5bd96f6c0730f4"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "9a2c28b2a144b1dccf63eec1d06585fdcb1c91f4b79201d385b5c84e75cfd5f1",
+          "catalog": "IZqhIpLl",
+          "page": 17,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "b6a2776790ca596efadb8da38a8fcc7112461385fb2660371b5bd96f6c0730f4",
+          "catalog": "IZqhIpLl",
+          "page": 24,
+          "source": "vision",
+          "api_offer_id": "R02qh6z157CY9p1D-AuUp"
+        }
+      ]
+    },
+    {
+      "group": 17,
+      "store": "REMA 1000",
+      "name": "VANILJESTANG",
+      "price_ore": 2490,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 22 viser Toro vaniljestang 3 g til 24,90, før 36,70. API-beskrivelsen sier uttrykkelig 24,90 pr. stk og bekrefter merke og størrelse; pricing bekrefter begge beløp i perioden 30.11.–05.12.2026. Det ukjente normaliserte API-prisgrunnlaget er dermed avklart fra råteksten.",
+      "row_ids": [
+        "53a04b9d0ae2a30d24afc8d94d0eb3a458d05d675fe06db80e2e472e79754408",
+        "c8a656f24b8c25607077f69a00f0c54625392c54ed402af17ddb9d31945fe50b"
+      ],
+      "merges": [
+        [
+          "53a04b9d0ae2a30d24afc8d94d0eb3a458d05d675fe06db80e2e472e79754408",
+          "c8a656f24b8c25607077f69a00f0c54625392c54ed402af17ddb9d31945fe50b"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "53a04b9d0ae2a30d24afc8d94d0eb3a458d05d675fe06db80e2e472e79754408",
+          "catalog": "IZqhIpLl",
+          "page": 22,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "c8a656f24b8c25607077f69a00f0c54625392c54ed402af17ddb9d31945fe50b",
+          "catalog": "IZqhIpLl",
+          "page": 22,
+          "source": "api_unverified",
+          "api_offer_id": "3IfjqwwruqAtD0lq6i_J8"
+        }
+      ]
+    },
+    {
+      "group": 18,
+      "store": "REMA 1000",
+      "name": "RØDBETER SKIVEDE",
+      "price_ore": 1990,
+      "status": "confirmed",
+      "reason": "Vision på REMA-side 17 og 24 viser samme Nora rødbeter skivede 580 g, pakkepris 19,90, før 27,90 og identiske vilkår. API på side 24 bekrefter vare, størrelse og begge priser i perioden 30.11.–05.12.2026. Oppgitt 58,53/kg er lik i kildene; avrent vekt er ikke utledet.",
+      "row_ids": [
+        "7b1ea8cecafb0491c4d07fad372e0cdd43b73539714493e1288825c3de803a1b",
+        "417151970e9dcefd6c5948b0f247299cf70942713741b7682070b918ef861d67"
+      ],
+      "merges": [
+        [
+          "7b1ea8cecafb0491c4d07fad372e0cdd43b73539714493e1288825c3de803a1b",
+          "417151970e9dcefd6c5948b0f247299cf70942713741b7682070b918ef861d67"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "7b1ea8cecafb0491c4d07fad372e0cdd43b73539714493e1288825c3de803a1b",
+          "catalog": "IZqhIpLl",
+          "page": 17,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "417151970e9dcefd6c5948b0f247299cf70942713741b7682070b918ef861d67",
+          "catalog": "IZqhIpLl",
+          "page": 24,
+          "source": "vision",
+          "api_offer_id": "j0Rw9N_79Igd1gbmd0L3n"
+        }
+      ]
+    },
+    {
+      "group": 19,
+      "store": "REMA 1000",
+      "name": "TOMTEGLØGG",
+      "price_ore": 1790,
+      "status": "confirmed",
+      "reason": "Begge kilder på REMA-side 6 dokumenterer samme Tomtegløgg fra Orkla foods norge, 500 ml, pris 17,90, før 39,90 og pluss pant. API quantity er 500 ml, og pricing bekrefter beløpene i NOK i perioden 30.11.–05.12.2026. Begge oppgir også 11,93/l, som ikke kan avstemmes direkte mot 500 ml og 17,90; dette felles enhetsprisavviket er fortsatt uavklart selv om duplikatet er dokumentert. Ingen fortynnet mengde er antatt.",
+      "row_ids": [
+        "05772c5bb6b6821ddfdd457712a651a829ea1b49674689fce0000fbbc6290607",
+        "9c1b375944b5d964ffed3bd3626ac0e86398f000dccd3699e94b55077906a60c"
+      ],
+      "merges": [
+        [
+          "05772c5bb6b6821ddfdd457712a651a829ea1b49674689fce0000fbbc6290607",
+          "9c1b375944b5d964ffed3bd3626ac0e86398f000dccd3699e94b55077906a60c"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "05772c5bb6b6821ddfdd457712a651a829ea1b49674689fce0000fbbc6290607",
+          "catalog": "IZqhIpLl",
+          "page": 6,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "9c1b375944b5d964ffed3bd3626ac0e86398f000dccd3699e94b55077906a60c",
+          "catalog": "IZqhIpLl",
+          "page": 6,
+          "source": "api_unverified",
+          "api_offer_id": "2f-EsqKt6s7Ki9uBO11bo"
+        }
+      ]
+    },
+    {
+      "group": 20,
+      "store": "REMA 1000",
+      "name": "MARSIPANPØLSER 5PK",
+      "price_ore": 2990,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 5 dokumenterer marsipanpølser 5PK, 110 g, til 29,90, før 44,90. API-headingens 5PK, quantity 110 g og 271,82/kg samsvarer med pris for hele pakken. Vision-evidensen knytter både Orkla snacks norge og Nidar på posen til tilbudet. API-perioden er 30.11.–05.12.2026.",
+      "row_ids": [
+        "e11e7663e83d8fc4b12c2301e1f820a05c7874064d8dbd40695d4bb2e9d11e5a",
+        "aeb6357a327fadce942d643e9490cc5770ad52625c8f96e2cf7534e5b3f901ef"
+      ],
+      "merges": [
+        [
+          "e11e7663e83d8fc4b12c2301e1f820a05c7874064d8dbd40695d4bb2e9d11e5a",
+          "aeb6357a327fadce942d643e9490cc5770ad52625c8f96e2cf7534e5b3f901ef"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "e11e7663e83d8fc4b12c2301e1f820a05c7874064d8dbd40695d4bb2e9d11e5a",
+          "catalog": "IZqhIpLl",
+          "page": 5,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "aeb6357a327fadce942d643e9490cc5770ad52625c8f96e2cf7534e5b3f901ef",
+          "catalog": "IZqhIpLl",
+          "page": 5,
+          "source": "api_unverified",
+          "api_offer_id": "pkMkqQqNvp5KSNLFC8VO2"
+        }
+      ]
+    },
+    {
+      "group": 21,
+      "store": "REMA 1000",
+      "name": "MARSIPANEGG 8PK R",
+      "price_ore": 2790,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 23 dokumenterer REMA 1000 marsipanegg 8PK, 128 g, til 27,90, før 39,90. API-headingens 8PK, mengden 128 g og 217,97/kg bekrefter pris for hele pakken; begge NOK-beløp samsvarer i perioden 30.11.–05.12.2026. Ingen forskjell i variant eller vilkår fremgår.",
+      "row_ids": [
+        "ca8845b0b0aa9d69c47882ad1164b008630c42a2016ee0c925771c345cee5a92",
+        "5967ac8e89c3227d6d86e05a65d6017d86c3504e92a484a10d93ebc274ff63fe"
+      ],
+      "merges": [
+        [
+          "ca8845b0b0aa9d69c47882ad1164b008630c42a2016ee0c925771c345cee5a92",
+          "5967ac8e89c3227d6d86e05a65d6017d86c3504e92a484a10d93ebc274ff63fe"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "ca8845b0b0aa9d69c47882ad1164b008630c42a2016ee0c925771c345cee5a92",
+          "catalog": "IZqhIpLl",
+          "page": 23,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "5967ac8e89c3227d6d86e05a65d6017d86c3504e92a484a10d93ebc274ff63fe",
+          "catalog": "IZqhIpLl",
+          "page": 23,
+          "source": "api_unverified",
+          "api_offer_id": "iC3Xn4TBmvD6FvAKvpMM5"
+        }
+      ]
+    },
+    {
+      "group": 22,
+      "store": "REMA 1000",
+      "name": "AVLØPSÅPNER GEL",
+      "price_ore": 5490,
+      "status": "confirmed",
+      "reason": "Samme REMA-side 31 dokumenterer Plumbo avløpsåpner gel, 3 doser, til 54,90, før 69,90. API-tekstens 3 dos og 18,30 pr. beh bekrefter at 54,90 gjelder pakken med tre doser; generic quantity 1 pcs gir ikke en annen dokumentert pakning. Pricing samsvarer i NOK med periode 30.11.–05.12.2026, uten ulike kjøpsvilkår.",
+      "row_ids": [
+        "2ee7b3f0ff55166917df72d1bf6cb6658be2cd96f16a51b3201bb0a9436c090c",
+        "7086a4c9ed1aa2f8d6ee0ed8288990980d4672ac17686d9208968aba19196da9"
+      ],
+      "merges": [
+        [
+          "2ee7b3f0ff55166917df72d1bf6cb6658be2cd96f16a51b3201bb0a9436c090c",
+          "7086a4c9ed1aa2f8d6ee0ed8288990980d4672ac17686d9208968aba19196da9"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "2ee7b3f0ff55166917df72d1bf6cb6658be2cd96f16a51b3201bb0a9436c090c",
+          "catalog": "IZqhIpLl",
+          "page": 31,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "7086a4c9ed1aa2f8d6ee0ed8288990980d4672ac17686d9208968aba19196da9",
+          "catalog": "IZqhIpLl",
+          "page": 31,
+          "source": "api_unverified",
+          "api_offer_id": "28A8cCbMIuToXSb5uMAIV"
+        }
+      ]
+    },
+    {
+      "group": 23,
+      "store": "Extra",
+      "name": "Always Ultra Secure Night",
+      "price_ore": 2095,
+      "status": "unresolved",
+      "reason": "Samme Extra-side 30 dokumenterer Always Ultra Secure Night 16 stk til pakkepris 20,95, med førpris 41,90 i vision og API-råtekst. Vision krever uttrykkelig Coop-medlemskap, viser hyllepris for ikke-medlemmer og begrenser til private husholdninger. API dokumenterer ikke disse vilkårene; avledet member_only=false er ikke bekreftelse på ordinærpris, og strukturert pre_price mangler. Vilkårssamsvaret kan derfor ikke fastslås sikkert.",
+      "row_ids": [
+        "f518af69287ec8804195ad5ab33900fa6adc8d5f23c8c61657811d0e31e2e912",
+        "9beaeae7f72ccaa366c82f057e1ec13ad87a7e62d01f2222f884526961cf9586"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "f518af69287ec8804195ad5ab33900fa6adc8d5f23c8c61657811d0e31e2e912",
+          "catalog": "s6oQX8Lk",
+          "page": 30,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "9beaeae7f72ccaa366c82f057e1ec13ad87a7e62d01f2222f884526961cf9586",
+          "catalog": "s6oQX8Lk",
+          "page": 30,
+          "source": "api_unverified",
+          "api_offer_id": "95FB6CvDG59Ftu7VfUHFp"
+        }
+      ]
+    },
+    {
+      "group": 24,
+      "store": "REMA 1000",
+      "name": "CREAMY CHICKEN",
+      "price_ore": 1990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 30: Begge kilder angir CREAMY CHICKEN fra Dreamies, 40 g, tilbud 19,90, førpris 29,90 og 497,50/kg. API-et dokumenterer én 40-g-pakke. Vision-evidensen oppgir 40 g og x4 som merking på pakken, uten å angi fire pakker til tilbudsprisen. Samme annonse kan samles; råmerkingen x4 må beholdes og skal ikke bli til 4 × 40 g.",
+      "row_ids": [
+        "4de6ce6760b4920ad9006808a09c7aa32ab396745e5ed5a5a7e714e5cf0def8a",
+        "613a36a68edfc9dec22dcc6f5171945de2b3128841a5a5c427c076d019589e36"
+      ],
+      "merges": [
+        [
+          "4de6ce6760b4920ad9006808a09c7aa32ab396745e5ed5a5a7e714e5cf0def8a",
+          "613a36a68edfc9dec22dcc6f5171945de2b3128841a5a5c427c076d019589e36"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "4de6ce6760b4920ad9006808a09c7aa32ab396745e5ed5a5a7e714e5cf0def8a",
+          "catalog": "IZqhIpLl",
+          "page": 30,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "613a36a68edfc9dec22dcc6f5171945de2b3128841a5a5c427c076d019589e36",
+          "catalog": "IZqhIpLl",
+          "page": 30,
+          "source": "api_unverified",
+          "api_offer_id": "IQORNpHzl00NKjqeGcCF6"
+        }
+      ]
+    },
+    {
+      "group": 25,
+      "store": "REMA 1000",
+      "name": "DENTASTIX 7PK",
+      "price_ore": 2990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 30: Navn DENTASTIX 7PK, merke Pedigree, totalvekt 110 g, 29,90, før 36,40 og 271,82/kg samsvarer. API pieces=1 gjelder én pakke; 7PK finnes i begge varenavn. Vision-tillegget 7PK i pakkefeltet gir ikke et annet prisgrunnlag.",
+      "row_ids": [
+        "d1edfee2a6b6fe2640913bda084481eaee937261b3cae6aabf41b9f1a23dcd2e",
+        "d67147cfa8f1c18e1e77520be10fdfeaf62beca9630ba6b5d5b8dec223c170e2"
+      ],
+      "merges": [
+        [
+          "d1edfee2a6b6fe2640913bda084481eaee937261b3cae6aabf41b9f1a23dcd2e",
+          "d67147cfa8f1c18e1e77520be10fdfeaf62beca9630ba6b5d5b8dec223c170e2"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "d1edfee2a6b6fe2640913bda084481eaee937261b3cae6aabf41b9f1a23dcd2e",
+          "catalog": "IZqhIpLl",
+          "page": 30,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "d67147cfa8f1c18e1e77520be10fdfeaf62beca9630ba6b5d5b8dec223c170e2",
+          "catalog": "IZqhIpLl",
+          "page": 30,
+          "source": "api_unverified",
+          "api_offer_id": "MpUh1-h3gpcZgrhDrPcHY"
+        }
+      ]
+    },
+    {
+      "group": 26,
+      "store": "REMA 1000",
+      "name": "UTVALGTE KJØTTPRODUKTER",
+      "price_ore": 5990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 19: Begge viser annonsen UTVALGTE KJØTTPRODUKTER, Nordfjord/Solvinge, 550–600 g, pris 59,90 og enhetsprisintervallet 99,83–108,91/kg. API oppgir én enhet med nettopp vektintervallet; vision sier PR. STK. Dette bekrefter samme utvalgsannonse, ikke at alle variantene er samme produkt. Behold LÅST PRIS og hele intervallet fra vision; ikke opprett en udokumentert kampanjeperiode.",
+      "row_ids": [
+        "0bd6938f2878044ff03e8874a8dc58886e8d557672f21e03f1a97941f896821b",
+        "eaf5ca5089ab7ab3c9614314511dc32b512fdd725da053797f14dba7b9fcdafd"
+      ],
+      "merges": [
+        [
+          "0bd6938f2878044ff03e8874a8dc58886e8d557672f21e03f1a97941f896821b",
+          "eaf5ca5089ab7ab3c9614314511dc32b512fdd725da053797f14dba7b9fcdafd"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "0bd6938f2878044ff03e8874a8dc58886e8d557672f21e03f1a97941f896821b",
+          "catalog": "IZqhIpLl",
+          "page": 19,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "eaf5ca5089ab7ab3c9614314511dc32b512fdd725da053797f14dba7b9fcdafd",
+          "catalog": "IZqhIpLl",
+          "page": 19,
+          "source": "api_unverified",
+          "api_offer_id": "vX3-hWxOangUXo4RDtLbN"
+        }
+      ]
+    },
+    {
+      "group": 27,
+      "store": "REMA 1000",
+      "name": "UTVALGTE KYLLINGPRODUKTER",
+      "price_ore": 5990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 19: UTVALGTE KYLLINGPRODUKTER fra Solvinge har samme 700–800-g-intervall, tilbud 59,90 og 74,88–85,57/kg i begge kilder. API pieces=1 støtter vision PR. STK. Vision-førprisen 69,90–78,90 er et bevart intervall; API har ingen enkelt førpris som motsier det. Samle annonsen uten å utlede én førprisprosent eller kampanjedato.",
+      "row_ids": [
+        "240052647c17f6311529b40a786604ed8a7f2ee32e24a25383793d08bc9505b1",
+        "b2de7a6e9130a8c3dac3ce381e4d71f1fb2ea6f733417bd5e71f8cdb821285a0"
+      ],
+      "merges": [
+        [
+          "240052647c17f6311529b40a786604ed8a7f2ee32e24a25383793d08bc9505b1",
+          "b2de7a6e9130a8c3dac3ce381e4d71f1fb2ea6f733417bd5e71f8cdb821285a0"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "240052647c17f6311529b40a786604ed8a7f2ee32e24a25383793d08bc9505b1",
+          "catalog": "IZqhIpLl",
+          "page": 19,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "b2de7a6e9130a8c3dac3ce381e4d71f1fb2ea6f733417bd5e71f8cdb821285a0",
+          "catalog": "IZqhIpLl",
+          "page": 19,
+          "source": "api_unverified",
+          "api_offer_id": "wgoavJJBTCUr-n5JZx9mN"
+        }
+      ]
+    },
+    {
+      "group": 28,
+      "store": "REMA 1000",
+      "name": "Stange sauser",
+      "price_ore": 2990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 14: STANGE SAUSER/Stange sauser er samme navn med ulik bruk av store bokstaver. Begge oppgir Stange, 250 ml, 29,90, før 35,00 og 119,60–140,00/l. API dokumenterer én 250-ml-enhet og vision PR. STK. Ingen dokumentert forskjell i prisgrunnlag eller vilkår.",
+      "row_ids": [
+        "209bf9b6ceb3dc7689cb7f759759097e1df8b258f97552276dc62fc92e121d9a",
+        "ee9af8118b36921ef55ba74f8fc887c453392fd56d9008bd6d09083d528e613d"
+      ],
+      "merges": [
+        [
+          "209bf9b6ceb3dc7689cb7f759759097e1df8b258f97552276dc62fc92e121d9a",
+          "ee9af8118b36921ef55ba74f8fc887c453392fd56d9008bd6d09083d528e613d"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "209bf9b6ceb3dc7689cb7f759759097e1df8b258f97552276dc62fc92e121d9a",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "ee9af8118b36921ef55ba74f8fc887c453392fd56d9008bd6d09083d528e613d",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "api_unverified",
+          "api_offer_id": "GsnrKusnEyn6ga0nBiSUJ"
+        }
+      ]
+    },
+    {
+      "group": 29,
+      "store": "REMA 1000",
+      "name": "STRYNSKINKE",
+      "price_ore": 9900,
+      "status": "confirmed",
+      "reason": "Rad 2, vision på REMA-katalog IZqhIpLl side 29, og rad 3, API på side 16 i samme katalog, dokumenterer STRYNSKINKE fra Nordfjord, 2 × 150 g til samlet 99,00, 330,00/kg. Vision sier uttrykkelig 2 FOR 99,00; API dokumenterer pieces=2 og 150 g per enhet. Dette er samme dokumenterte flerkjøp gjentatt i katalogen. Rad 1 på side 16 blir stående uavklart: uncertain=true og den ugyldige enhetspristeksten 330,00,00/kg skal ikke korrigeres eller godkjennes stilletiende.",
+      "row_ids": [
+        "95a80685826302e9a22cd5eba2f9623fef342b99201c960ada949738573a6d1c",
+        "21eb51637b1d9cfe06a268a608d71d7a9fb74829f097a3bfa24947980f3d9438",
+        "d531182658b13c405f57de9b13fcb150080b3cf5d394a4a6933304a8d0e68b0b"
+      ],
+      "merges": [
+        [
+          "21eb51637b1d9cfe06a268a608d71d7a9fb74829f097a3bfa24947980f3d9438",
+          "d531182658b13c405f57de9b13fcb150080b3cf5d394a4a6933304a8d0e68b0b"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "95a80685826302e9a22cd5eba2f9623fef342b99201c960ada949738573a6d1c",
+          "catalog": "IZqhIpLl",
+          "page": 16,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "21eb51637b1d9cfe06a268a608d71d7a9fb74829f097a3bfa24947980f3d9438",
+          "catalog": "IZqhIpLl",
+          "page": 29,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "d531182658b13c405f57de9b13fcb150080b3cf5d394a4a6933304a8d0e68b0b",
+          "catalog": "IZqhIpLl",
+          "page": 16,
+          "source": "api_unverified",
+          "api_offer_id": "aSnSxCkYl2wJpjlXssMAD"
+        }
+      ]
+    },
+    {
+      "group": 30,
+      "store": "Extra",
+      "name": "Coop brus",
+      "price_ore": 2950,
+      "status": "confirmed",
+      "reason": "Extra-katalog s6oQX8Lk side 27: Begge beskriver Coop brus 1,5 l, to flasker for 29,50 pluss pant, fra 9,83/l og separat flaskepris 17,40–19,40. API pieces=2 dokumenterer prisgrunnlaget; det antas ikke fra ukjent basis. Behold Plukk & miks fra vision og hele enkeltprisintervallet. Ingen entydig prosentbesparelse kan beregnes fra intervallet.",
+      "row_ids": [
+        "7cc9e48e292ad4f013fde5e3ac7113bfabe3122071d70d1efe6a9cb1948afbeb",
+        "9813e63fb635087eac924d1b75ec205705a532f741539b7bf5f5bdf09366c0d5"
+      ],
+      "merges": [
+        [
+          "7cc9e48e292ad4f013fde5e3ac7113bfabe3122071d70d1efe6a9cb1948afbeb",
+          "9813e63fb635087eac924d1b75ec205705a532f741539b7bf5f5bdf09366c0d5"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "7cc9e48e292ad4f013fde5e3ac7113bfabe3122071d70d1efe6a9cb1948afbeb",
+          "catalog": "s6oQX8Lk",
+          "page": 27,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "9813e63fb635087eac924d1b75ec205705a532f741539b7bf5f5bdf09366c0d5",
+          "catalog": "s6oQX8Lk",
+          "page": 27,
+          "source": "api_unverified",
+          "api_offer_id": "VKzhZ-7Xy4ScCIIGje0D3"
+        }
+      ]
+    },
+    {
+      "group": 31,
+      "store": "REMA 1000",
+      "name": "POTETGULL",
+      "price_ore": 2490,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 5: POTETGULL fra Maarud samsvarer på 240–250 g, 24,90, før 41,90 og 99,60–103,75/kg. API pieces=1 med samme vektintervall dokumenterer én pakke, kompatibelt med vision PR. STK. Samle annonse-kildene og bevar variant-/vektintervallet.",
+      "row_ids": [
+        "51f0abe886dc86088bcc312c7d407730e23bd5a6e3715d120fb89e522132f215",
+        "b4d10a7886e6659ffcdc7c77d9e92688d4e139c4871271bd13ab2f3da8fe0fee"
+      ],
+      "merges": [
+        [
+          "51f0abe886dc86088bcc312c7d407730e23bd5a6e3715d120fb89e522132f215",
+          "b4d10a7886e6659ffcdc7c77d9e92688d4e139c4871271bd13ab2f3da8fe0fee"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "51f0abe886dc86088bcc312c7d407730e23bd5a6e3715d120fb89e522132f215",
+          "catalog": "IZqhIpLl",
+          "page": 5,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "b4d10a7886e6659ffcdc7c77d9e92688d4e139c4871271bd13ab2f3da8fe0fee",
+          "catalog": "IZqhIpLl",
+          "page": 5,
+          "source": "api_unverified",
+          "api_offer_id": "DsbJSw0GXYsqs_QMEBUuk"
+        }
+      ]
+    },
+    {
+      "group": 32,
+      "store": "REMA 1000",
+      "name": "SJOKOLADE STORPLATER",
+      "price_ore": 2990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 4: SJOKOLADE STORPLATER, Freia/Nidar/Stratos, 150–200 g, tilbud 29,90, førprisintervallet 46,90–49,90 og 149,50–199,33/kg finnes i begge kilder. API pieces=1 støtter PR. STK. Dette gjelder samme utvalgsannonse; behold førpris- og størrelsesintervallene og ikke erstatt dem med en enkelt rabattprosent.",
+      "row_ids": [
+        "97c90844f9939f5bb1eb0ea70f6eebe57a5653288c9d476a2970551fafd56c0d",
+        "656940e52f4c9b5c61f41ef5b5707965aa2183c558239386dfb79dad8b68b6b3"
+      ],
+      "merges": [
+        [
+          "97c90844f9939f5bb1eb0ea70f6eebe57a5653288c9d476a2970551fafd56c0d",
+          "656940e52f4c9b5c61f41ef5b5707965aa2183c558239386dfb79dad8b68b6b3"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "97c90844f9939f5bb1eb0ea70f6eebe57a5653288c9d476a2970551fafd56c0d",
+          "catalog": "IZqhIpLl",
+          "page": 4,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "656940e52f4c9b5c61f41ef5b5707965aa2183c558239386dfb79dad8b68b6b3",
+          "catalog": "IZqhIpLl",
+          "page": 4,
+          "source": "api_unverified",
+          "api_offer_id": "yDtKx0-Oe5sBN7xfxA3Ex"
+        }
+      ]
+    },
+    {
+      "group": 33,
+      "store": "Extra",
+      "name": "Freia Smil Chewies",
+      "price_ore": 4000,
+      "status": "confirmed",
+      "reason": "Extra-katalog s6oQX8Lk side 24: Begge viser Freia Smil Chewies, 110 g per pakke, samlet 40,00, fra 181,82/kg og enkeltpris 24,90. Vision sier 2 for, og API pieces=2 dokumenterer to 110-g-pakker til totalprisen. Dermed er også prisgrunnlaget dokumentert, selv om den normaliserte API-raden har basis unknown. Samle kildene og bevar to-for-vilkåret.",
+      "row_ids": [
+        "7baaef1508fba876f5c03e279bfce397eeeca4969f42b78760930cf1e80cffea",
+        "95592d643052ae471d292f4fa339136287c623ed3af8bf93b9ea5865cd26c11f"
+      ],
+      "merges": [
+        [
+          "7baaef1508fba876f5c03e279bfce397eeeca4969f42b78760930cf1e80cffea",
+          "95592d643052ae471d292f4fa339136287c623ed3af8bf93b9ea5865cd26c11f"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "7baaef1508fba876f5c03e279bfce397eeeca4969f42b78760930cf1e80cffea",
+          "catalog": "s6oQX8Lk",
+          "page": 24,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "95592d643052ae471d292f4fa339136287c623ed3af8bf93b9ea5865cd26c11f",
+          "catalog": "s6oQX8Lk",
+          "page": 24,
+          "source": "api_unverified",
+          "api_offer_id": "kyVnzIdCrniXVaJhTFMzu"
+        }
+      ]
+    },
+    {
+      "group": 34,
+      "store": "REMA 1000",
+      "name": "Fryst hel kalkun",
+      "price_ore": 8900,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 15: FRYST HEL KALKUN fra Stange og 89,00 pr. kg står uttrykkelig i både vision-evidens og API-beskrivelse. API quantity=1 kg er kompatibelt med dette dokumenterte kiloprisgrunnlaget. Det påstås ingen pris for en hel kalkun eller en fysisk ettkilospakke.",
+      "row_ids": [
+        "84407d89f00a20f81b610c377ce95165f08d499d5dbf9eaef9f0ffd0f445e5b5",
+        "9b0b28fd78c3a5519a5c1ab588ccfc6f6efd70e1037f364cd1951f9016684eb3"
+      ],
+      "merges": [
+        [
+          "84407d89f00a20f81b610c377ce95165f08d499d5dbf9eaef9f0ffd0f445e5b5",
+          "9b0b28fd78c3a5519a5c1ab588ccfc6f6efd70e1037f364cd1951f9016684eb3"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "84407d89f00a20f81b610c377ce95165f08d499d5dbf9eaef9f0ffd0f445e5b5",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "9b0b28fd78c3a5519a5c1ab588ccfc6f6efd70e1037f364cd1951f9016684eb3",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "api_unverified",
+          "api_offer_id": "A4KkG74f2IzQIOj_Ridfr"
+        }
+      ]
+    },
+    {
+      "group": 35,
+      "store": "REMA 1000",
+      "name": "Hel kalkun",
+      "price_ore": 7900,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 15: HEL KALKUN fra Prior, fryst, 79,00 pr. kg er identisk i begge kildetekster. Vision viser CA.5,4KG som omtrentlig varevekt; API oppgir 1 kg samtidig som beskrivelsen uttrykkelig sier 79,00 pr. kg. Dette er samme kilopristilbud, ikke forskjellige 5,4-kg- og 1-kg-pakkepriser. Behold omtrentlig vekt og beregn ingen helpris.",
+      "row_ids": [
+        "35d773dd0ec88060e4d331d8ac51d64a25e52c6e45663814412077034770eef6",
+        "3da1d45c50f8cfabdd87010d339cffca7df7cd42fc9bf4f55593890228d2f6fa"
+      ],
+      "merges": [
+        [
+          "35d773dd0ec88060e4d331d8ac51d64a25e52c6e45663814412077034770eef6",
+          "3da1d45c50f8cfabdd87010d339cffca7df7cd42fc9bf4f55593890228d2f6fa"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "35d773dd0ec88060e4d331d8ac51d64a25e52c6e45663814412077034770eef6",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "3da1d45c50f8cfabdd87010d339cffca7df7cd42fc9bf4f55593890228d2f6fa",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "api_unverified",
+          "api_offer_id": "Z2gg94EqhAqbvLDd8RXNy"
+        }
+      ]
+    },
+    {
+      "group": 36,
+      "store": "REMA 1000",
+      "name": "Kalkun sousvide",
+      "price_ore": 34900,
+      "status": "unresolved",
+      "reason": "REMA-katalog IZqhIpLl side 15: KALKUN SOUSVIDE/Stange og 349,00 pr. kg samsvarer. Vision-evidensen identifiserer imidlertid pakningsvarianten som Sous vide Kalkunfilet Med krydder, mens API-et bare sier KALKUN SOUSVIDE/Stange. Lagrede data bekrefter ikke den spesifikke filet-/kryddervarianten i API-et. Kildene er nærliggende, men varianten må avklares før en sikker sammenslåing.",
+      "row_ids": [
+        "dadb364b3749b7881205bfa8e69a54791d0366815152f6273e228a3fe5d9dd51",
+        "2a902c0965d3799d5e6b71d2a41e9e0e1d0e24a79f2641660a4e760f0f8aa665"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "dadb364b3749b7881205bfa8e69a54791d0366815152f6273e228a3fe5d9dd51",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "2a902c0965d3799d5e6b71d2a41e9e0e1d0e24a79f2641660a4e760f0f8aa665",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "api_unverified",
+          "api_offer_id": "9QQooKLpQ3NRWWKNRRRxi"
+        }
+      ]
+    },
+    {
+      "group": 37,
+      "store": "REMA 1000",
+      "name": "Kalkunbryst",
+      "price_ore": 21990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 15: KALKUNBRYST fra Prior, fryst, med 219,90 pr. kg er eksplisitt og likt i vision-evidensen og API-beskrivelsen. API quantity=1 kg støtter det uttalte kiloprisgrunnlaget, uten at en fysisk pakkestørrelse eller helpris antas.",
+      "row_ids": [
+        "e067ecd7fbc52ad196a069dcc0716aa13e713674c3e11c1b9ba52a9c0aac3de1",
+        "50c55fb757dc846d14bd25420ab275533ac55469ebad786f76d2cff7d3e6096f"
+      ],
+      "merges": [
+        [
+          "e067ecd7fbc52ad196a069dcc0716aa13e713674c3e11c1b9ba52a9c0aac3de1",
+          "50c55fb757dc846d14bd25420ab275533ac55469ebad786f76d2cff7d3e6096f"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "e067ecd7fbc52ad196a069dcc0716aa13e713674c3e11c1b9ba52a9c0aac3de1",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "50c55fb757dc846d14bd25420ab275533ac55469ebad786f76d2cff7d3e6096f",
+          "catalog": "IZqhIpLl",
+          "page": 15,
+          "source": "api_unverified",
+          "api_offer_id": "npWNnlITOSFS9ufqxx9cX"
+        }
+      ]
+    },
+    {
+      "group": 38,
+      "store": "REMA 1000",
+      "name": "KRYDRET TYNNRIBBE",
+      "price_ore": 15900,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 12: KRYDRET TYNNRIBBE, REMA 1000, og 159,00 pr. kg samsvarer ordrett i evidens og API-beskrivelse. API quantity=1 kg er kompatibelt med den eksplisitte kiloprisen. Ingen forskjell i variant eller vilkår er dokumentert.",
+      "row_ids": [
+        "d45507bffa1968d37ae4afebc1c769f877fc62ceea2ed1929e5236fb567d0810",
+        "e0309254aaafb1105e3b31afe468f0517c869181447d31578c879e4a40ac38c5"
+      ],
+      "merges": [
+        [
+          "d45507bffa1968d37ae4afebc1c769f877fc62ceea2ed1929e5236fb567d0810",
+          "e0309254aaafb1105e3b31afe468f0517c869181447d31578c879e4a40ac38c5"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "d45507bffa1968d37ae4afebc1c769f877fc62ceea2ed1929e5236fb567d0810",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "e0309254aaafb1105e3b31afe468f0517c869181447d31578c879e4a40ac38c5",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "api_unverified",
+          "api_offer_id": "TaNXJ4c5AG0mWlnwB0LaC"
+        }
+      ]
+    },
+    {
+      "group": 39,
+      "store": "REMA 1000",
+      "name": "Ternet bacon 2PK",
+      "price_ore": 4290,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 14: TERNET BACON 2PK fra Nordfjord, totalvekt 250 g, pris 42,90 og 171,60/kg samsvarer. 2PK står i begge varenavn; vision utdyper at pakken består av 2 × 125 g. API pieces=1 gjelder én slik 250-g-pakke. Ikke gang opp til to 250-g-pakker.",
+      "row_ids": [
+        "54de2881bc095405c09a7d301736f2c0b688fbfad1f4286ca40788430682155b",
+        "9d7ba490aa27f699d9f90b1cc41bfa9efee5db21d1853813645d31389a7f08c4"
+      ],
+      "merges": [
+        [
+          "54de2881bc095405c09a7d301736f2c0b688fbfad1f4286ca40788430682155b",
+          "9d7ba490aa27f699d9f90b1cc41bfa9efee5db21d1853813645d31389a7f08c4"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "54de2881bc095405c09a7d301736f2c0b688fbfad1f4286ca40788430682155b",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "9d7ba490aa27f699d9f90b1cc41bfa9efee5db21d1853813645d31389a7f08c4",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "api_unverified",
+          "api_offer_id": "VGMVjoT21PAFtwugKrsdS"
+        }
+      ]
+    },
+    {
+      "group": 40,
+      "store": "REMA 1000",
+      "name": "TYNNRIBBE",
+      "price_ore": 16900,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 12: TYNNRIBBE, REMA 1000, 169,00 pr. kg står likt i begge kildetekster. API quantity=1 kg bekrefter kiloprisgrunnlaget; dette er ikke samme tilbud som KRYDRET TYNNRIBBE til 159,00/kg i en annen gruppe.",
+      "row_ids": [
+        "1f6e44b570058c84943f3ec4c44796095bac6e8800bb811610f4702e8644d718",
+        "df9e1c1fb9c07cecf44cc0f6ea989e5e0304a1180a85f9f22f03b07fc0b619d4"
+      ],
+      "merges": [
+        [
+          "1f6e44b570058c84943f3ec4c44796095bac6e8800bb811610f4702e8644d718",
+          "df9e1c1fb9c07cecf44cc0f6ea989e5e0304a1180a85f9f22f03b07fc0b619d4"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "1f6e44b570058c84943f3ec4c44796095bac6e8800bb811610f4702e8644d718",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "df9e1c1fb9c07cecf44cc0f6ea989e5e0304a1180a85f9f22f03b07fc0b619d4",
+          "catalog": "IZqhIpLl",
+          "page": 12,
+          "source": "api_unverified",
+          "api_offer_id": "dSIFHjN7Ian9gIpJP3Ax-"
+        }
+      ]
+    },
+    {
+      "group": 41,
+      "store": "REMA 1000",
+      "name": "LAKSEFILET FERSK",
+      "price_ore": 16990,
+      "status": "unresolved",
+      "reason": "REMA-katalog IZqhIpLl side 19: LAKSEFILET FERSK, Gode hav, 650 g, 169,90 og 261,38/kg samsvarer, og API pieces=1 passer én pakke. Vision angir imidlertid det uttrykkelige tilgjengelighetsvilkåret PARTI-VARE!, som ikke er dokumentert i API-beskrivelsen. Behold begge rader og parti-vare-vilkåret til kildekoblingen/vilkårene er avklart; ukjent API-basis alene brukes ikke som godkjenning.",
+      "row_ids": [
+        "f5bbdef05129afc171020ce35b644a931c0cf861424ce6ed3d2e6d2369c797a7",
+        "da3505f24d2431b8a81ce581d0a0c72a62851d58589217fd599bd7de2c75ae83"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "f5bbdef05129afc171020ce35b644a931c0cf861424ce6ed3d2e6d2369c797a7",
+          "catalog": "IZqhIpLl",
+          "page": 19,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "da3505f24d2431b8a81ce581d0a0c72a62851d58589217fd599bd7de2c75ae83",
+          "catalog": "IZqhIpLl",
+          "page": 19,
+          "source": "api_unverified",
+          "api_offer_id": "JYfUACh28W7lIId-VEOdJ"
+        }
+      ]
+    },
+    {
+      "group": 42,
+      "store": "REMA 1000",
+      "name": "Lutefisk helside",
+      "price_ore": 19900,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 14: LUTEFISK HELSIDE, REMA 1000, 199,00 pr. kg og råmerknaden DB, 27.11 finnes i både vision og API-beskrivelse. API quantity=1 kg er kompatibelt med eksplisitt kilopris. DB-merknaden beholdes ordrett og gjøres ikke om til en ny gyldighetsdato.",
+      "row_ids": [
+        "585431159b5e95bfbd3c83f704c0056d65f352a7743eeee8cd3da793ceac39fa",
+        "a945ff2d2006d4427405b23a0b226f68f66c04bc0608a6670c32d87cbef1c823"
+      ],
+      "merges": [
+        [
+          "585431159b5e95bfbd3c83f704c0056d65f352a7743eeee8cd3da793ceac39fa",
+          "a945ff2d2006d4427405b23a0b226f68f66c04bc0608a6670c32d87cbef1c823"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "585431159b5e95bfbd3c83f704c0056d65f352a7743eeee8cd3da793ceac39fa",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "a945ff2d2006d4427405b23a0b226f68f66c04bc0608a6670c32d87cbef1c823",
+          "catalog": "IZqhIpLl",
+          "page": 14,
+          "source": "api_unverified",
+          "api_offer_id": "1wd23PQaSZqQ_h1qqaYVr"
+        }
+      ]
+    },
+    {
+      "group": 43,
+      "store": "REMA 1000",
+      "name": "AVOCADO MODEN 2PK",
+      "price_ore": 2990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 9: AVOCADO MODEN 2PK fra BAMA, totalvekt 320 g, 29,90 og 93,44/kg samsvarer. 2PK står i begge navn, mens API pieces=1 dokumenterer én 320-g-pakke. Det er ikke grunnlag for å doble til fire avocadoer eller 640 g.",
+      "row_ids": [
+        "d0d31bceb4d1a0058747e29d523d02e549d62617a12928fe67287bb4cbef24fb",
+        "16bdd48719aed5d6d0d7aeb09ec5d82b5541ed4ef21f312e4c73cb5e1a25d555"
+      ],
+      "merges": [
+        [
+          "d0d31bceb4d1a0058747e29d523d02e549d62617a12928fe67287bb4cbef24fb",
+          "16bdd48719aed5d6d0d7aeb09ec5d82b5541ed4ef21f312e4c73cb5e1a25d555"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "d0d31bceb4d1a0058747e29d523d02e549d62617a12928fe67287bb4cbef24fb",
+          "catalog": "IZqhIpLl",
+          "page": 9,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "16bdd48719aed5d6d0d7aeb09ec5d82b5541ed4ef21f312e4c73cb5e1a25d555",
+          "catalog": "IZqhIpLl",
+          "page": 9,
+          "source": "api_unverified",
+          "api_offer_id": "AB27Dfctu3f_a87hwrJdX"
+        }
+      ]
+    },
+    {
+      "group": 44,
+      "store": "Extra",
+      "name": "Coop norske mandelpoteter",
+      "price_ore": 1490,
+      "status": "confirmed",
+      "reason": "Extra-katalog s6oQX8Lk, vision på sidene 7 og 11: Begge viser Coop norske mandelpoteter, 1,5 kg til 14,90 per pose/pakke og 9,93/kg. Pr pose i første evidens og Pr pk i andre beskriver samme pakkebaserte tilbud. Ingen annen størrelse, medlemsbetingelse eller pris er dokumentert; dette er en gjentatt annonse i samme katalog.",
+      "row_ids": [
+        "65f54bb87dca399a76c69d533c9c7b39b91f6e4729d9ed2e26827a6a6496670e",
+        "069f7dd4f598cd2e9a7acc1458b732ba289e5e286bc9353739c1a787a95cf707"
+      ],
+      "merges": [
+        [
+          "65f54bb87dca399a76c69d533c9c7b39b91f6e4729d9ed2e26827a6a6496670e",
+          "069f7dd4f598cd2e9a7acc1458b732ba289e5e286bc9353739c1a787a95cf707"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "65f54bb87dca399a76c69d533c9c7b39b91f6e4729d9ed2e26827a6a6496670e",
+          "catalog": "s6oQX8Lk",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "069f7dd4f598cd2e9a7acc1458b732ba289e5e286bc9353739c1a787a95cf707",
+          "catalog": "s6oQX8Lk",
+          "page": 11,
+          "source": "vision",
+          "api_offer_id": null
+        }
+      ]
+    },
+    {
+      "group": 45,
+      "store": "REMA 1000",
+      "name": "HODEKÅL",
+      "price_ore": 990,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 10: HODEKÅL fra BAMA med 9,90 pr. kg er eksplisitt identisk i vision-evidens og API-beskrivelse. API quantity=1 kg støtter det dokumenterte kiloprisgrunnlaget. Ingen pakkepris utledes.",
+      "row_ids": [
+        "61b7d9cc8810936934480977a027b06dbdc0c63dc9ead6b885392e9a19191f01",
+        "176f864febdf7306f4ef2afeb11031defb27a5a11b1559d10e4b40570243ad31"
+      ],
+      "merges": [
+        [
+          "61b7d9cc8810936934480977a027b06dbdc0c63dc9ead6b885392e9a19191f01",
+          "176f864febdf7306f4ef2afeb11031defb27a5a11b1559d10e4b40570243ad31"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "61b7d9cc8810936934480977a027b06dbdc0c63dc9ead6b885392e9a19191f01",
+          "catalog": "IZqhIpLl",
+          "page": 10,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "176f864febdf7306f4ef2afeb11031defb27a5a11b1559d10e4b40570243ad31",
+          "catalog": "IZqhIpLl",
+          "page": 10,
+          "source": "api_unverified",
+          "api_offer_id": "2uXR04-raWWbL9K3hQt77"
+        }
+      ]
+    },
+    {
+      "group": 46,
+      "store": "REMA 1000",
+      "name": "KIWI 6PK",
+      "price_ore": 2490,
+      "status": "confirmed",
+      "reason": "REMA-katalog IZqhIpLl side 11: KIWI 6PK fra BAMA, totalvekt 450 g, pris 24,90 og 55,33/kg samsvarer. 6PK står i begge navn; API pieces=1 gjelder én slik pakke. Vision-omskrivingen 6PK, 450 g gir ikke seks 450-g-pakker.",
+      "row_ids": [
+        "f47cc1440ec8110b4c039b0a7367e27d24df1f3576178209f96d381ba3927d2a",
+        "7b0f39587b67eede1f308be43d92685b1a3b7944aa77e3f3e48c9802caeba02f"
+      ],
+      "merges": [
+        [
+          "f47cc1440ec8110b4c039b0a7367e27d24df1f3576178209f96d381ba3927d2a",
+          "7b0f39587b67eede1f308be43d92685b1a3b7944aa77e3f3e48c9802caeba02f"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "f47cc1440ec8110b4c039b0a7367e27d24df1f3576178209f96d381ba3927d2a",
+          "catalog": "IZqhIpLl",
+          "page": 11,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "7b0f39587b67eede1f308be43d92685b1a3b7944aa77e3f3e48c9802caeba02f",
+          "catalog": "IZqhIpLl",
+          "page": 11,
+          "source": "api_unverified",
+          "api_offer_id": "3ANOSOig2Bo3JPBsl0eYY"
+        }
+      ]
+    },
+    {
+      "group": 47,
+      "store": "REMA 1000",
+      "name": "KÅLROT",
+      "price_ore": 890,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 gjelder KÅLROT fra BAMA på REMA side 10 i katalog IZqhIpLl. Vision oppgir 8,90 kr pr. kg, og API-beskrivelsen oppgir uttrykkelig samme kilopris med pricing.price 8,90 NOK og quantity 1 kg. Kildene har forenlig variant og prisgrunnlag. API-perioden er 30. november–5. desember 2026 i Oslo.",
+      "row_ids": [
+        "0ee76924022528521d4f623e16b487ae3a2eaee38ed3f51adaf2110504dc313c",
+        "19ba92fd44b0c1ae2407cc8c91f0ffd4a26c94d5f5197abdd4284187178c469c"
+      ],
+      "merges": [
+        [
+          "0ee76924022528521d4f623e16b487ae3a2eaee38ed3f51adaf2110504dc313c",
+          "19ba92fd44b0c1ae2407cc8c91f0ffd4a26c94d5f5197abdd4284187178c469c"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "0ee76924022528521d4f623e16b487ae3a2eaee38ed3f51adaf2110504dc313c",
+          "catalog": "IZqhIpLl",
+          "page": 10,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "19ba92fd44b0c1ae2407cc8c91f0ffd4a26c94d5f5197abdd4284187178c469c",
+          "catalog": "IZqhIpLl",
+          "page": 10,
+          "source": "api_unverified",
+          "api_offer_id": "cmqrPdJ4cI8bW0IHtFoA5"
+        }
+      ]
+    },
+    {
+      "group": 48,
+      "store": "REMA 1000",
+      "name": "MANGO MODEN 2PK",
+      "price_ore": 2990,
+      "status": "unresolved",
+      "reason": "MANGO MODEN 2PK, BAMA, 600 g, side 11 og beløpet 29,90 kr samsvarer. Vision merker prisen som pakkepris, mens API-raden har ukjent prisgrunnlag og teksten oppgir bare enhetsprisen 49,83 kr pr. kg. API-beskrivelsen dokumenterer ikke uttrykkelig hva beløpet 29,90 gjelder. Prisgrunnlaget må avklares før sammenslåing.",
+      "row_ids": [
+        "985dbd0cd2925c3f4c0e7b38905cea7ab45c6129fc8d0f78ebeedf77d6e9d843",
+        "dc0d277a9c259cc7b2e788f9e771f2580593444d001f0aa4ce8e0862d8cb6e9c"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "985dbd0cd2925c3f4c0e7b38905cea7ab45c6129fc8d0f78ebeedf77d6e9d843",
+          "catalog": "IZqhIpLl",
+          "page": 11,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "dc0d277a9c259cc7b2e788f9e771f2580593444d001f0aa4ce8e0862d8cb6e9c",
+          "catalog": "IZqhIpLl",
+          "page": 11,
+          "source": "api_unverified",
+          "api_offer_id": "dxciNLi8qRke0TWhA1wx0"
+        }
+      ]
+    },
+    {
+      "group": 49,
+      "store": "REMA 1000",
+      "name": "RØDKÅL",
+      "price_ore": 990,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 viser RØDKÅL fra BAMA på REMA side 10 i katalog IZqhIpLl. Vision og API-beskrivelsen dokumenterer begge 9,90 kr pr. kg, og API har pricing.price 9,90 NOK samt quantity 1 kg. Prisgrunnlaget er derfor dokumentert i råteksten selv om den bearbeidede API-raden er merket unknown. API-perioden er 30. november–5. desember 2026.",
+      "row_ids": [
+        "97e38c86502ae4ca2a25d560affa8404ba0f7443155185fa98414882a909674d",
+        "6e6f0f3bbbf7870546c29d7249b409881a54de04b0bc239306ca40b5914baa63"
+      ],
+      "merges": [
+        [
+          "97e38c86502ae4ca2a25d560affa8404ba0f7443155185fa98414882a909674d",
+          "6e6f0f3bbbf7870546c29d7249b409881a54de04b0bc239306ca40b5914baa63"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "97e38c86502ae4ca2a25d560affa8404ba0f7443155185fa98414882a909674d",
+          "catalog": "IZqhIpLl",
+          "page": 10,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "6e6f0f3bbbf7870546c29d7249b409881a54de04b0bc239306ca40b5914baa63",
+          "catalog": "IZqhIpLl",
+          "page": 10,
+          "source": "api_unverified",
+          "api_offer_id": "sI69z8I23DCKmafj7eNXs"
+        }
+      ]
+    },
+    {
+      "group": 50,
+      "store": "Extra",
+      "name": "Xtra klementiner i nett",
+      "price_ore": 1490,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 gjelder Xtra klementiner i nett på Extra side 11 i katalog s6oQX8Lk. Begge kilder dokumenterer 1 kg og pr nett til 14,90 kr. Merket Xtra fremgår av navnet, og API beskriver uttrykkelig Pr nett. Teksten Vårt billigste alternativ er også bevart i vision-beviset. API-perioden er 30. november–6. desember 2026.",
+      "row_ids": [
+        "476979c2217e96c1e1f23ef02f93ab1c3f47a48dbeb03ace757a389c4adeaf09",
+        "0a192059da79d755bdd4d0934da8016938e889857ce5023acae46f7431bcdc81"
+      ],
+      "merges": [
+        [
+          "476979c2217e96c1e1f23ef02f93ab1c3f47a48dbeb03ace757a389c4adeaf09",
+          "0a192059da79d755bdd4d0934da8016938e889857ce5023acae46f7431bcdc81"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "476979c2217e96c1e1f23ef02f93ab1c3f47a48dbeb03ace757a389c4adeaf09",
+          "catalog": "s6oQX8Lk",
+          "page": 11,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "0a192059da79d755bdd4d0934da8016938e889857ce5023acae46f7431bcdc81",
+          "catalog": "s6oQX8Lk",
+          "page": 11,
+          "source": "api_unverified",
+          "api_offer_id": "CuYrPOl4bECJW0cinjGr9"
+        }
+      ]
+    },
+    {
+      "group": 51,
+      "store": "REMA 1000",
+      "name": "MATFLØTE 18 %",
+      "price_ore": 2240,
+      "status": "unresolved",
+      "reason": "MATFLØTE 18 %, Tine, 0,3 l og 22,40 kr samsvarer på REMA side 7. Vision angir pakkepris og forbehold om prisendringer. API har ukjent prisgrunnlag, og teksten 74,67 pr. l er en enhetspris. Den fastslår ikke uttrykkelig prisgrunnlaget for 22,40 kr. Visionens forbehold må også bevares ved en eventuell avklaring.",
+      "row_ids": [
+        "e5de72d7692877344b9ae95becce2987c290abd4c3d56d023c0224d7b3d3cc22",
+        "08b1358fcf69e63a04e5cfbac292fa908dcf69fcf95a86d5fcc61228e1005630"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "e5de72d7692877344b9ae95becce2987c290abd4c3d56d023c0224d7b3d3cc22",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "08b1358fcf69e63a04e5cfbac292fa908dcf69fcf95a86d5fcc61228e1005630",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "api_unverified",
+          "api_offer_id": "ApMzNyJV6WlA8OMbqz2rb"
+        }
+      ]
+    },
+    {
+      "group": 52,
+      "store": "REMA 1000",
+      "name": "YOGHURT 8PK",
+      "price_ore": 3490,
+      "status": "unresolved",
+      "reason": "YOGHURT 8PK fra Tine til 34,90 kr er oppført på samme REMA-side 17. Vision og API-beskrivelse oppgir 8x125 g, men API quantity oppgir 125 g og pieces 1. API-prisgrunnlaget er ukjent, og visionens BILLIG PARTIVARE er ikke eksplisitt med i API-beskrivelsen. Pakningsavvik og vilkår må avklares.",
+      "row_ids": [
+        "1d75ec41e6dbe314b6d4086a9d87f3dd7378e68a14d50bb3e3efd266f52f69ef",
+        "28eabb726733e35f9990a55155381682aa5f96ffabc1b88ba4a1143b5a8d4733"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "1d75ec41e6dbe314b6d4086a9d87f3dd7378e68a14d50bb3e3efd266f52f69ef",
+          "catalog": "IZqhIpLl",
+          "page": 17,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "28eabb726733e35f9990a55155381682aa5f96ffabc1b88ba4a1143b5a8d4733",
+          "catalog": "IZqhIpLl",
+          "page": 17,
+          "source": "api_unverified",
+          "api_offer_id": "pISTjb_9gnp1u0MkzWkwf"
+        }
+      ]
+    },
+    {
+      "group": 53,
+      "store": "REMA 1000",
+      "name": "EGGNUDLER",
+      "price_ore": 1590,
+      "status": "unresolved",
+      "reason": "EGGNUDLER fra REMA 1000, 250 g, 15,90 kr og side 7 samsvarer. Vision angir pakkepris med prisendringsforbehold. API har ukjent prisgrunnlag, og råteksten inneholder bare størrelsen og enhetsprisen 63,60 kr pr. kg. Tilbudets prisgrunnlag og bevaring av forbeholdene trenger avklaring.",
+      "row_ids": [
+        "a3fe2066a63ec14f0027829ad463b8367224ecee562551f90d0c0e084721a300",
+        "d70e381bbe8d8f7154a276d3b18e9c832018acde76f440ef3a9c2a8d82513666"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "a3fe2066a63ec14f0027829ad463b8367224ecee562551f90d0c0e084721a300",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "d70e381bbe8d8f7154a276d3b18e9c832018acde76f440ef3a9c2a8d82513666",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "api_unverified",
+          "api_offer_id": "t7cnP0pQYPmuJ-KfDk1PN"
+        }
+      ]
+    },
+    {
+      "group": 54,
+      "store": "REMA 1000",
+      "name": "TORTILLA LARGE 8PK",
+      "price_ore": 4640,
+      "status": "unresolved",
+      "reason": "TORTILLA LARGE 8PK fra Old el paso til 46,40 kr og 467 g samsvarer på REMA side 8. Vision angir pakkepris. API quantity oppgir 467 g og pieces 1, mens navnet oppgir 8PK og API-basis er ukjent. Beskrivelsens 99,36 kr pr. kg er en enhetspris. Den gir ikke alene uttrykkelig dokumentasjon for tilbudets prisgrunnlag.",
+      "row_ids": [
+        "8865697130ccf6efe1a538b6d9a9ab1e8e9e3279690990e94acb6a89d1ea365f",
+        "7311d92b5fb90207829e2c0f9a351c46caf3ff1385af81248e73e9a2a89ec3f2"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "8865697130ccf6efe1a538b6d9a9ab1e8e9e3279690990e94acb6a89d1ea365f",
+          "catalog": "IZqhIpLl",
+          "page": 8,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "7311d92b5fb90207829e2c0f9a351c46caf3ff1385af81248e73e9a2a89ec3f2",
+          "catalog": "IZqhIpLl",
+          "page": 8,
+          "source": "api_unverified",
+          "api_offer_id": "zw_Fjw8PQn6fr94bjxFHa"
+        }
+      ]
+    },
+    {
+      "group": 55,
+      "store": "REMA 1000",
+      "name": "WOK MIX",
+      "price_ore": 4490,
+      "status": "unresolved",
+      "reason": "WOK MIX fra BAMA, 300 g og 44,90 kr samsvarer på REMA side 7. Vision angir pakkepris med prisendringsforbehold. API-basis er ukjent, og beskrivelsen dokumenterer bare mengde og enhetsprisen 149,67 kr pr. kg. Pakkepris og forbehold kan ikke forutsettes identiske uten videre avklaring.",
+      "row_ids": [
+        "e6acc752bcc865880740e508e8785a951166f38aa9fd986b17b00b1794ea196e",
+        "81c112a2994106ca82e04f384e488b0917934edc0e44ebde0e7cc6c35b5b0c20"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "e6acc752bcc865880740e508e8785a951166f38aa9fd986b17b00b1794ea196e",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "81c112a2994106ca82e04f384e488b0917934edc0e44ebde0e7cc6c35b5b0c20",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "api_unverified",
+          "api_offer_id": "dW4Us2891bP8g2KFricnK"
+        }
+      ]
+    },
+    {
+      "group": 56,
+      "store": "REMA 1000",
+      "name": "WOKSAUS SWEETCHILI",
+      "price_ore": 1990,
+      "status": "unresolved",
+      "reason": "WOKSAUS SWEETCHILI fra Blue dragon, 120 g og 19,90 kr samsvarer på REMA side 7. Vision har pakkepris og prisendringsforbehold. API har ukjent prisgrunnlag og bare enhetsprisen 165,83 kr pr. kg i beskrivelsen. API-raden dokumenterer ikke uttrykkelig pakkeprisen eller de samme forbeholdene.",
+      "row_ids": [
+        "b05dcc7352dd80a39642e0745fb59737d00066664a1afd8f743410333cddba1c",
+        "f961cb746fa0157f01b538e6852c1a0048ccaa14efbeda3310d412e4cd3ae038"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "b05dcc7352dd80a39642e0745fb59737d00066664a1afd8f743410333cddba1c",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "f961cb746fa0157f01b538e6852c1a0048ccaa14efbeda3310d412e4cd3ae038",
+          "catalog": "IZqhIpLl",
+          "page": 7,
+          "source": "api_unverified",
+          "api_offer_id": "q_27h-9fZvzbEp8ighY97"
+        }
+      ]
+    },
+    {
+      "group": 57,
+      "store": "REMA 1000",
+      "name": "ROYAL CRÈME BRÛLÉE",
+      "price_ore": 6990,
+      "status": "unresolved",
+      "reason": "ROYAL CRÈME BRÛLÉE fra Diplom-is, 900 ml og 69,90 kr samsvarer på REMA side 25. Vision angir PR. STK og et førprisintervall på 84,90–87,90 kr. API har ukjent basis, ingen førpris og et enhetsprisintervall på 77,67–97,67 kr pr. l. Prisgrunnlaget og intervallets varianttilknytning må avklares før oppføringene kan bekreftes som ett tilbud.",
+      "row_ids": [
+        "57d22441cd5b52f3a37def9912ab3cbcf161e686b3aca37b9dd461a066fc13fa",
+        "6293040b4dbd72ae7ff22bae56440f474bd628c4b7d7e58f4686431eb56a3d98"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "57d22441cd5b52f3a37def9912ab3cbcf161e686b3aca37b9dd461a066fc13fa",
+          "catalog": "IZqhIpLl",
+          "page": 25,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "6293040b4dbd72ae7ff22bae56440f474bd628c4b7d7e58f4686431eb56a3d98",
+          "catalog": "IZqhIpLl",
+          "page": 25,
+          "source": "api_unverified",
+          "api_offer_id": "4Z5v1PiekW3GHrfrSMFZk"
+        }
+      ]
+    },
+    {
+      "group": 58,
+      "store": "REMA 1000",
+      "name": "SERRANO GRAN RESERVA",
+      "price_ore": 5990,
+      "status": "confirmed",
+      "reason": "Vision-rad 1 på REMA side 16 og vision-rad 2 på side 29 dokumenterer begge SERRANO GRAN RESERVA fra Lille skinkefabrikken, 80 g, pakkepris 59,90 kr, enhetspris 748,75 kr pr. kg og BILLIG PARTIVARE i samme katalog IZqhIpLl. Dette paret kan slås sammen med begge kildehenvisninger bevart. API-rad 3 på side 16 står fortsatt uavklart fordi prisgrunnlaget er unknown og beskrivelsen ikke uttrykkelig angir pr pk eller partivarevilkåret.",
+      "row_ids": [
+        "0263f3a66c1d6881dd57f5b5341061dc0e907fc007fcea73f875b12880a73094",
+        "29a7f875004dbac53c35ef653035d62756f714405b33a594f5f6174815e7f630",
+        "3a30c6631274a2c98ebefb4bbaaf920c8d9cae02f740537d3f283460c9d99612"
+      ],
+      "merges": [
+        [
+          "0263f3a66c1d6881dd57f5b5341061dc0e907fc007fcea73f875b12880a73094",
+          "29a7f875004dbac53c35ef653035d62756f714405b33a594f5f6174815e7f630"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "0263f3a66c1d6881dd57f5b5341061dc0e907fc007fcea73f875b12880a73094",
+          "catalog": "IZqhIpLl",
+          "page": 16,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "29a7f875004dbac53c35ef653035d62756f714405b33a594f5f6174815e7f630",
+          "catalog": "IZqhIpLl",
+          "page": 29,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "3a30c6631274a2c98ebefb4bbaaf920c8d9cae02f740537d3f283460c9d99612",
+          "catalog": "IZqhIpLl",
+          "page": 16,
+          "source": "api_unverified",
+          "api_offer_id": "ZcWaYruRLisaAplh6tt11"
+        }
+      ]
+    },
+    {
+      "group": 59,
+      "store": "REMA 1000",
+      "name": "JIF MOPP STARTPAKK",
+      "price_ore": 15990,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 viser samme JIF MOPP STARTPAKK fra Jif på REMA side 26 i katalog IZqhIpLl. Vision oppgir 159,90 kr pr. stk, og API-beskrivelsen dokumenterer uttrykkelig den samme stykkprisen med quantity 1 pcs. Startpakkevarianten er felles i navnet. API-perioden er 30. november–5. desember 2026.",
+      "row_ids": [
+        "a9089aa8131e4980f852a55053f3f196fdfcc60fa209323bc4c0222ef30add21",
+        "d29a99e5d296d6cb281803c1c08ddf89e725defa898becf1bba0cc6dd01434c5"
+      ],
+      "merges": [
+        [
+          "a9089aa8131e4980f852a55053f3f196fdfcc60fa209323bc4c0222ef30add21",
+          "d29a99e5d296d6cb281803c1c08ddf89e725defa898becf1bba0cc6dd01434c5"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "a9089aa8131e4980f852a55053f3f196fdfcc60fa209323bc4c0222ef30add21",
+          "catalog": "IZqhIpLl",
+          "page": 26,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "d29a99e5d296d6cb281803c1c08ddf89e725defa898becf1bba0cc6dd01434c5",
+          "catalog": "IZqhIpLl",
+          "page": 26,
+          "source": "api_unverified",
+          "api_offer_id": "7lwtrBQCj_GO2gVRTtDnO"
+        }
+      ]
+    },
+    {
+      "group": 60,
+      "store": "REMA 1000",
+      "name": "JIF VÅTMOP KRYSTAL",
+      "price_ore": 6490,
+      "status": "unresolved",
+      "reason": "JIF VÅTMOP KRYSTAL til 64,90 kr på REMA side 26 har 10 stk i både vision og API-beskrivelsen. Vision oppgir pakkepris, mens API har unknown og quantity 1 pcs. Tekstens 6,49 kr pr. stk er enhetsprisen for innholdet. Uten uttrykkelig API-dokumentasjon av prisen per tipakning gjenstår et vesentlig gap i prisgrunnlaget.",
+      "row_ids": [
+        "e0051c6dc79c117ce33323f211c52ecf687e0075a585469c2c68b5db8b5fe0a2",
+        "b6498526d775a46191f9003fe65b663b629c9b150f2366c4166c71b3dbef1a18"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "e0051c6dc79c117ce33323f211c52ecf687e0075a585469c2c68b5db8b5fe0a2",
+          "catalog": "IZqhIpLl",
+          "page": 26,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "b6498526d775a46191f9003fe65b663b629c9b150f2366c4166c71b3dbef1a18",
+          "catalog": "IZqhIpLl",
+          "page": 26,
+          "source": "api_unverified",
+          "api_offer_id": "UPI7QgVv8YtJxFbfUeKCG"
+        }
+      ]
+    },
+    {
+      "group": 61,
+      "store": "REMA 1000",
+      "name": "KUBBELYS",
+      "price_ore": 2990,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 gjelder KUBBELYS fra REMA 1000 på side 27 i katalog IZqhIpLl. Begge kilder dokumenterer 1 stk og 29,90 kr pr. stk, med samme navn og beløp. API-beskrivelsen fastslår stykkprisen uttrykkelig, og API quantity er 1 pcs. API-perioden er 30. november–5. desember 2026.",
+      "row_ids": [
+        "c9634663befceb25e1a32d63dce0bb64de98ce387bba6cc0b5c5a55a252e19aa",
+        "51eee2d2c96dd9218f44a8197527c84ea62e88fe8dee5be7fcc1a1f99361f904"
+      ],
+      "merges": [
+        [
+          "c9634663befceb25e1a32d63dce0bb64de98ce387bba6cc0b5c5a55a252e19aa",
+          "51eee2d2c96dd9218f44a8197527c84ea62e88fe8dee5be7fcc1a1f99361f904"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "c9634663befceb25e1a32d63dce0bb64de98ce387bba6cc0b5c5a55a252e19aa",
+          "catalog": "IZqhIpLl",
+          "page": 27,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "51eee2d2c96dd9218f44a8197527c84ea62e88fe8dee5be7fcc1a1f99361f904",
+          "catalog": "IZqhIpLl",
+          "page": 27,
+          "source": "api_unverified",
+          "api_offer_id": "17IRgO5LKZ2Lva-dtGgsV"
+        }
+      ]
+    },
+    {
+      "group": 62,
+      "store": "REMA 1000",
+      "name": "MOTIVSERVIETTER",
+      "price_ore": 1990,
+      "status": "unresolved",
+      "reason": "MOTIVSERVIETTER fra REMA 1000 til 19,90 kr på side 27 har 20 stk i beskrivelsene. Vision er merket package, men bevisteksten inneholder både 19,90 PR. STK og 1,00 pr. stk. API har ukjent basis og quantity 1 pcs. Pakke- og stykkgrunnlaget må avklares før sammenslåing.",
+      "row_ids": [
+        "86a24e335f4ef9d96374a41b60bd2b659f61471c9d0a1b87035dc098617f7fe9",
+        "a0b4502303627a63c31ea129045e8a0fa2f560f6d4f4b14518169958abf0b10a"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "86a24e335f4ef9d96374a41b60bd2b659f61471c9d0a1b87035dc098617f7fe9",
+          "catalog": "IZqhIpLl",
+          "page": 27,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "a0b4502303627a63c31ea129045e8a0fa2f560f6d4f4b14518169958abf0b10a",
+          "catalog": "IZqhIpLl",
+          "page": 27,
+          "source": "api_unverified",
+          "api_offer_id": "sVo4P0KhbhWB2eWQfVFt_"
+        }
+      ]
+    },
+    {
+      "group": 63,
+      "store": "Extra",
+      "name": "Sun Maxpower Alt i 1",
+      "price_ore": 6990,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 viser Sun Maxpower Alt i 1 på Extra side 21 i katalog s6oQX8Lk. Begge råtekster dokumenterer 60 tabletter, 69,90 kr pr pk og enhetspris 1,17 kr pr. vask. API beskriver Pr pk uttrykkelig. Visionens generelle forbehold om førpriser og prisendringer må følge den samlede oppføringen. API-perioden er 30. november–6. desember 2026.",
+      "row_ids": [
+        "1c7d806ff139cde57adadac78cb443499f71482a75e036234c17591560de9402",
+        "902ebdb2ae077860ba93353a5a70f1792ae66679967fae817303dc833761ce50"
+      ],
+      "merges": [
+        [
+          "1c7d806ff139cde57adadac78cb443499f71482a75e036234c17591560de9402",
+          "902ebdb2ae077860ba93353a5a70f1792ae66679967fae817303dc833761ce50"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "1c7d806ff139cde57adadac78cb443499f71482a75e036234c17591560de9402",
+          "catalog": "s6oQX8Lk",
+          "page": 21,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "902ebdb2ae077860ba93353a5a70f1792ae66679967fae817303dc833761ce50",
+          "catalog": "s6oQX8Lk",
+          "page": 21,
+          "source": "api_unverified",
+          "api_offer_id": "AOZS8oUUPOAZKe9TxfV6P"
+        }
+      ]
+    },
+    {
+      "group": 64,
+      "store": "REMA 1000",
+      "name": "WIPE EDDIK",
+      "price_ore": 2690,
+      "status": "unresolved",
+      "reason": "WIPE EDDIK fra Jif til 26,90 kr på REMA side 26 har 30 stk i begge beskrivelser. Vision oppgir pakkepris og enhetspris 0,90 kr pr. stk. API har unknown og quantity 1 pcs. API-teksten dokumenterer ikke uttrykkelig at 26,90 kr gjelder trettipakningen, så prisgrunnlaget må avklares.",
+      "row_ids": [
+        "592fd0852bdb1c8de6122014c1d6798896d79e00a0dc2a0a141d72e63956fc57",
+        "f728cc10c1fdc82d29580678e85643e34762231b4d98984e29024004fd83a433"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "592fd0852bdb1c8de6122014c1d6798896d79e00a0dc2a0a141d72e63956fc57",
+          "catalog": "IZqhIpLl",
+          "page": 26,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "f728cc10c1fdc82d29580678e85643e34762231b4d98984e29024004fd83a433",
+          "catalog": "IZqhIpLl",
+          "page": 26,
+          "source": "api_unverified",
+          "api_offer_id": "CQvDRsw8sK_tF0ttJxUoI"
+        }
+      ]
+    },
+    {
+      "group": 65,
+      "store": "REMA 1000",
+      "name": "ZALO OPPVASKBØRS",
+      "price_ore": 3490,
+      "status": "confirmed",
+      "reason": "Rad 1 og 2 gjelder ZALO OPPVASKBØRS fra Zalo på REMA side 31 i katalog IZqhIpLl. Begge kilder dokumenterer 1 stk og 34,90 kr pr. stk, og API quantity er 1 pcs. Råbeskrivelsen gir dermed uttrykkelig stykkgrunnlag. API-perioden er 30. november–5. desember 2026.",
+      "row_ids": [
+        "0be3459dc917e64989a7f6385ed7edfbdb9f1e3e843052b337896481ae1206f6",
+        "1772c06dcc3abe6ea3130aa8e2513d3108f92bc6c504fe7575211f57053c6049"
+      ],
+      "merges": [
+        [
+          "0be3459dc917e64989a7f6385ed7edfbdb9f1e3e843052b337896481ae1206f6",
+          "1772c06dcc3abe6ea3130aa8e2513d3108f92bc6c504fe7575211f57053c6049"
+        ]
+      ],
+      "sources": [
+        {
+          "row_id": "0be3459dc917e64989a7f6385ed7edfbdb9f1e3e843052b337896481ae1206f6",
+          "catalog": "IZqhIpLl",
+          "page": 31,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "1772c06dcc3abe6ea3130aa8e2513d3108f92bc6c504fe7575211f57053c6049",
+          "catalog": "IZqhIpLl",
+          "page": 31,
+          "source": "api_unverified",
+          "api_offer_id": "35BPN8scOZYf5Ncn4OSu_"
+        }
+      ]
+    },
+    {
+      "group": 66,
+      "store": "REMA 1000",
+      "name": "SHEBA TUNFISK",
+      "price_ore": 1090,
+      "status": "unresolved",
+      "reason": "SHEBA TUNFISK til 10,90 kr og førpris 11,90 kr samsvarer på REMA side 30, men vision markerer usikkerhet og oppgir både 0,09 kg i avisteksten og 85 g på pakken. API oppgir 0,09 kg og har ukjent prisgrunnlag. Størrelsen er dermed tvetydig. Den kan skyldes avrunding eller kildefeil og dokumenterer ikke to sikkert forskjellige tilbud.",
+      "row_ids": [
+        "1897b948fbe431a6f99299c8cca1a2d8e77d27f8263805b05fc60e63dd7aa8b2",
+        "150d15360f280700922226ccab6d896ee36174c6affff08134f2e31e5ecf5de7"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "1897b948fbe431a6f99299c8cca1a2d8e77d27f8263805b05fc60e63dd7aa8b2",
+          "catalog": "IZqhIpLl",
+          "page": 30,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "150d15360f280700922226ccab6d896ee36174c6affff08134f2e31e5ecf5de7",
+          "catalog": "IZqhIpLl",
+          "page": 30,
+          "source": "api_unverified",
+          "api_offer_id": "IeptN8wJRuJDFeWbQjbPD"
+        }
+      ]
+    },
+    {
+      "group": 67,
+      "store": "Extra",
+      "name": "Julestjerne",
+      "price_ore": 4990,
+      "status": "unresolved",
+      "reason": "Julestjerne til 49,90 kr på Extra side 28 har Flergrenet og Pr stk i begge kilder. Stykkgrunnlaget er dokumentert, men produsent og plantens eller pottens størrelse mangler. Med prosjektets forsiktige regel for ukjent merke og utilstrekkelig variantidentitet beholdes dette sannsynlige paret til vurdering.",
+      "row_ids": [
+        "10f1c72347ef666b2e4a36a439827caa4303931100a32e490df239e477990311",
+        "cbfb51a1001e29445723ab02d152738be58a9ca4ca0ee6640671dd29f4ab0efc"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "10f1c72347ef666b2e4a36a439827caa4303931100a32e490df239e477990311",
+          "catalog": "s6oQX8Lk",
+          "page": 28,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "cbfb51a1001e29445723ab02d152738be58a9ca4ca0ee6640671dd29f4ab0efc",
+          "catalog": "s6oQX8Lk",
+          "page": 28,
+          "source": "api_unverified",
+          "api_offer_id": "sJY60EqsYF8Qv8babyjsx"
+        }
+      ]
+    },
+    {
+      "group": 68,
+      "store": "Extra",
+      "name": "Norgesraggen raggsokk 80 % ull",
+      "price_ore": 9990,
+      "status": "distinct",
+      "reason": "De to vision-radene på Extra side 22 dokumenterer ulike størrelsesvarianter av Norgesraggen raggsokk 80 % ull. Rad 1 gjelder str. 36–40 og rad 2 gjelder str. 41–45, begge 1 par til 99,90 kr. Størrelsene er uttrykkelig forskjellige og skal beholdes som separate varianter.",
+      "row_ids": [
+        "a0c4804b312e6682e337e0a49cfe20cbe81fed1ddfc0ea6c4ec5016cf22ae601",
+        "78c5fdbd07786fba1ab04472cc877fbce4d90b9c750ece41eb749691e88d4860"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "a0c4804b312e6682e337e0a49cfe20cbe81fed1ddfc0ea6c4ec5016cf22ae601",
+          "catalog": "s6oQX8Lk",
+          "page": 22,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "78c5fdbd07786fba1ab04472cc877fbce4d90b9c750ece41eb749691e88d4860",
+          "catalog": "s6oQX8Lk",
+          "page": 22,
+          "source": "vision",
+          "api_offer_id": null
+        }
+      ]
+    },
+    {
+      "group": 69,
+      "store": "REMA 1000",
+      "name": "ULTIMATE REGULAR",
+      "price_ore": 9490,
+      "status": "unresolved",
+      "reason": "ULTIMATE REGULAR fra Finish til 94,90 kr på REMA side 31 har 35 stk og enhetspris 2,71 kr pr. stk i begge beskrivelser. Vision oppgir pakkepris, mens API har unknown og quantity 1 pcs. Pakningsprisen for 35 stk er ikke uttrykkelig angitt i API-teksten og må avklares før sammenslåing.",
+      "row_ids": [
+        "d3ccb6ddcd3bf8dc38554347757c1fb1c08863c6b17aeb928c74801c1d26aa5f",
+        "966caea265d88ea77fe7ef6bc7b9cec35547dad3eda2b08a9ceb792b58df003f"
+      ],
+      "merges": [],
+      "sources": [
+        {
+          "row_id": "d3ccb6ddcd3bf8dc38554347757c1fb1c08863c6b17aeb928c74801c1d26aa5f",
+          "catalog": "IZqhIpLl",
+          "page": 31,
+          "source": "vision",
+          "api_offer_id": null
+        },
+        {
+          "row_id": "966caea265d88ea77fe7ef6bc7b9cec35547dad3eda2b08a9ceb792b58df003f",
+          "catalog": "IZqhIpLl",
+          "page": 31,
+          "source": "api_unverified",
+          "api_offer_id": "RaeINKc_m7jUbCtzNfgh_"
+        }
+      ]
+    }
+  ],
+  "result": {
+    "candidate_groups": 69,
+    "groups_with_confirmed_merges": 50,
+    "separate_groups": 1,
+    "unresolved_groups_without_merge": 18,
+    "review_pending_groups": 21,
+    "review_pending_rows": 43,
+    "combined_rows": 53,
+    "visible_rows": 341
+  }
+}
