@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "fixture_sha256": "c6a7fa366bcfdc6b843f9ec99054b8cdc5cc46e069fa509903c022ed398a1068",
+  "fixture_canonical_sha256": "5d5e3a6cdef71c26618b19aa6707b6b30662dd373871b88611d4d6df105a6138",
+  "reviewed_at": "2026-12-04",
+  "campaigns": [
+    {
+      "catalog": "s6oQX8Lk",
+      "store": "Extra",
+      "page": 1,
+      "row_id": "b473e342fed90692ffa01b7a54f9d39f21b5435a85fd486e3c0434620c99c21d",
+      "raw_sha256": "b2e4355312dc2899fa69563231691e4ffcff8266be11b3295e8969c412be562f",
+      "category": "Middag og tørrvarer",
+      "discount_pct": 40,
+      "period": {
+        "from": "2026-11-30",
+        "to": "2026-12-06"
+      },
+      "source": {
+        "store_page": "https://www.coop.no/butikker/extra/extra-manglerud-senter-4075",
+        "store_leaflet": "https://kundeavis.coop.no/aviser/?id=4075",
+        "pdf_url": "https://kundeavis.coop.no/aviser/extra/ost/ost-49.pdf",
+        "pdf_page": 1,
+        "pdf_sha256": "60ac9ba4e5dba3d49d8dd5377234532a366a3129bb38d241015d65413f54997a",
+        "evidence": "-40%. Toro supper/sauser/gryter/ovnsretter. 15-338 g/570 ml. Utvalget kan variere fra butikk til butikk.",
+        "period_evidence": "Prisene gjelder f.o.m. mandag 30. november t.o.m. søndag 6. desember 2026"
+      },
+      "review_note": "Forsiden er visuelt kontrollert. Rabatt, omfang og butikkforbehold stemmer med rådata. Partivare-merket tilhører Pepsi-tilbudet."
+    }
+  ]
+}
