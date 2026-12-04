@@ -1,0 +1,61 @@
+name: Oppdater mobilappen mandag og torsdag
+on:
+  schedule:
+    - cron: '0 6 * * 1,4'
+      timezone: Europe/Oslo
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: mobil-feed-produksjon
+  cancel-in-progress: false
+
+jobs:
+  oppdater:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: mobil-feed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Installer bildeleser og PDF-verktøy
+        run: |
+          python -m pip install requests pillow
+          command -v pdftoppm && command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - uses: actions/cache/restore@v4
+        with:
+          path: .vision-candidate-cache
+          key: mobil-vision-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: mobil-vision-v1-
+      - name: Kontroller avisene og les nye sider
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python tilbudsjeger_mobil_automatisk.py
+      - name: Publiser mobilutgaven
+        working-directory: mobil-feed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- offers.json sources.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Oppdater kontrollert mobilutgave"
+            git push origin HEAD:refs/heads/mobilutgaver
+          fi
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.vision-candidate-cache/*.json') != ''
+        with:
+          path: .vision-candidate-cache
+          key: mobil-vision-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('mobil_sidegjennomgang.json') != ''
+        with:
+          name: mobil-sidegjennomgang
+          path: mobil_sidegjennomgang.json
