@@ -1,0 +1,63 @@
+{
+  "format_version": 1,
+  "fixture_sha256": "c6a7fa366bcfdc6b843f9ec99054b8cdc5cc46e069fa509903c022ed398a1068",
+  "fixture_canonical_sha256": "5d5e3a6cdef71c26618b19aa6707b6b30662dd373871b88611d4d6df105a6138",
+  "reviewed_at": "2026-12-04",
+  "catalog": "s6oQX8Lk",
+  "store": "Extra",
+  "page": 2,
+  "period": {
+    "from": "2026-11-30",
+    "to": "2026-12-06"
+  },
+  "period_source_page": 1,
+  "period_raw_sha256": "543142945de5e6ca305d240af76d605add152e8ea065ddda7d5ed968dde29a56",
+  "source": {
+    "store_leaflet": "https://kundeavis.coop.no/aviser/?id=4075",
+    "pdf_url": "https://kundeavis.coop.no/aviser/extra/ost/ost-49.pdf",
+    "pdf_page": 2,
+    "pdf_sha256": "60ac9ba4e5dba3d49d8dd5377234532a366a3129bb38d241015d65413f54997a"
+  },
+  "offers": [
+    {
+      "kind": "price_range",
+      "raw_sha256": [
+        "871b0d105a45fdf2a6a8275071865e74783048fb395bf4398a6387de2cc48fa3"
+      ],
+      "row_id": "e35d97a25e4b8fe77214ca7270e6aebe3eef4a78c999c09a318b647abda45cc8",
+      "category": "Snacks og godteri"
+    },
+    {
+      "kind": "weight_price",
+      "raw_sha256": [
+        "1801034c85e239e585ae9fba3b1d7fc345021cc76462fcfe0d7cbe0d727eac93"
+      ],
+      "row_id": "09d846343ed7f004b1038a0b57ec59f0aaf985f2fce5db64d60a7943d5e54e29",
+      "category": "Frukt og grønt"
+    },
+    {
+      "kind": "member_percentage",
+      "raw_sha256": [
+        "df9230d414c46431b8fb370a96a499f47f04aa1db32f29a085ba00a88f1ec19f"
+      ],
+      "row_id": "d72cb78ce8c7e55990f022afff49724569ca342c9a97d0d7e488652f438c6fa0",
+      "category": "Drikkevarer"
+    },
+    {
+      "kind": "member_variant_group",
+      "raw_sha256": [
+        "a561cd074afe9fb43d81f059dda66948ec209e99db291b155684845ef8e08734",
+        "09c6f6fedf31de68929cc9988347fe6085e8e65fa770ea727fb653dab2e88b21"
+      ],
+      "row_id": "727bac48c240ae57ad050d9ab5fbcbc7165e7bdcbc6930c44785e790894c12b6",
+      "category": "Meieriprodukter og egg"
+    }
+  ],
+  "review_notes": [
+    "Fire grupper er kontrollert visuelt mot side 2 og bruker avisens dokumenterte periode fra forsiden.",
+    "Klementiner vises én gang fra kontrollert side 2. Den tidligere vurderingskøen for andre gjentakelser beholdes.",
+    "Sjokoladens førprisintervall og minste kronebesparelse beholdes. Prosentbesparelse utledes ikke fra intervallet.",
+    "Melange vises som én gruppe. Den delte råregistreringens pris for ikke-medlemmer knyttes ikke til en bestemt variant.",
+    "Smak* og Melange krever Coop-medlemskap. Klementinenes nøkkelhullsymbol innebærer ikke medlemskrav."
+  ]
+}
