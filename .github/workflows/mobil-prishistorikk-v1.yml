@@ -1,0 +1,33 @@
+name: Koble mobilutgaven til prishistorikk
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Oppdater mobilappen mandag og torsdag"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: mobil-feed-produksjon
+  cancel-in-progress: false
+jobs:
+  historikk:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: mobil-feed
+          fetch-depth: 0
+      - run: python3 mobil_prishistorikk_v1.py
+      - working-directory: mobil-feed
+        run: |
+          git add -- offers.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Vis siste sammenlignbare kundeavispris'
+            git push origin HEAD:refs/heads/mobilutgaver
+          fi
