@@ -70,7 +70,10 @@
       "sourcePage": 15,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
       "unitPrice": "56,57 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2490,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "1b1c14a36f005e62f95a9a6600fa1676dedba6998c18f52b0fc27655a8bbe7b4"
     },
     {
@@ -136,7 +139,10 @@
       "sourcePage": 8,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-8.webp&w=1400&s=fea1fcd19cc5f475bd7fe6a26a482f4c",
       "unitPrice": "89,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 16900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "73d07beaab41a525174beb98b3010c05341dafea22a4ef8c27fca2faa7407d99"
     },
     {
@@ -201,7 +207,10 @@
       "sourcePage": 9,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-9.webp&w=1400&s=85553accdc793146462eec6e2462e5c8",
       "unitPrice": "199,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 19900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "ab928888d0a19a305647ec6cb633cd79b8361e5ae7b22fa4919feb4768ca7c10"
     },
     {
@@ -270,7 +279,10 @@
       "sourcePage": 20,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
       "unitPrice": "146,53 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 10990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "012e70da78e3096b66949be06862e789b6d1e1c7747c2800f9586c8c34f25315"
     },
     {
@@ -404,7 +416,10 @@
       "sourcePage": 9,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-9.webp&w=1400&s=85553accdc793146462eec6e2462e5c8",
       "unitPrice": "279,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 27900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "fc34762bf1644148c27ee29ba460e0a3ea57a291ba22d32c9b5930ac02a615d1"
     },
     {
@@ -620,7 +635,10 @@
       "sourcePage": 22,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-22.webp&w=1400&s=ebc5c624ceac0ba40e3cde877773c0a3",
       "unitPrice": "349,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 34900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "ff971209472f18f6ff5de4dbf0849dc10171ec145d967a13a0cd0df78e5518f4"
     },
     {
@@ -685,7 +703,10 @@
       "sourcePage": 14,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
       "unitPrice": "159,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 15900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "c7dc59933521c5f7626b80b89890900409d8a67b2495409c40132c0a507173c0"
     },
     {
@@ -706,7 +727,10 @@
       "sourcePage": 20,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
       "unitPrice": "183,17 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 10990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "8a0905276075d8b4f3c766b0c87a5764e302474b91eb665d9cf7ac4ac890ef4e"
     },
     {
@@ -727,7 +751,10 @@
       "sourcePage": 15,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
       "unitPrice": "87,38 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 6990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "9ace8fde754c751b16ed5834a0a5c11bf5009f33ec85eb89e49ae88e132569d6"
     },
     {
@@ -769,7 +796,10 @@
       "sourcePage": 14,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
       "unitPrice": "169,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 16900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "b9db331134310ab7076fcd2ce5596b973b0a6932c7af1b7fcc3f8367d6189b29"
     },
     {
@@ -858,7 +888,10 @@
       "sourcePage": 17,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
       "unitPrice": "379,80 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 18990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "b8968786f52796441d85d5c2ab35e834a1295ddd734679dc806f8f4349da8aad"
     },
     {
@@ -879,7 +912,10 @@
       "sourcePage": 18,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
       "unitPrice": "299,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "63f581cddc138c3cac8ba213d27b184bd7dde9c54c03c7460bf20406d5d3b080"
     },
     {
@@ -900,7 +936,10 @@
       "sourcePage": 20,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
       "unitPrice": "85,57 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 5990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "af8c68fc2ed2d23789e761a2cf5ac49a367092e5e0ac6d4dd23445945dea5f06"
     },
     {
@@ -944,7 +983,10 @@
       "sourcePage": 16,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-16.webp&w=1400&s=2fdaa21582ab1c9e87ec1d7d77f55eb1",
       "unitPrice": "199,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 19900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "11947507a1d3e8e8374b2cfec107a5eef6bd0c8d1ed890457f3374fe3aa57c5d"
     },
     {
@@ -1097,7 +1139,10 @@
       "sourcePage": 10,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-10.webp&w=1400&s=8b23be1514eabbe02866cc34a20eefdf",
       "unitPrice": "93,44 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "e55f198992e85b7ab813aac6ec3ccb7897b7eaa0ebf0b508a8cd114c75a674b2"
     },
     {
@@ -1417,7 +1462,10 @@
       "sourcePage": 12,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
       "unitPrice": "9,90 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "092e5f7201b612b4cc9e50835b581dc804f87363ff29d6093bc79c5947d1fbda"
     },
     {
@@ -1482,7 +1530,10 @@
       "sourcePage": 1,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-1.webp&w=1400&s=af10b8f8e409919ec74b6b08dbd2f89f",
       "unitPrice": "19,90 pr kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "74661a4d45de3d41a9e7b16b796ca80d4f8d3002749231c5e1cda4d7dd6526c2"
     },
     {
@@ -1503,7 +1554,10 @@
       "sourcePage": 12,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
       "unitPrice": "8,90 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 890,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "e215408202b3c5c13f04b7850472ba763aa26107beab484e87b54cf3ed15a17e"
     },
     {
@@ -1524,7 +1578,10 @@
       "sourcePage": 14,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
       "unitPrice": "55,80 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2890,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "07ff221a972a0f25843a3a3be4856eb655cd156b84c1e3708ad688e5ff9364ff"
     },
     {
@@ -1545,7 +1602,10 @@
       "sourcePage": 14,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
       "unitPrice": "39,90 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 4990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "471adab485d05bfa0fd9b73942c4af62e6df65d22853f06f453b57328a4f14c7"
     },
     {
@@ -1589,7 +1649,10 @@
       "sourcePage": 14,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
       "unitPrice": "29,90 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "19d33b19bf230acaf4d6babed847468f4af43fccac01bdd4c2e5acca15ed630b"
     },
     {
@@ -1635,7 +1698,10 @@
       "sourcePage": 9,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=9",
       "unitPrice": "Pr kg 8,90",
-      "history": null,
+      "history": {
+        "previous_price_ore": 890,
+        "previous_period_to": "2026-12-06"
+      },
       "id": "a1ac31890ace94367d968f79531338ce83ce975d99bce468738a1a6df0949713"
     },
     {
@@ -1677,7 +1743,10 @@
       "sourcePage": 10,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-10.webp&w=1400&s=8b23be1514eabbe02866cc34a20eefdf",
       "unitPrice": "49,75 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "d3694cd3723fd0860952debec33c847efa6dc014ae0d3a61ca008c0d867c2cf7"
     },
     {
@@ -1719,7 +1788,10 @@
       "sourcePage": 12,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
       "unitPrice": "9,90 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "6aae4bc60b0f8308713aca23f3988133caf613873d9b6cd532dbec7287658e6d"
     },
     {
@@ -1740,7 +1812,10 @@
       "sourcePage": 18,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
       "unitPrice": "92,25 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3690,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "4edf7965a53995bea65575b6d34a3964b56bc8d77737f00e18804911413e5b79"
     },
     {
@@ -1828,7 +1903,10 @@
       "sourcePage": 4,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=1400&s=b73d91a65a3b98f635a4556cfadccc8b",
       "unitPrice": "89,80 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 4490,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "df9db8d7a9b84c570a444f47884527ebd8e1fe186d8e16b40a7e47ae5c0f09c5"
     },
     {
@@ -1849,7 +1927,10 @@
       "sourcePage": 18,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
       "unitPrice": "176,35 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 14900,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "dd63e06d33bc1151ced9e1370c8877a848669aecfb74d4fbd7bfa86b95c605ab"
     },
     {
@@ -1870,7 +1951,10 @@
       "sourcePage": 18,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
       "unitPrice": "99,80 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 4990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "e23ef8bba4f7431156da2e409fc7e09804d9881ff4c5ae6bcc77165f03024483"
     },
     {
@@ -2407,7 +2491,10 @@
       "sourcePage": 15,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
       "unitPrice": "33,11 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1490,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "5331bf6c0c83849c8fc24a7d6deb88c024ac8387165e92e4a2c87c8a169e6a27"
     },
     {
@@ -2451,7 +2538,10 @@
       "sourcePage": 17,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
       "unitPrice": "73,70 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "990d1571bfbdc9a5f97079fb5fd67bf41fd90c0ebdd533c5cc5f02a4ebd35fa1"
     },
     {
@@ -2498,7 +2588,10 @@
       "sourcePage": 17,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
       "unitPrice": "58,53 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "9e4a542885230db579d35046fe6ba5a08cce901341e0f0c4a7d550d5356b9cfa"
     },
     {
@@ -2519,7 +2612,10 @@
       "sourcePage": 15,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
       "unitPrice": "33,11 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1490,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "ae048262a146b5b60e5ab948011bf8b76e5ca8dcd96e623079768f287c7ec6ad"
     },
     {
@@ -2691,7 +2787,10 @@
       "sourcePage": 16,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-16.webp&w=1400&s=2fdaa21582ab1c9e87ec1d7d77f55eb1",
       "unitPrice": "58,17 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3490,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "9ff973801ea3f6ecd94b814ae10154a0e3535570cffcfd383b9adf501796df70"
     },
     {
@@ -3119,7 +3218,10 @@
       "sourcePage": 1,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-1.webp&w=1400&s=af10b8f8e409919ec74b6b08dbd2f89f",
       "unitPrice": "52,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "19643323973e10fdb5c1cb91c873d8fcb869fe0edf71642aaa5fea4938b666c7"
     },
     {
@@ -3445,7 +3547,10 @@
       "sourcePage": 18,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
       "unitPrice": "82,25 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3290,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "50f1e9760a8a8b9cb781b7d9c24a62d5a97cc51af07bc5759cc53ca1a065eeb4"
     },
     {
@@ -4016,7 +4121,10 @@
       "sourcePage": 3,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
       "unitPrice": "262,50 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "013825af55b62db72204e09773c3a7b776aa398734a73ae7066679247fbad2fb"
     },
     {
@@ -4037,7 +4145,10 @@
       "sourcePage": 3,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
       "unitPrice": "299,00 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "29282655a1178a19c0d1b3c65e87439bcf4153595bee53c3d21606f63cbf4b59"
     },
     {
@@ -4058,7 +4169,10 @@
       "sourcePage": 3,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
       "unitPrice": "206,74 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "bf51c270f907e99a43bc04c57f61ba3267d5fe7a8667e559c86783cdaa525561"
     },
     {
@@ -4102,7 +4216,10 @@
       "sourcePage": 3,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
       "unitPrice": "271,82 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "fd920a7ffb61814a89a00fd6a781222b4bd68b233d4a208f25ff6dc7a894d560"
     },
     {
@@ -4482,7 +4599,10 @@
       "sourcePage": 23,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-23.webp&w=1400&s=9156533bbd88641f16613d8bbe0e96ab",
       "unitPrice": "1,00 pr. stk",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "cbdb2f925be72617eae72a351e5180bd0039381e9153e29195ec5d4534c5659a"
     },
     {
@@ -4918,7 +5038,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "213,57 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "09262a07126a090316e1804992cc7e9accb8326ffe29b08d8e1dc1782c7d8c56"
     },
     {
@@ -4939,7 +5062,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "331,67 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "92e2376886330f196e26a5e46868000011a27b9a8c5214655f4e457eb839f2fc"
     },
     {
@@ -4960,7 +5086,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "331,67 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "e34980a50bff72ed0cba5065791f5a09e44d12ad53fe76a203a6181b276b87cd"
     },
     {
@@ -5002,7 +5131,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "498,33 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "d619339d7f4731afdbb23a1ba90fc21a70da87514f33d5e6d61ae8a10a258ed8"
     },
     {
@@ -5065,7 +5197,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "249,38 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "73f4e5ac532ad1db32b4b0d1e34b0a1783149c5f099b5d60e2b36a9f967ab679"
     },
     {
@@ -5086,7 +5221,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "128,24 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1090,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "874bbaaf50fffc5228cf525e93bea385f33d5df5a7a274651a897a98eaecf158"
     },
     {
@@ -5107,7 +5245,10 @@
       "sourcePage": 26,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
       "unitPrice": "128,24 pr. kg",
-      "history": null,
+      "history": {
+        "previous_price_ore": 1090,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "874d9177c3f2b22f150c642054994fbf94611dc67d634e9bbc380fc3d2ee62b5"
     },
     {
@@ -5387,7 +5528,10 @@
       "sourcePage": 23,
       "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-23.webp&w=1400&s=9156533bbd88641f16613d8bbe0e96ab",
       "unitPrice": "29,90 pr. stk",
-      "history": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-05"
+      },
       "id": "8b0210a11a6d76c79f970498c22fdca20db85e271da5bea9766bc3ceb9ad0b93"
     },
     {
