@@ -2,14 +2,38 @@
   "edition": {
     "label": "Uke 50",
     "isPreview": false,
-    "checkedAt": "2026-12-07T07:18:28+01:00",
+    "checkedAt": "2026-12-10T09:10:30+01:00",
     "from": "2026-12-07",
     "to": "2026-12-13"
   },
   "offers": [
     {
       "store": "REMA 1000",
-      "name": "Ribbe med svor",
+      "name": "TYNNRIBBE",
+      "brand": "REMA 1000",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 5900,
+      "beforeOre": 14900,
+      "category": "Kjøtt og fjørfe",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-8.webp&w=1400&s=ce1a0bf30c558d34323db383b52fbb6a",
+      "unitPrice": "59,00 pr. kg",
+      "history": {
+        "previous_price_ore": 16900,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "5298af67f4ae4a594718f433d341d38a74e824bc06f6023e59f7b0532fb46475"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "RIBBE MED SVOR",
       "brand": "Prima lavpris",
       "package": null,
       "basis": "kg",
@@ -19,14 +43,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 8,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-8.webp&w=1400&s=fea1fcd19cc5f475bd7fe6a26a482f4c",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-8.webp&w=1400&s=ce1a0bf30c558d34323db383b52fbb6a",
       "unitPrice": "59,00 pr. kg",
       "history": null,
-      "id": "de2214827e555c98cb83db34cacd127faca84a2d3a79b805348eb29eb3d31bc6"
+      "id": "09a088eddf1af6d8d7912fa2101f5cc54ab6be94abab7912596c4cbc26731132"
     },
     {
       "store": "Extra",
@@ -48,7 +72,7 @@
       },
       "sourcePage": 11,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=11",
-      "unitPrice": "59,00 pr kg",
+      "unitPrice": "59,00",
       "history": null,
       "id": "8542bc1817774e3eb7dbc3a6a6ea7f9dc4bf361b9f631b21f4ad1279cd6ad2bd"
     },
@@ -64,17 +88,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
       "unitPrice": "56,57 pr. kg",
       "history": {
         "previous_price_ore": 2490,
         "previous_period_to": "2026-12-05"
       },
-      "id": "1b1c14a36f005e62f95a9a6600fa1676dedba6998c18f52b0fc27655a8bbe7b4"
+      "id": "72f00ca88ddd94a000b4657b65f8911cf2e3111bf10d78f0d856fe3c7c976a49"
     },
     {
       "store": "Extra",
@@ -96,13 +120,13 @@
       },
       "sourcePage": 11,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=11",
-      "unitPrice": "69,00 pr kg",
+      "unitPrice": "69,00",
       "history": null,
       "id": "e28ab673d1e0161d50ec917abe0f1abea0cd13a4fb7332c1f19fad955c0b237c"
     },
     {
       "store": "REMA 1000",
-      "name": "Ribbe kjøttrik fr.",
+      "name": "RIBBE KJØTTRIK FR.",
       "brand": "Gilde",
       "package": null,
       "basis": "kg",
@@ -112,38 +136,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 8,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-8.webp&w=1400&s=fea1fcd19cc5f475bd7fe6a26a482f4c",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-8.webp&w=1400&s=ce1a0bf30c558d34323db383b52fbb6a",
       "unitPrice": "89,00 pr. kg",
       "history": null,
-      "id": "1e6fde96a83ebaf8b3951f4d6b508dc14ae3d5151d42d922ff11ad056abdffca"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Tynnribbe",
-      "brand": "REMA 1000",
-      "package": null,
-      "basis": "kg",
-      "priceOre": 8900,
-      "beforeOre": 14900,
-      "category": "Kjøtt og fjørfe",
-      "section": "FAKTISKE TILBUD",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 8,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-8.webp&w=1400&s=fea1fcd19cc5f475bd7fe6a26a482f4c",
-      "unitPrice": "89,00 pr. kg",
-      "history": {
-        "previous_price_ore": 16900,
-        "previous_period_to": "2026-12-05"
-      },
-      "id": "73d07beaab41a525174beb98b3010c05341dafea22a4ef8c27fca2faa7407d99"
+      "id": "7c87b0b6af9990e5dd45335ce1a0bb22ef9ee36d0d32b7ddba2d4e25a3be448d"
     },
     {
       "store": "REMA 1000",
@@ -157,14 +157,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 9,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-9.webp&w=1400&s=85553accdc793146462eec6e2462e5c8",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-9.webp&w=1400&s=a58d8362d40cd3501fba807c679a8b80",
       "unitPrice": "99,00 pr. kg",
       "history": null,
-      "id": "219141c2904ece9e414da286ad7011de879d0eea940790904d98a83d471aa717"
+      "id": "e589359ffe5473ca15a9bac398e9f8100adffe0a75100e2d6e2d4c508207dcf1"
     },
     {
       "store": "Extra",
@@ -201,17 +201,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 9,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-9.webp&w=1400&s=85553accdc793146462eec6e2462e5c8",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-9.webp&w=1400&s=a58d8362d40cd3501fba807c679a8b80",
       "unitPrice": "199,00 pr. kg",
       "history": {
         "previous_price_ore": 19900,
         "previous_period_to": "2026-12-05"
       },
-      "id": "ab928888d0a19a305647ec6cb633cd79b8361e5ae7b22fa4919feb4768ca7c10"
+      "id": "f497c7f3edf6dafa253cd85d0e1e8f683b6aa15b6ef747af10bd6d8bef360f36"
     },
     {
       "store": "Extra",
@@ -233,9 +233,57 @@
       },
       "sourcePage": 11,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=11",
-      "unitPrice": "119,00 pr kg",
+      "unitPrice": "119,00",
       "history": null,
       "id": "8497ec7148c77a91b86f7d842ee314bdab26b9a25dfa1822246afa5d149b00ee"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Krydret tynnribbe",
+      "brand": "REMA 1000",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 11900,
+      "beforeOre": 15900,
+      "category": "Kjøtt og fjørfe",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 14,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-14.webp&w=1400&s=0f58825d4300f48db91c7f29e604c1ec",
+      "unitPrice": "119,00 pr. kg",
+      "history": {
+        "previous_price_ore": 15900,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "1217c3c3d0c1b84ef44d072662c1e4a994fb65040477cf001be64c66fd16cdee"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Tynnribbe",
+      "brand": "REMA 1000",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 12900,
+      "beforeOre": 16900,
+      "category": "Kjøtt og fjørfe",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 14,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-14.webp&w=1400&s=0f58825d4300f48db91c7f29e604c1ec",
+      "unitPrice": "129,00 pr. kg",
+      "history": {
+        "previous_price_ore": 16900,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "e015508530499531f8cea0eeddebd0a4a58265f49b4244c03321ce7dd7a9095e"
     },
     {
       "store": "Extra",
@@ -257,7 +305,7 @@
       },
       "sourcePage": 11,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=11",
-      "unitPrice": "99,00 pr kg",
+      "unitPrice": "99,00",
       "history": null,
       "id": "5ec6ee7faaf57ff1b359b984b57511be09c50e8deee8524c942c57c59e8ede04"
     },
@@ -273,17 +321,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 20,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
+      "sourcePage": 21,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-21.webp&w=1400&s=1d42110753850bdabc3147861cb1c35c",
       "unitPrice": "146,53 pr. kg",
       "history": {
         "previous_price_ore": 10990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "012e70da78e3096b66949be06862e789b6d1e1c7747c2800f9586c8c34f25315"
+      "id": "b4d7d6f504cbb85c54f1743e60c3a772bc77a023aa66557520051ede7653f207"
     },
     {
       "store": "Extra",
@@ -305,7 +353,7 @@
       },
       "sourcePage": 11,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=11",
-      "unitPrice": "119,00 pr kg",
+      "unitPrice": "119,00",
       "history": null,
       "id": "46c45ddda041f75406f811510c47ecadcecc15478ea96ad37c3bbeee1f8fa9a9"
     },
@@ -335,6 +383,30 @@
     },
     {
       "store": "REMA 1000",
+      "name": "KALKUN SOUSVIDE",
+      "brand": "Stange",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 29900,
+      "beforeOre": 34900,
+      "category": "Kjøtt og fjørfe",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
+      "unitPrice": "299,00 pr. kg",
+      "history": {
+        "previous_price_ore": 34900,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "66ce03f86fa9d17f9453d5a10e404407889e1193f336cd86b65b4ea637dd8354"
+    },
+    {
+      "store": "REMA 1000",
       "name": "Urtemarinert ytrefilet av svin",
       "brand": "REMA 1000",
       "package": "400 g",
@@ -345,14 +417,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 6,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-6.webp&w=1400&s=d1e6ee24024f329a86de5601532a0561",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-6.webp&w=1400&s=be0e41e0b198637ba495cb36b4c9a52d",
       "unitPrice": "174,75 pr. kg",
       "history": null,
-      "id": "b2292eefe2ddb01e4319c2b4a6f76c66e3e51ee40394e5c86452ed5770139952"
+      "id": "c9f6eb1ee23e1a5527712ca4436e317ef4dcf85a1612ac23b298070e0b44797e"
     },
     {
       "store": "REMA 1000",
@@ -368,14 +440,14 @@
         "Med forbehold om prisendringer. Prisene kan kun gå ned."
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 7,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-7.webp&w=1400&s=183b825a61ba6be172ce246e81a39c01",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-7.webp&w=1400&s=c1ed5fea3ce4f231d6e5c4e4c4daf9ac",
       "unitPrice": "174,75 pr. kg",
       "history": null,
-      "id": "bc28515525e015d5f5d05bd2b9d296ee8a21d386e243452ddff9f0c134df3866"
+      "id": "0854561b7087c2f6e429740963f7e9f5f9fa3dbfd5449fd03ab4b081a80a1ef1"
     },
     {
       "store": "REMA 1000",
@@ -389,14 +461,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 9,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-9.webp&w=1400&s=85553accdc793146462eec6e2462e5c8",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-9.webp&w=1400&s=a58d8362d40cd3501fba807c679a8b80",
       "unitPrice": "299,00 pr. kg",
       "history": null,
-      "id": "ae0ad045890965d3491dee7e09ad2b9397c53bf51744e4c79a35fbb43a9738d6"
+      "id": "c120224a83e13e286cf8b8affb61526d8302b9a7c83db34c1fb1145b15b7f240"
     },
     {
       "store": "REMA 1000",
@@ -410,17 +482,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 9,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-9.webp&w=1400&s=85553accdc793146462eec6e2462e5c8",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-9.webp&w=1400&s=a58d8362d40cd3501fba807c679a8b80",
       "unitPrice": "279,00 pr. kg",
       "history": {
         "previous_price_ore": 27900,
         "previous_period_to": "2026-12-05"
       },
-      "id": "fc34762bf1644148c27ee29ba460e0a3ea57a291ba22d32c9b5930ac02a615d1"
+      "id": "2082ff8f03360f3bcca166382c207434097f87dd1cd27e4ad5a6b28b680302d1"
     },
     {
       "store": "Extra",
@@ -516,18 +588,16 @@
       "beforeOre": null,
       "category": "Kjøtt og fjørfe",
       "section": "PRISHISTORIKK",
-      "conditions": [
-        "fryst"
-      ],
+      "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 22,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-22.webp&w=1400&s=ebc5c624ceac0ba40e3cde877773c0a3",
+      "sourcePage": 23,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-23.webp&w=1400&s=9d7381f97a6423da7f49ccb491844657",
       "unitPrice": "79,00 pr. kg",
       "history": null,
-      "id": "8a6c626b0c48dc3a38bfcb807f384fe0b8fb3837e5a1d33490a17ed4eeb310c4"
+      "id": "4550a08496435988ff5ff880d445472bd8ee63105059e47add7fbbfaffc7c0f8"
     },
     {
       "store": "REMA 1000",
@@ -539,39 +609,16 @@
       "beforeOre": null,
       "category": "Kjøtt og fjørfe",
       "section": "PRISHISTORIKK",
-      "conditions": [
-        "fryst"
-      ],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 22,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-22.webp&w=1400&s=ebc5c624ceac0ba40e3cde877773c0a3",
-      "unitPrice": "89,00 pr. kg",
-      "history": null,
-      "id": "af0f9cd70f52a8d78ceecac88b20a073ff277deab16d93e783a81934f2324b0f"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "HEL KALKUN FRYST",
-      "brand": "Prior",
-      "package": null,
-      "basis": "kg",
-      "priceOre": 7900,
-      "beforeOre": null,
-      "category": "Kjøtt og fjørfe",
-      "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
-      "unitPrice": "79,00 pr. kg",
+      "sourcePage": 23,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-23.webp&w=1400&s=9d7381f97a6423da7f49ccb491844657",
+      "unitPrice": "89,00 pr. kg",
       "history": null,
-      "id": "38ca7633897017be548813383692a43fd1de99627bfd649b2b0a45f54d32d8c2"
+      "id": "0410cf63525e5a8c6a43845caaab554763721b0c6fb004e39a41ee486a7786cb"
     },
     {
       "store": "Extra",
@@ -608,14 +655,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
       "unitPrice": "132,25 pr. kg",
       "history": null,
-      "id": "2986eabd20dd343bac0eaf287f6444727195538ae896656882daaacf05cf990b"
+      "id": "04092367e84322cd3487713728ca3035167f00deb95388a2682eac07929eec2d"
     },
     {
       "store": "REMA 1000",
@@ -623,23 +670,23 @@
       "brand": "Stange",
       "package": null,
       "basis": "kg",
-      "priceOre": 34900,
+      "priceOre": 29900,
       "beforeOre": null,
       "category": "Kjøtt og fjørfe",
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 22,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-22.webp&w=1400&s=ebc5c624ceac0ba40e3cde877773c0a3",
-      "unitPrice": "349,00 pr. kg",
+      "sourcePage": 23,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-23.webp&w=1400&s=9d7381f97a6423da7f49ccb491844657",
+      "unitPrice": "299,00 pr. kg",
       "history": {
         "previous_price_ore": 34900,
         "previous_period_to": "2026-12-05"
       },
-      "id": "ff971209472f18f6ff5de4dbf0849dc10171ec145d967a13a0cd0df78e5518f4"
+      "id": "b373bcc94d98d8eca6120bc91bd65e674a603e42387b34cb891f531748b8e0aa"
     },
     {
       "store": "REMA 1000",
@@ -651,63 +698,16 @@
       "beforeOre": null,
       "category": "Kjøtt og fjørfe",
       "section": "PRISHISTORIKK",
-      "conditions": [
-        "fryst"
-      ],
+      "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 22,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-22.webp&w=1400&s=ebc5c624ceac0ba40e3cde877773c0a3",
+      "sourcePage": 23,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-23.webp&w=1400&s=9d7381f97a6423da7f49ccb491844657",
       "unitPrice": "219,90 pr. kg",
       "history": null,
-      "id": "3d2ac13f5aba4f104586f9cc559a7c0ac8f0260383ae7ca7c627fc925465d80a"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "KALKUNFILET",
-      "brand": "Prior",
-      "package": null,
-      "basis": "kg",
-      "priceOre": 19900,
-      "beforeOre": null,
-      "category": "Kjøtt og fjørfe",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
-      "unitPrice": "199,00 pr. kg",
-      "history": null,
-      "id": "e9e807920e1fd7ff7720368352136c4896969913c1f9868d5e8bef02e9ffecfd"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Krydret tynnribbe",
-      "brand": "REMA 1000",
-      "package": null,
-      "basis": "kg",
-      "priceOre": 15900,
-      "beforeOre": null,
-      "category": "Kjøtt og fjørfe",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 14,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
-      "unitPrice": "159,00 pr. kg",
-      "history": {
-        "previous_price_ore": 15900,
-        "previous_period_to": "2026-12-05"
-      },
-      "id": "c7dc59933521c5f7626b80b89890900409d8a67b2495409c40132c0a507173c0"
+      "id": "05c818eea003f2baaa395441b4f50ecde31e10a8e30f44214dfced9876b7f9ba"
     },
     {
       "store": "REMA 1000",
@@ -721,17 +721,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 20,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
+      "sourcePage": 21,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-21.webp&w=1400&s=1d42110753850bdabc3147861cb1c35c",
       "unitPrice": "183,17 pr. kg",
       "history": {
         "previous_price_ore": 10990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "8a0905276075d8b4f3c766b0c87a5764e302474b91eb665d9cf7ac4ac890ef4e"
+      "id": "72bc2df40a5eab9f56aa0bab86ac71be7af26cb997bcb8455ef3a5e60254e67a"
     },
     {
       "store": "REMA 1000",
@@ -745,23 +745,23 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
       "unitPrice": "87,38 pr. kg",
       "history": {
         "previous_price_ore": 6990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "9ace8fde754c751b16ed5834a0a5c11bf5009f33ec85eb89e49ae88e132569d6"
+      "id": "2aa1fe436bf843aa72825952d9e0b0f6aaafbc5f2e9994575cf1a8bc7a71aad3"
     },
     {
       "store": "REMA 1000",
       "name": "Ternet bacon 2pk",
       "brand": "Nordfjord",
-      "package": "250 g (2 x 125 g)",
+      "package": "250 g (2x 125 g)",
       "basis": "package",
       "priceOre": 4290,
       "beforeOre": null,
@@ -769,42 +769,21 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 16,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-16.webp&w=1400&s=2fdaa21582ab1c9e87ec1d7d77f55eb1",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-16.webp&w=1400&s=ac50d8e6aa2a5cb242e6f167e2575d0e",
       "unitPrice": "171,60 pr. kg",
-      "history": null,
-      "id": "8f9a267e1c34a44d437a388313b1f9b36ca456bf09e2b75b58851a8f320e6823"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Tynnribbe",
-      "brand": "REMA 1000",
-      "package": null,
-      "basis": "kg",
-      "priceOre": 16900,
-      "beforeOre": null,
-      "category": "Kjøtt og fjørfe",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 14,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
-      "unitPrice": "169,00 pr. kg",
       "history": {
-        "previous_price_ore": 16900,
+        "previous_price_ore": 4290,
         "previous_period_to": "2026-12-05"
       },
-      "id": "b9db331134310ab7076fcd2ce5596b973b0a6932c7af1b7fcc3f8367d6189b29"
+      "id": "ca5ccae1ef7a53024b355062670d85c3900bc371ad06d6a86237264f90c51a51"
     },
     {
       "store": "REMA 1000",
-      "name": "Utvalgte kjøttprodukter: kjøttkaker, kjøttkaker med grønnsaker, svenske kjøttboller og stekte kyllingkjøttboller",
+      "name": "Utvalgte kjøttprodukter – kjøttkaker med 28% grønnsaker, svenske kjøttboller, stekte kyllingkjøttboller og kjøttkaker",
       "brand": "Nordfjord, Solvinge",
       "package": "550-600 g",
       "basis": "piece",
@@ -813,21 +792,21 @@
       "category": "Kjøtt og fjørfe",
       "section": "KAMPANJER",
       "conditions": [
-        "UTVALGTE KJØTTPRODUKTER"
+        "UTVALGTE KJØTTPRODUKTER | PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 20,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
+      "sourcePage": 21,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-21.webp&w=1400&s=1d42110753850bdabc3147861cb1c35c",
       "unitPrice": "99,83-108,91 pr. kg",
       "history": null,
-      "id": "7066851a8dce2cd57876d8b6bc9a5235f9efb8e0f64e9086c1ac4258a12a4424"
+      "id": "b35e94f404b9b4d0d6d17a09755258fae5e7447cd0a7a7021371e43903fb52b4"
     },
     {
       "store": "REMA 1000",
-      "name": "Utvalgte kyllingprodukter: kyllingvinger, Hot Wings og Crispy Wings",
+      "name": "Utvalgte kyllingprodukter – kyllingvinger, Hot Wings og Crispy Wings",
       "brand": "Solvinge",
       "package": "700-800 g",
       "basis": "piece",
@@ -836,18 +815,18 @@
       "category": "Kjøtt og fjørfe",
       "section": "KAMPANJER",
       "conditions": [
-        "UTVALGTE KYLLINGPRODUKTER"
+        "UTVALGTE KYLLINGPRODUKTER | PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 20,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
+      "sourcePage": 21,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-21.webp&w=1400&s=1d42110753850bdabc3147861cb1c35c",
       "unitPrice": "74,88-85,57 pr. kg",
       "history": null,
       "beforePriceText": "69,90-78,90",
-      "id": "33726a4861dba849325c0602b0c9a338e461a06ddf3229f316892829506adf8d"
+      "id": "01754be2214c03371bf724fe94df8b639647f1857718228e7017e079bbc083f7"
     },
     {
       "store": "Extra",
@@ -882,17 +861,41 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 17,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
+      "sourcePage": 18,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-18.webp&w=1400&s=d49510c7f07eb006eb1d14dbc15fd69a",
       "unitPrice": "379,80 pr. kg",
       "history": {
         "previous_price_ore": 18990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "b8968786f52796441d85d5c2ab35e834a1295ddd734679dc806f8f4349da8aad"
+      "id": "cfd17fb5b751583616c8b9aa74f682ecb4b934a3704f98898ee487ea8145bac5"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Lutefisk helside",
+      "brand": "REMA 1000",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 16900,
+      "beforeOre": 19900,
+      "category": "Fisk og sjømat",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-16.webp&w=1400&s=ac50d8e6aa2a5cb242e6f167e2575d0e",
+      "unitPrice": "169,00 pr. kg",
+      "history": {
+        "previous_price_ore": 19900,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "02eef2186966127f77e34d83dac087ec5cca31a6b5c7ad498910b70b96fb61ce"
     },
     {
       "store": "REMA 1000",
@@ -906,17 +909,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": "299,00 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "63f581cddc138c3cac8ba213d27b184bd7dde9c54c03c7460bf20406d5d3b080"
+      "id": "7d99bcb539579aac69aedd673c0b0944c870b48ef1866d0972f0d63647ed2b38"
     },
     {
       "store": "REMA 1000",
@@ -930,17 +933,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 20,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
+      "sourcePage": 21,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-21.webp&w=1400&s=1d42110753850bdabc3147861cb1c35c",
       "unitPrice": "85,57 pr. kg",
       "history": {
         "previous_price_ore": 5990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "af8c68fc2ed2d23789e761a2cf5ac49a367092e5e0ac6d4dd23445945dea5f06"
+      "id": "b3d2557598897157d5011bb800810ccd4505c7dd8f984d88997bf02ee0989d3c"
     },
     {
       "store": "REMA 1000",
@@ -948,7 +951,7 @@
       "brand": "Gode hav",
       "package": "650 g",
       "basis": "package",
-      "priceOre": 15990,
+      "priceOre": 14990,
       "beforeOre": null,
       "category": "Fisk og sjømat",
       "section": "PRISHISTORIKK",
@@ -956,38 +959,14 @@
         "PARTIVARE"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 20,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-20.webp&w=1400&s=030a6d637889d4ee8815bbea767583c8",
-      "unitPrice": "246,00 pr. kg",
+      "sourcePage": 21,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-21.webp&w=1400&s=1d42110753850bdabc3147861cb1c35c",
+      "unitPrice": "230,62 pr. kg",
       "history": null,
-      "id": "f9d58093f639ec9832dba6a90224a8cca1e545a97787e3e4a00b9bb8907f2454"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Lutefisk helside",
-      "brand": "REMA 1000",
-      "package": null,
-      "basis": "kg",
-      "priceOre": 19900,
-      "beforeOre": null,
-      "category": "Fisk og sjømat",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-16.webp&w=1400&s=2fdaa21582ab1c9e87ec1d7d77f55eb1",
-      "unitPrice": "199,00 pr. kg",
-      "history": {
-        "previous_price_ore": 19900,
-        "previous_period_to": "2026-12-05"
-      },
-      "id": "11947507a1d3e8e8374b2cfec107a5eef6bd0c8d1ed890457f3374fe3aa57c5d"
+      "id": "ab1ff854acb3090a84df37f52fba7acba3918318872237182271ce8d703adc49"
     },
     {
       "store": "Extra",
@@ -1117,7 +1096,7 @@
       },
       "sourcePage": 8,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=8",
-      "unitPrice": "19,90",
+      "unitPrice": null,
       "history": null,
       "id": "e9a78f1a551ef00cede9efd4bc371bfe094b08258fd3deae49d546b3cf379450"
     },
@@ -1133,17 +1112,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 10,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-10.webp&w=1400&s=8b23be1514eabbe02866cc34a20eefdf",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-10.webp&w=1400&s=72c100498979d53a4411afe234c30d9d",
       "unitPrice": "93,44 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "e55f198992e85b7ab813aac6ec3ccb7897b7eaa0ebf0b508a8cd114c75a674b2"
+      "id": "2862ebecfe14995a0e080b916815475c50bd917cea446733ccefac4c7e58e3e4"
     },
     {
       "store": "REMA 1000",
@@ -1159,16 +1138,16 @@
         "PÅ FERSK FRUKT & GRØNT MED R"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 11,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-11.webp&w=1400&s=1d57cf968b40d2062b5cc7970297baad",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-11.webp&w=1400&s=1e367eda182ab4819345c301dfd4d044",
       "unitPrice": null,
       "history": null,
       "memberRequired": true,
       "memberBonusPct": 10,
-      "id": "4a00b602b1ed307db7bc29a9640e0d585974f50f6bb42990d84575485929b4ed"
+      "id": "a35d57a2666a87bcd95539dbbcf01aab9d90ad07f0e0899e15af8f63faa81f50"
     },
     {
       "store": "REMA 1000",
@@ -1182,26 +1161,28 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 10,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-10.webp&w=1400&s=8b23be1514eabbe02866cc34a20eefdf",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-10.webp&w=1400&s=72c100498979d53a4411afe234c30d9d",
       "unitPrice": "239,20 pr. kg",
       "history": null,
-      "id": "684711f1924d1cedd368c805855573e125607986dfd7d1c1e71ce5062c2b12e1"
+      "id": "5e8d887b5e502cff0609bfec6847c10692e986e00137c92b072eede71664c6b6"
     },
     {
       "store": "Extra",
       "name": "Brokkolini",
       "brand": "Bimi",
-      "package": "200 g. Pr pose",
+      "package": "200 g",
       "basis": "package",
       "priceOre": 2990,
       "beforeOre": null,
       "category": "Frukt og grønt",
       "section": "PRISHISTORIKK",
-      "conditions": [],
+      "conditions": [
+        "Pr pose"
+      ],
       "period": {
         "from": "2026-12-07",
         "to": "2026-12-13"
@@ -1210,7 +1191,7 @@
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=9",
       "unitPrice": "Pr kg 149,50",
       "history": null,
-      "id": "d4b04c3855db9000c950c913ea90b83a333f944af16a0600b94b14cf6365a29f"
+      "id": "33b80cd9d49f87c817197fffa8c2fc0bc27a98d2be3aa9e43dc1e2e0a9d8138a"
     },
     {
       "store": "REMA 1000",
@@ -1226,35 +1207,14 @@
         "Med forbehold om prisendringer. Prisene kan kun gå ned."
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 7,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-7.webp&w=1400&s=183b825a61ba6be172ce246e81a39c01",
-      "unitPrice": "199,50 pr. kg",
-      "history": null,
-      "id": "d0a1f237d5a2baf8f4b980756b015701884015cd95b853a0e8030eee3cfcf0c7"
-    },
-    {
-      "store": "Extra",
-      "name": "Coop norsk crispisalat",
-      "brand": "Coop",
-      "package": "150 g. Pr beger",
-      "basis": "package",
-      "priceOre": 2490,
-      "beforeOre": null,
-      "category": "Frukt og grønt",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
+        "from": "2026-12-10",
         "to": "2026-12-13"
       },
-      "sourcePage": 9,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=9",
-      "unitPrice": "Pr kg 166,00",
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-7.webp&w=1400&s=c1ed5fea3ce4f231d6e5c4e4c4daf9ac",
+      "unitPrice": "199,50 pr. kg",
       "history": null,
-      "id": "22188f292f56deae68dfdf32f0e6ca4f01688852e33fdc533cb82916318428e2"
+      "id": "1aeedbc204f598cf4851d571e56e9cb9c78495d3fb4e84687f01f07743f3adbb"
     },
     {
       "store": "Extra",
@@ -1262,12 +1222,12 @@
       "brand": "Coop",
       "package": "1,5 kg",
       "basis": "package",
-      "priceOre": 1490,
+      "priceOre": 1480,
       "beforeOre": null,
       "category": "Frukt og grønt",
       "section": "PRISHISTORIKK",
       "conditions": [
-        "1,5 kg. Pr pose"
+        "1,5 kg. Pr pose\nPr kg 9,87"
       ],
       "period": {
         "from": "2026-12-07",
@@ -1275,9 +1235,9 @@
       },
       "sourcePage": 8,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=8",
-      "unitPrice": "9,93",
+      "unitPrice": "9,87",
       "history": null,
-      "id": "bce00c3c91a3e0d1848c41f42eff7110812f93cdf16a21b0138f55d42b8909f3"
+      "id": "8b5cf9c6eb742d99202bf49c0a39c0efc5b4684fe72ad32e373e1287bb191fef"
     },
     {
       "store": "Extra",
@@ -1285,7 +1245,7 @@
       "brand": "Coop",
       "package": "4 kg",
       "basis": "package",
-      "priceOre": 3980,
+      "priceOre": 3960,
       "beforeOre": null,
       "category": "Frukt og grønt",
       "section": "PRISHISTORIKK",
@@ -1298,17 +1258,17 @@
       },
       "sourcePage": 12,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=12",
-      "unitPrice": "9,95",
+      "unitPrice": "9,90",
       "history": null,
-      "id": "a72ad188b9ff3af2c9a530879caa46e6ffc5cbc3dce34fd06202138a9825df00"
+      "id": "19d92e927198aa169e4261d9587a02b770bb43e59482cb11b8d7859776d2c286"
     },
     {
       "store": "Extra",
       "name": "Coop norske mandelpoteter",
       "brand": "Coop",
-      "package": "1,5 kg",
+      "package": "1,5 kg pose",
       "basis": "package",
-      "priceOre": 1490,
+      "priceOre": 1480,
       "beforeOre": null,
       "category": "Frukt og grønt",
       "section": "PRISHISTORIKK",
@@ -1321,21 +1281,23 @@
       },
       "sourcePage": 12,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=12",
-      "unitPrice": "9,93",
+      "unitPrice": "9,87",
       "history": null,
-      "id": "7ddfa6b56054e415d93dd382ff196ea04c5e41ac7071ac03974215850cde77c7"
+      "id": "e1533c408cfbd9438ae1cc5a290cabd3790ddfa45f013b1b61afc056567d2112"
     },
     {
       "store": "Extra",
       "name": "Coop snackpaprika",
       "brand": "Coop",
-      "package": "300 g. Pr pk",
+      "package": "300 g",
       "basis": "package",
       "priceOre": 2490,
       "beforeOre": null,
       "category": "Frukt og grønt",
       "section": "PRISHISTORIKK",
-      "conditions": [],
+      "conditions": [
+        "Pr pk"
+      ],
       "period": {
         "from": "2026-12-07",
         "to": "2026-12-13"
@@ -1344,7 +1306,28 @@
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=9",
       "unitPrice": "Pr kg 83,00",
       "history": null,
-      "id": "1ae538f1278d75c2ac778bf73b14b38f14597f549effa58304295905fad6407f"
+      "id": "6cb2ba303bbf9013f2d0e01c2ec7879b41df133c8c662eb70bf134273d3c4869"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Crispi Mix",
+      "brand": "BAMA",
+      "package": "175 g",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-6.webp&w=1400&s=be0e41e0b198637ba495cb36b4c9a52d",
+      "unitPrice": "166,11 pr. kg",
+      "history": null,
+      "id": "774ca4b6155f902b69d29e9d8de53353dfc31679fcc83f0fcc58589b4ec11ef5"
     },
     {
       "store": "REMA 1000",
@@ -1360,16 +1343,16 @@
         "ALLTID 10% BONUS PÅ FERSK FRUKT & GRØNT MED R"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 10,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-10.webp&w=1400&s=8b23be1514eabbe02866cc34a20eefdf",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-10.webp&w=1400&s=72c100498979d53a4411afe234c30d9d",
       "unitPrice": null,
       "history": null,
       "memberRequired": true,
       "memberBonusPct": 10,
-      "id": "bd2acb2c9fc662adb7be685b5e3e6246d793ed6280ab7ae74e16fe7913800255"
+      "id": "d9d85dd5a5bdb580fd8a1b04124ba12800eaef016884c373392b64563b230178"
     },
     {
       "store": "REMA 1000",
@@ -1385,16 +1368,16 @@
         "PÅ FERSK FRUKT & GRØNT MED R"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 12,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-12.webp&w=1400&s=1ba1ad5e9ffeefe81a67a0db060a33c8",
       "unitPrice": null,
       "history": null,
       "memberRequired": true,
       "memberBonusPct": 10,
-      "id": "95310acb87a037cea9fef305d45f3ebf182a4c82320774536956490e4860a91e"
+      "id": "3cdf04af92530190e5dead544b58b77970f8abf9823dfa275081bf3ad096a2bd"
     },
     {
       "store": "Extra",
@@ -1456,17 +1439,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 12,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-12.webp&w=1400&s=1ba1ad5e9ffeefe81a67a0db060a33c8",
       "unitPrice": "9,90 pr. kg",
       "history": {
         "previous_price_ore": 990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "092e5f7201b612b4cc9e50835b581dc804f87363ff29d6093bc79c5947d1fbda"
+      "id": "c877735a835ed7c8ac9124dcc8830cbd5fe1a3d63f2f64e7219d90762233262f"
     },
     {
       "store": "REMA 1000",
@@ -1480,14 +1463,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 6,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-6.webp&w=1400&s=d1e6ee24024f329a86de5601532a0561",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-6.webp&w=1400&s=be0e41e0b198637ba495cb36b4c9a52d",
       "unitPrice": "79,80 pr. kg",
       "history": null,
-      "id": "866db2835dc755709bc67273ac9ee60941ed631d5c0942548ad552e904adb72d"
+      "id": "a997d867614551b5741dbcf742a606a32743897bdbfa6e3aa0becd1b15b41f3a"
     },
     {
       "store": "Extra",
@@ -1508,7 +1491,7 @@
       },
       "sourcePage": 8,
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=8",
-      "unitPrice": "19,90",
+      "unitPrice": null,
       "history": null,
       "id": "460c2f5c70612af6c3dc8b1c9b7d0c8c60ad8c1130e294a6bda9a18a0c7b0749"
     },
@@ -1524,17 +1507,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 1,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-1.webp&w=1400&s=af10b8f8e409919ec74b6b08dbd2f89f",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-1.webp&w=1400&s=1d8588c6287b7cbed69ee0fbeb22df81",
       "unitPrice": "19,90 pr kg",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "74661a4d45de3d41a9e7b16b796ca80d4f8d3002749231c5e1cda4d7dd6526c2"
+      "id": "c1fe9c4f28c07d0d60abbab0352daf7c24c3eb9314cb22483fe5a80afbad5cf6"
     },
     {
       "store": "REMA 1000",
@@ -1548,65 +1531,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 12,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-12.webp&w=1400&s=1ba1ad5e9ffeefe81a67a0db060a33c8",
       "unitPrice": "8,90 pr. kg",
       "history": {
         "previous_price_ore": 890,
         "previous_period_to": "2026-12-05"
       },
-      "id": "e215408202b3c5c13f04b7850472ba763aa26107beab484e87b54cf3ed15a17e"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Kålrotstappe",
-      "brand": "BAMA",
-      "package": "500 g",
-      "basis": "package",
-      "priceOre": 2790,
-      "beforeOre": null,
-      "category": "Frukt og grønt",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 14,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
-      "unitPrice": "55,80 pr. kg",
-      "history": {
-        "previous_price_ore": 2890,
-        "previous_period_to": "2026-12-05"
-      },
-      "id": "07ff221a972a0f25843a3a3be4856eb655cd156b84c1e3708ad688e5ff9364ff"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Kålrotstappe",
-      "brand": "BAMA",
-      "package": "1 kg",
-      "basis": "package",
-      "priceOre": 3990,
-      "beforeOre": null,
-      "category": "Frukt og grønt",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 14,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
-      "unitPrice": "39,90 pr. kg",
-      "history": {
-        "previous_price_ore": 4990,
-        "previous_period_to": "2026-12-05"
-      },
-      "id": "471adab485d05bfa0fd9b73942c4af62e6df65d22853f06f453b57328a4f14c7"
+      "id": "b3371c0206d4f9f425df47a244f22458bcf92d3a68ad4ec91e2d02a691db8fed"
     },
     {
       "store": "REMA 1000",
@@ -1622,14 +1557,14 @@
         "Med forbehold om prisendringer. Prisene kan kun gå ned."
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 7,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-7.webp&w=1400&s=183b825a61ba6be172ce246e81a39c01",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-7.webp&w=1400&s=c1ed5fea3ce4f231d6e5c4e4c4daf9ac",
       "unitPrice": "29,90 pr. kg",
       "history": null,
-      "id": "3cf5712a11a592aa110b9a9e22b5341c4c64af326d24bad741a48ab51376a531"
+      "id": "9d6a56a3dbb701af40523b23ea3419c7276cd9874710b08b47e6f597b157dd4e"
     },
     {
       "store": "REMA 1000",
@@ -1643,17 +1578,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 14,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-14.webp&w=1400&s=942037ec05a6299f3d08b1c541973c4f",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-14.webp&w=1400&s=0f58825d4300f48db91c7f29e604c1ec",
       "unitPrice": "29,90 pr. kg",
       "history": {
         "previous_price_ore": 3990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "19d33b19bf230acaf4d6babed847468f4af43fccac01bdd4c2e5acca15ed630b"
+      "id": "794d435b31c762c9b0a9b8f734df3158563cdf3c9a359835a09e37ab8e17d362"
     },
     {
       "store": "Extra",
@@ -1681,30 +1616,6 @@
       "id": "44efacc72c65c1751cbd6a6c085c5e0429b1c0891e4e14f3b248c5155f9a556e"
     },
     {
-      "store": "Extra",
-      "name": "Norsk kålrot",
-      "brand": null,
-      "package": null,
-      "basis": "kg",
-      "priceOre": 890,
-      "beforeOre": null,
-      "category": "Frukt og grønt",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 9,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=9",
-      "unitPrice": "Pr kg 8,90",
-      "history": {
-        "previous_price_ore": 890,
-        "previous_period_to": "2026-12-06"
-      },
-      "id": "a1ac31890ace94367d968f79531338ce83ce975d99bce468738a1a6df0949713"
-    },
-    {
       "store": "REMA 1000",
       "name": "POTET MANDEL",
       "brand": "BAMA",
@@ -1716,14 +1627,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 11,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-11.webp&w=1400&s=1d57cf968b40d2062b5cc7970297baad",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-11.webp&w=1400&s=1e367eda182ab4819345c301dfd4d044",
       "unitPrice": "9,95 pr. kg",
       "history": null,
-      "id": "56613ca962dee85d466d261cecd804d745be42330513d257eb969387c55a6c8f"
+      "id": "39a229156d69ea44be7836dbc1278726f9ca212c45c80c001a8572582891a3be"
     },
     {
       "store": "REMA 1000",
@@ -1737,17 +1648,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 10,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-10.webp&w=1400&s=8b23be1514eabbe02866cc34a20eefdf",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-10.webp&w=1400&s=72c100498979d53a4411afe234c30d9d",
       "unitPrice": "49,75 pr. kg",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "d3694cd3723fd0860952debec33c847efa6dc014ae0d3a61ca008c0d867c2cf7"
+      "id": "5442651e4105a0a5296584b71ffb7b437931180b1bcda5d7d3e4de51bdac6ca7"
     },
     {
       "store": "REMA 1000",
@@ -1761,14 +1672,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 11,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-11.webp&w=1400&s=1d57cf968b40d2062b5cc7970297baad",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-11.webp&w=1400&s=1e367eda182ab4819345c301dfd4d044",
       "unitPrice": "69,80 pr. kg",
       "history": null,
-      "id": "eae21a09da0b63a709f3be59f01f820d9f8bf418a982605e49308d9247bde28b"
+      "id": "20b887085d55c8d71033e8a2070ab20fb4bb800b982f6fb32e9c76f9361f5371"
     },
     {
       "store": "REMA 1000",
@@ -1782,17 +1693,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 12,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-12.webp&w=1400&s=2c369c3e397b64fde01468a6f0053373",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-12.webp&w=1400&s=1ba1ad5e9ffeefe81a67a0db060a33c8",
       "unitPrice": "9,90 pr. kg",
       "history": {
         "previous_price_ore": 990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "6aae4bc60b0f8308713aca23f3988133caf613873d9b6cd532dbec7287658e6d"
+      "id": "9bde65969e7b1c0003c59d71e3b3f436be131c94ddcef9348cb757c7a1bc653b"
     },
     {
       "store": "REMA 1000",
@@ -1806,23 +1717,23 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": "92,25 pr. kg",
       "history": {
         "previous_price_ore": 3690,
         "previous_period_to": "2026-12-05"
       },
-      "id": "4edf7965a53995bea65575b6d34a3964b56bc8d77737f00e18804911413e5b79"
+      "id": "2c7ecb24cdc479c9a40516039264a84eebd48aede3112e8179df7ada21839294"
     },
     {
       "store": "Extra",
       "name": "Xtra klementiner i nett",
       "brand": "Xtra",
-      "package": "1 kg",
+      "package": "1 kg nett",
       "basis": "package",
       "priceOre": 1490,
       "beforeOre": null,
@@ -1839,7 +1750,7 @@
       "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=12",
       "unitPrice": null,
       "history": null,
-      "id": "02aed4bcec1df2711d9cf79426fc9533c980ec59ce21968f744ad47615fa5dee"
+      "id": "756b9f9af9b9ac01c00a173d0adec0caa3bf73e4957d3ccb291b7e1b372e9212"
     },
     {
       "store": "REMA 1000",
@@ -1853,14 +1764,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 4,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=1400&s=b73d91a65a3b98f635a4556cfadccc8b",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=1400&s=6a5794f406f21fd9d0154d2cd51d82f2",
       "unitPrice": "59,67 pr. l",
       "history": null,
-      "id": "655d434bccbf604671bbbca5e353e2933893a092a30157920ab00a23581882ba"
+      "id": "b959a55399eb31fe03b44192a409323b83f23ca056bfe0d89d8e5647ad962802"
     },
     {
       "store": "Extra",
@@ -1897,17 +1808,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 4,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=1400&s=b73d91a65a3b98f635a4556cfadccc8b",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=1400&s=6a5794f406f21fd9d0154d2cd51d82f2",
       "unitPrice": "89,80 pr. kg",
       "history": {
         "previous_price_ore": 4490,
         "previous_period_to": "2026-12-05"
       },
-      "id": "df9db8d7a9b84c570a444f47884527ebd8e1fe186d8e16b40a7e47ae5c0f09c5"
+      "id": "a0298cfb9231c92bf32bf48f59cbb1f0676c903739b0673a47e9c90e71991389"
     },
     {
       "store": "REMA 1000",
@@ -1921,17 +1832,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": "176,35 pr. kg",
       "history": {
         "previous_price_ore": 14900,
         "previous_period_to": "2026-12-05"
       },
-      "id": "dd63e06d33bc1151ced9e1370c8877a848669aecfb74d4fbd7bfa86b95c605ab"
+      "id": "4c551776a3a04306cda578f848c0788bc88c4b860a7c2b1726bba19910e42e32"
     },
     {
       "store": "REMA 1000",
@@ -1945,17 +1856,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": "99,80 pr. kg",
       "history": {
         "previous_price_ore": 4990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "e23ef8bba4f7431156da2e409fc7e09804d9881ff4c5ae6bcc77165f03024483"
+      "id": "9ff48541a3ab7b1f9e19b26729a4a62682f1a29f2f2b408b078e1c9b328fc04f"
     },
     {
       "store": "REMA 1000",
@@ -1969,14 +1880,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": "163,53 pr. kg",
       "history": null,
-      "id": "000574d455ebfee987a1fd37e2c3c8e103ccb8920f0b6c24a5b7e3f4d210183b"
+      "id": "cc4e0c9b61ccc10aa6c079b21d98163ba189032e521d5f6735dce1c8dbf68548"
     },
     {
       "store": "Extra",
@@ -2069,69 +1980,6 @@
     },
     {
       "store": "Extra",
-      "name": "kremfløte",
-      "brand": "Tine",
-      "package": "0,75 l",
-      "basis": "package",
-      "priceOre": 4390,
-      "beforeOre": null,
-      "category": "Meieriprodukter og egg",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "58,53",
-      "history": null,
-      "id": "01a720bdba9c332ea694c098452c27a4c0d845a986fc4fa1f891f616cf5bca1b"
-    },
-    {
-      "store": "Extra",
-      "name": "kulturmjølk",
-      "brand": "Tine",
-      "package": "1000 g",
-      "basis": "package",
-      "priceOre": 2490,
-      "beforeOre": null,
-      "category": "Meieriprodukter og egg",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": null,
-      "history": null,
-      "id": "04800c055b9d89fe0a00d8fbeb4740861dadcbf253b680e582156c8eb16791c7"
-    },
-    {
-      "store": "Extra",
-      "name": "skumma kulturmjølk",
-      "brand": "Tine",
-      "package": "1000 g",
-      "basis": "package",
-      "priceOre": 2390,
-      "beforeOre": null,
-      "category": "Meieriprodukter og egg",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": null,
-      "history": null,
-      "id": "4cfd53358026fc7cfea2f12844f121af8358abde8094fae96658c74277fe301b"
-    },
-    {
-      "store": "Extra",
       "name": "Tine julebrunost",
       "brand": "Tine",
       "package": "500 g",
@@ -2157,6 +2005,29 @@
       "store": "Extra",
       "name": "Tine kremfløte",
       "brand": "Tine",
+      "package": "0,75 l",
+      "basis": "package",
+      "priceOre": 4390,
+      "beforeOre": null,
+      "category": "Meieriprodukter og egg",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr kartong"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr l 58,53",
+      "history": null,
+      "id": "69ce232d487ff967376d935319fd70669a7bfcaf42c11e579d6474d88d3d01bb"
+    },
+    {
+      "store": "Extra",
+      "name": "Tine kremfløte",
+      "brand": "Tine",
       "package": "3 dl",
       "basis": "piece",
       "priceOre": 1790,
@@ -2173,6 +2044,29 @@
       "unitPrice": "Pr l 59,67",
       "history": null,
       "id": "310c0807387ead151c11906c101750dec73b49e9c6301e565efb6577a341acdb"
+    },
+    {
+      "store": "Extra",
+      "name": "Tine kulturmjølk",
+      "brand": "Tine",
+      "package": "1000 g",
+      "basis": "package",
+      "priceOre": 2490,
+      "beforeOre": null,
+      "category": "Meieriprodukter og egg",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr kartong"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": null,
+      "history": null,
+      "id": "cb65e545e517c344d652f6ab6d760efa1315fc410b107117c164cf86688be542"
     },
     {
       "store": "Extra",
@@ -2217,6 +2111,29 @@
       "unitPrice": "Pr kg 162,35",
       "history": null,
       "id": "13a91d1f98698c2b8f66b3793ebab66c3ed6eb13befe52cc41ad8bf7a021fee2"
+    },
+    {
+      "store": "Extra",
+      "name": "Tine skumma kulturmjølk",
+      "brand": "Tine",
+      "package": "1000 g",
+      "basis": "package",
+      "priceOre": 2390,
+      "beforeOre": null,
+      "category": "Meieriprodukter og egg",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr kartong"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": null,
+      "history": null,
+      "id": "cee3cc5036a579b9d97c81ce4e4e5f801daad0794ba4cd8de83b6fb9aa75b028"
     },
     {
       "store": "Extra",
@@ -2312,6 +2229,111 @@
       "id": "a7f1c277152220f944c79ae479eaa6110610dc8ff3ff2a69ccf5aef711285f04"
     },
     {
+      "store": "REMA 1000",
+      "name": "PEPPERKAKER SJOKO",
+      "brand": "Berthas",
+      "package": "325g",
+      "basis": "package",
+      "priceOre": 4290,
+      "beforeOre": 4910,
+      "category": "Brød og bakervarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 17,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-17.webp&w=1400&s=11f3bcd80461222476de5efa80bc5e64",
+      "unitPrice": "132,00 pr. kg",
+      "history": null,
+      "id": "0999db32866a6b977ce59e8802b2309116eb75f7b3ced13f08a54a5395558508"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "HAVREFLARN",
+      "brand": "Berthas",
+      "package": "300g",
+      "basis": "package",
+      "priceOre": 3490,
+      "beforeOre": 3990,
+      "category": "Brød og bakervarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 17,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-17.webp&w=1400&s=11f3bcd80461222476de5efa80bc5e64",
+      "unitPrice": "116,33 pr. kg",
+      "history": null,
+      "id": "f090ebfe9e32f8ad617e4e104688120bf5b81f478aa71e7de40ce94b971137c0"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "PEPPERKAKEFIGURER",
+      "brand": "Berthas",
+      "package": "375g",
+      "basis": "package",
+      "priceOre": 3490,
+      "beforeOre": 3990,
+      "category": "Brød og bakervarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 17,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-17.webp&w=1400&s=11f3bcd80461222476de5efa80bc5e64",
+      "unitPrice": "93,07 pr. kg",
+      "history": null,
+      "id": "aeb9fbc7951113f430d0f9035a93b4958ad42a2fc8dd7cf13ed7e12de39b1408"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "KRUMKAKER",
+      "brand": "Berthas",
+      "package": "260g",
+      "basis": "package",
+      "priceOre": 6990,
+      "beforeOre": 7990,
+      "category": "Brød og bakervarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 17,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-17.webp&w=1400&s=11f3bcd80461222476de5efa80bc5e64",
+      "unitPrice": "268,85 pr. kg",
+      "history": null,
+      "id": "a7376fd1d1e7c47d5fd749cafdffcb00ede47ac7e5d5913bdeff9736551e157e"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "SJOKOFLARN",
+      "brand": "Berthas",
+      "package": "360g",
+      "basis": "package",
+      "priceOre": 4990,
+      "beforeOre": 5670,
+      "category": "Brød og bakervarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 17,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-17.webp&w=1400&s=11f3bcd80461222476de5efa80bc5e64",
+      "unitPrice": "138,61 pr. kg",
+      "history": null,
+      "id": "ef055aa82e5d37d4c759e003b5f4958ee7eeb176380ba5dbe91ef83c1844837b"
+    },
+    {
       "store": "Extra",
       "name": "Coop morgenstykker 8 pk",
       "brand": "Coop",
@@ -2371,15 +2393,15 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 1,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-1.webp&w=1400&s=af10b8f8e409919ec74b6b08dbd2f89f",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-1.webp&w=1400&s=1d8588c6287b7cbed69ee0fbeb22df81",
       "unitPrice": "58,68-66,50 pr. kg",
       "history": null,
       "beforePriceText": "42,90-58,90",
-      "id": "776eec47eb84e4cf94b7d6057c9b6890597bf590ec1f5b12ec666da5960f5bec"
+      "id": "c75b04701721c22a853600728b51a067264e9cba20c91d677b95c4cbdd2f0ce9"
     },
     {
       "store": "REMA 1000",
@@ -2395,15 +2417,15 @@
         "PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 17,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
+      "sourcePage": 18,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-18.webp&w=1400&s=d49510c7f07eb006eb1d14dbc15fd69a",
       "unitPrice": "58,68-66,50 pr. kg",
       "history": null,
       "beforePriceText": "42,90-58,90",
-      "id": "c9ed6e7de8e3e116571b6acc7dd9fd5926140a976eded83935ba2de909ef505c"
+      "id": "676f5b6777de3629c179ed6313c277096d83c58c4d51d4df04df73452f2d196b"
     },
     {
       "store": "Extra",
@@ -2428,6 +2450,30 @@
       "history": null,
       "bundleLabel": "2 for 40,00",
       "id": "6132af560bbe7b3c3d5bc13dc1d1d623bf3b9bec4bf5a27574057439b846f03a"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "SURKÅL NORA",
+      "brand": "Nora",
+      "package": "450 g",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": 2490,
+      "category": "Middag og tørrvarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
+      "unitPrice": "17,56 pr. kg",
+      "history": {
+        "previous_price_ore": 1490,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "078457d678acfe0ca30cd89f87e24b6a4c00fc2bc560fec0852a660a9689f8d0"
     },
     {
       "store": "Extra",
@@ -2464,38 +2510,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 4,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=1400&s=b73d91a65a3b98f635a4556cfadccc8b",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=1400&s=6a5794f406f21fd9d0154d2cd51d82f2",
       "unitPrice": "30,82 pr. kg",
       "history": null,
-      "id": "eaa48e3088720461873f249561e2f1d1a522d24115a395afb8312a8c420ccf65"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "SURKÅL NORA",
-      "brand": "Nora",
-      "package": "450 g",
-      "basis": "package",
-      "priceOre": 1490,
-      "beforeOre": 2490,
-      "category": "Middag og tørrvarer",
-      "section": "FAKTISKE TILBUD",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
-      "unitPrice": "33,11 pr. kg",
-      "history": {
-        "previous_price_ore": 1490,
-        "previous_period_to": "2026-12-05"
-      },
-      "id": "5331bf6c0c83849c8fc24a7d6deb88c024ac8387165e92e4a2c87c8a169e6a27"
+      "id": "ca738c863af92ac4e3edd06368587882fcf4533fb540485e91c09972e92d11c4"
     },
     {
       "store": "Extra",
@@ -2532,17 +2554,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 17,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
+      "sourcePage": 18,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-18.webp&w=1400&s=d49510c7f07eb006eb1d14dbc15fd69a",
       "unitPrice": "73,70 pr. kg",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "990d1571bfbdc9a5f97079fb5fd67bf41fd90c0ebdd533c5cc5f02a4ebd35fa1"
+      "id": "ce677134b8876a7b70b8056afc4b74d77ba938e831a6bb559cd5fe5198d89ff5"
     },
     {
       "store": "REMA 1000",
@@ -2559,16 +2581,16 @@
         "33%"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 19,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-19.webp&w=1400&s=2d04c49146fd399571acc4841487b51e",
+      "sourcePage": 20,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-20.webp&w=1400&s=06e86491ce6dbf3fa61ac6faa051f671",
       "unitPrice": null,
       "history": null,
       "campaignDiscountPct": 33,
       "bundleLabel": "3 for 2",
-      "id": "1b9d1fcae5d3c87efd6d8afa0a9cf692741ec718fb8a198536ba3cc2af63d53a"
+      "id": "a28741d4e7b14e623cb7aff38cf44f2ab88f1a52bc46045a9dcd72e3536e8633"
     },
     {
       "store": "REMA 1000",
@@ -2582,17 +2604,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 17,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
+      "sourcePage": 18,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-18.webp&w=1400&s=d49510c7f07eb006eb1d14dbc15fd69a",
       "unitPrice": "58,53 pr. kg",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "9e4a542885230db579d35046fe6ba5a08cce901341e0f0c4a7d550d5356b9cfa"
+      "id": "8f4f833f1f4bcad0ea5318f3cb2f7b4a242c4d10d1a81173bb01292fbc625a7f"
     },
     {
       "store": "REMA 1000",
@@ -2606,21 +2628,21 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-15.webp&w=1400&s=fe53da6fbb431329c31bfcbdc24348ac",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
       "unitPrice": "33,11 pr. kg",
       "history": {
         "previous_price_ore": 1490,
         "previous_period_to": "2026-12-05"
       },
-      "id": "ae048262a146b5b60e5ab948011bf8b76e5ca8dcd96e623079768f287c7ec6ad"
+      "id": "cbec09bd362614f436012100f4d3dd5a8b2471e0ff53beb3e9fa34434a9f4618"
     },
     {
       "store": "REMA 1000",
-      "name": "Stange sauser (Kremet soppsaus, Smaksrik béarnaise, Julesaus, Rund peppersaus)",
+      "name": "Stange sauser (peppersaus, béarnaisesaus, julesaus og soppsaus)",
       "brand": "Stange",
       "package": "250 ml",
       "basis": "piece",
@@ -2630,56 +2652,35 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 22,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-22.webp&w=1400&s=ebc5c624ceac0ba40e3cde877773c0a3",
-      "unitPrice": "119,60 pr. l",
-      "history": null,
-      "id": "7f83d7ac7c7c5f368a16aa23a40809196c5d673bd7a8366dda21190e2ff4b972"
-    },
-    {
-      "store": "REMA 1000",
-      "name": "Stange sauser (peppersaus, bearnaisesaus, julesaus og soppsaus)",
-      "brand": "Stange",
-      "package": "250 ml",
-      "basis": "piece",
-      "priceOre": 2990,
-      "beforeOre": 3500,
-      "category": "Middag og tørrvarer",
-      "section": "FAKTISKE TILBUD",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-16.webp&w=1400&s=2fdaa21582ab1c9e87ec1d7d77f55eb1",
-      "unitPrice": "119,60 pr. l",
-      "history": null,
-      "id": "4cc7fb950fa334d3c8217747b89492c8d53eaee14a52dd350c7082d6d25ddb5a"
-    },
-    {
-      "store": "Extra",
-      "name": "bakepulver",
-      "brand": "Freia",
-      "package": "250 g",
-      "basis": "piece",
-      "priceOre": 3290,
-      "beforeOre": null,
-      "category": "Middag og tørrvarer",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
+        "from": "2026-12-10",
         "to": "2026-12-13"
       },
       "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "131,60",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-16.webp&w=1400&s=ac50d8e6aa2a5cb242e6f167e2575d0e",
+      "unitPrice": "119,60 pr. l",
       "history": null,
-      "id": "234d4c087b241be1fbc04ec8bb87f828e1bb44f43387e7e3fd85cef6b3e4094f"
+      "id": "80982845431821b91d0f26dace18338d2ab44c27ff7e6d2a10d02447d6872235"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Stange sauser: kremet soppsaus, smaksrik béarnaise, julesaus og rund peppersaus",
+      "brand": "Stange",
+      "package": "250 ml",
+      "basis": "piece",
+      "priceOre": 2990,
+      "beforeOre": 3500,
+      "category": "Middag og tørrvarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 23,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-23.webp&w=1400&s=9d7381f97a6423da7f49ccb491844657",
+      "unitPrice": "119,60 pr. l",
+      "history": null,
+      "id": "6a948ae6dd4fe0c657dbe36547a24dd50f3cf2019fc0b9c1e030646fc92757c7"
     },
     {
       "store": "Extra",
@@ -2718,14 +2719,14 @@
         "Med forbehold om prisendringer. Prisene kan kun gå ned."
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 7,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-7.webp&w=1400&s=183b825a61ba6be172ce246e81a39c01",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-7.webp&w=1400&s=c1ed5fea3ce4f231d6e5c4e4c4daf9ac",
       "unitPrice": "446,43 pr. kg",
       "history": null,
-      "id": "cfb8bfa7ce8aac9a53a526ec9f58ca93f4c46d72b55360ede8684d6ea9f56c2a"
+      "id": "372c77db8c9f7a1bd404517274b367aa0692366057f56b9898b58d6be57fd133"
     },
     {
       "store": "REMA 1000",
@@ -2739,14 +2740,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 6,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-6.webp&w=1400&s=d1e6ee24024f329a86de5601532a0561",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-6.webp&w=1400&s=be0e41e0b198637ba495cb36b4c9a52d",
       "unitPrice": "47,80 pr. kg",
       "history": null,
-      "id": "ded8f721942213eae74ad8dc04b51d01e02fcfe92a60e74937091d5785931363"
+      "id": "6345082b2262b10dee3fd95a95b6c9c492e7ae1683f01fe6b7dc3942d7813000"
     },
     {
       "store": "Extra",
@@ -2781,17 +2782,178 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 16,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-16.webp&w=1400&s=2fdaa21582ab1c9e87ec1d7d77f55eb1",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-16.webp&w=1400&s=ac50d8e6aa2a5cb242e6f167e2575d0e",
       "unitPrice": "58,17 pr. kg",
       "history": {
         "previous_price_ore": 3490,
         "previous_period_to": "2026-12-05"
       },
-      "id": "9ff973801ea3f6ecd94b814ae10154a0e3535570cffcfd383b9adf501796df70"
+      "id": "c734df56d508690429733c00aa5c821e822630194f939e31d4101d054edc7d26"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia 70 % kokesjokolade",
+      "brand": "Freia",
+      "package": "100 g",
+      "basis": "piece",
+      "priceOre": 1590,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 159,00",
+      "history": null,
+      "id": "966ffb913831162169a9c7fe0a226b382cd5d9edf5eb545fe592c8a30ba880f5"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia bakepulver",
+      "brand": "Freia",
+      "package": "250 g",
+      "basis": "piece",
+      "priceOre": 3290,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 131,60",
+      "history": null,
+      "id": "202f9bc9af7f92bd4456fb9cdeebbc7e3a417682a1308ce5bfe45caf567760f2"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia Dronning sjokolade",
+      "brand": "Freia",
+      "package": "100 g",
+      "basis": "piece",
+      "priceOre": 2640,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 264,00",
+      "history": null,
+      "id": "a81cde7719a4d1c97d55dc89b517882bd5c101f86d78f3dab74eda5eabbe9787"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia hvit sjokolade",
+      "brand": "Freia",
+      "package": "90 g",
+      "basis": "piece",
+      "priceOre": 3340,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 371,11",
+      "history": null,
+      "id": "cd350b7bae91858b4811b692915f261639aab131d40173baabc55a6b19348131"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia lys kokesjokolade",
+      "brand": "Freia",
+      "package": "100 g",
+      "basis": "piece",
+      "priceOre": 2990,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 299,00",
+      "history": null,
+      "id": "49a65c76967c1b5d5f99fb8ab3d31f525649e2819fcb1893a91f33ee1c07735e"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia selskapssjokolade",
+      "brand": "Freia",
+      "package": "100 g",
+      "basis": "piece",
+      "priceOre": 3490,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 349,00",
+      "history": null,
+      "id": "eef292fb0701d3455106634031512af6cafb8b943dadc8392f591e75da986b94"
+    },
+    {
+      "store": "Extra",
+      "name": "Freia vaniljesukker",
+      "brand": "Freia",
+      "package": "175 g",
+      "basis": "piece",
+      "priceOre": 3290,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Pr stk"
+      ],
+      "period": {
+        "from": "2026-12-07",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
+      "unitPrice": "Pr kg 188,00",
+      "history": null,
+      "id": "180a3e7efd9a94983091c18def9c87b920a884de8bf47df2ca79d098e657cee7"
     },
     {
       "store": "Extra",
@@ -2876,6 +3038,54 @@
       "unitPrice": "Pr kg 997,50",
       "history": null,
       "id": "bc7cacc556a5ab351e115fbf5f408da2bdcc820723a7c55cdf24994e55616cf3"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Kålrotstappe",
+      "brand": "BAMA",
+      "package": "500 g",
+      "basis": "package",
+      "priceOre": 2790,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 14,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-14.webp&w=1400&s=0f58825d4300f48db91c7f29e604c1ec",
+      "unitPrice": "55,80 pr. kg",
+      "history": {
+        "previous_price_ore": 2890,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "2607aa5c78dcaa2847b778f7644bd75dadbddf8deee160e4d64649943180a901"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Kålrotstappe",
+      "brand": "BAMA",
+      "package": "1 kg",
+      "basis": "package",
+      "priceOre": 3990,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 14,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-14.webp&w=1400&s=0f58825d4300f48db91c7f29e604c1ec",
+      "unitPrice": "39,90 pr. kg",
+      "history": {
+        "previous_price_ore": 4990,
+        "previous_period_to": "2026-12-05"
+      },
+      "id": "9439a17e2241b0ac8efaf2926d9508167c7c3551e93432763107fc6575995eba"
     },
     {
       "store": "Extra",
@@ -2965,8 +3175,8 @@
       "store": "REMA 1000",
       "name": "Svinefilet med couscous",
       "brand": null,
-      "package": null,
-      "basis": "unknown",
+      "package": "Urtemarinert ytrefilet av svin 400 g, couscous 500 g, Crispi Mix 175 g, tzatziki 250 g og klasetomat 500 g",
+      "basis": "package",
       "priceOre": 19850,
       "beforeOre": null,
       "category": "Middag og tørrvarer",
@@ -2975,14 +3185,14 @@
         "MAKSPRIS. Med forbehold om prisendringer. Prisene kan kun gå ned."
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 6,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-6.webp&w=1400&s=d1e6ee24024f329a86de5601532a0561",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-6.webp&w=1400&s=be0e41e0b198637ba495cb36b4c9a52d",
       "unitPrice": null,
       "history": null,
-      "id": "a2bdc2b8cbba4210292dae5f7b32a30549b3504951be1ddd826e1c08c6a31b36"
+      "id": "8b5e2fa35b9943b6863328acc819ba65778a9537c20f4af6bb2f00d09b74123d"
     },
     {
       "store": "REMA 1000",
@@ -2998,14 +3208,14 @@
         "MAKSPRIS. 2 VOKSNE + 2 BARN. Med forbehold om prisendringer. Prisene kan kun gå ned."
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 7,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-7.webp&w=1400&s=183b825a61ba6be172ce246e81a39c01",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-7.webp&w=1400&s=c1ed5fea3ce4f231d6e5c4e4c4daf9ac",
       "unitPrice": null,
       "history": null,
-      "id": "fc71bbb10710312c9c3c8a960485713066de4ff2a1564d2d1d75e6ef7055640e"
+      "id": "22b70af3f36114e480a20f630e4345ad00fa11fa2950bb80217ebbce7463e490"
     },
     {
       "store": "REMA 1000",
@@ -3019,35 +3229,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
-      },
-      "sourcePage": 6,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-6.webp&w=1400&s=d1e6ee24024f329a86de5601532a0561",
-      "unitPrice": "139,60 pr. kg",
-      "history": null,
-      "id": "24dfe207c5e961c91e8333ce9d2dd9a57b21a94c0e39d28180e206c98a9aa353"
-    },
-    {
-      "store": "Extra",
-      "name": "vaniljesukker",
-      "brand": "Freia",
-      "package": "175 g",
-      "basis": "piece",
-      "priceOre": 3290,
-      "beforeOre": null,
-      "category": "Middag og tørrvarer",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
+        "from": "2026-12-10",
         "to": "2026-12-13"
       },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "188,00",
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-6.webp&w=1400&s=be0e41e0b198637ba495cb36b4c9a52d",
+      "unitPrice": "139,60 pr. kg",
       "history": null,
-      "id": "16a28af194d6f1f0f8d42087f4750845a0061684f7f73a9195f7c180f14947c5"
+      "id": "1567af964e3a6cc60b40d1ca8c38621f493ccd11346e4b7c93b5c99cfa2e33ee"
     },
     {
       "store": "Extra",
@@ -3212,17 +3401,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 1,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-1.webp&w=1400&s=af10b8f8e409919ec74b6b08dbd2f89f",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-1.webp&w=1400&s=1d8588c6287b7cbed69ee0fbeb22df81",
       "unitPrice": "52,00 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "19643323973e10fdb5c1cb91c873d8fcb869fe0edf71642aaa5fea4938b666c7"
+      "id": "12d2039ea8a4b9189243be38f95deb17fdaa97de86f2a43f352bcf23b2360780"
     },
     {
       "store": "Extra",
@@ -3247,6 +3436,27 @@
     },
     {
       "store": "REMA 1000",
+      "name": "HEL KALKUN FRYST",
+      "brand": "Prior",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 7900,
+      "beforeOre": null,
+      "category": "Frysevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-10",
+        "to": "2026-12-13"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-15.webp&w=1400&s=d50211623fb3a2b49af2ebc6c5823a0f",
+      "unitPrice": "79,00 pr. kg",
+      "history": null,
+      "id": "ad364b1406695a113d32bb4de15eb347f9d3ec0349fd45e1b73e6c46758acb18"
+    },
+    {
+      "store": "REMA 1000",
       "name": "Royal iskrem (Salt karamell, Crème Brûlée, Skogsbær, Tropisk, Ekte vanilje)",
       "brand": "Diplom-is",
       "package": "900 ml",
@@ -3259,15 +3469,15 @@
         "PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 4,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-4.webp&w=1400&s=b73d91a65a3b98f635a4556cfadccc8b",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-4.webp&w=1400&s=6a5794f406f21fd9d0154d2cd51d82f2",
       "unitPrice": "77,67 pr. l",
       "history": null,
       "beforePriceText": "84,90-87,90",
-      "id": "fc5e853e3382acd2ce460491e4307caf097580f4b246f31b24eed6895e420a01"
+      "id": "ca868c38b9944ea55d35a32a1d9b8cb7831becdbc9a2426972d15f4fa8036142"
     },
     {
       "store": "REMA 1000",
@@ -3284,16 +3494,16 @@
         "33%"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": null,
       "history": null,
       "campaignDiscountPct": 33,
       "bundleLabel": "3 for 2",
-      "id": "5d6462bc89365b25e7dd1d7530b55a3bbab08f6a87facc8174542ea9647b62c5"
+      "id": "b3ecfe893d192a8f4c4ffb7d80dd488f9861e64f9a0b127214f7972a16e225e1"
     },
     {
       "store": "REMA 1000",
@@ -3309,14 +3519,14 @@
         "PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 19,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-19.webp&w=1400&s=2d04c49146fd399571acc4841487b51e",
+      "sourcePage": 20,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-20.webp&w=1400&s=06e86491ce6dbf3fa61ac6faa051f671",
       "unitPrice": "226,82 pr. kg",
       "history": null,
-      "id": "7afe4a838c09859d107df49c2d4086e148a5a0b35eb3e3bfc4433149620dad78"
+      "id": "93872719c341c42284ec1aa0efc5a9241512d05bd2fcd1ff133d011893ec2938"
     },
     {
       "store": "Extra",
@@ -3541,17 +3751,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 18,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-18.webp&w=1400&s=232e4c57e356c4ba0d310472c67ab92d",
+      "sourcePage": 19,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-19.webp&w=1400&s=e0bdbf6aa076a45bbf62491cfa4211f3",
       "unitPrice": "82,25 pr. kg",
       "history": {
         "previous_price_ore": 3290,
         "previous_period_to": "2026-12-05"
       },
-      "id": "50f1e9760a8a8b9cb781b7d9c24a62d5a97cc51af07bc5759cc53ca1a065eeb4"
+      "id": "06014ece2a178b62eae28c1c9181b98932d69c315d1888b2d20d8dae9bff88a3"
     },
     {
       "store": "REMA 1000",
@@ -3567,14 +3777,14 @@
         "BILLIG PARTIVARE"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 19,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-19.webp&w=1400&s=2d04c49146fd399571acc4841487b51e",
+      "sourcePage": 20,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-20.webp&w=1400&s=06e86491ce6dbf3fa61ac6faa051f671",
       "unitPrice": "748,75 pr. kg",
       "history": null,
-      "id": "451419c5fa27528a3007808fb63b6cf817bce4ab56e94b06ee6f9784ba51831e"
+      "id": "4e703e072e771ea11484617d10025ad571bd5c85faacfdd9b83eec3bffdd8c9f"
     },
     {
       "store": "Extra",
@@ -3724,14 +3934,14 @@
         "+ PANT"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 17,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-17.webp&w=1400&s=bba2e6063990425edfe212c0720a3bab",
+      "sourcePage": 18,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-18.webp&w=1400&s=d49510c7f07eb006eb1d14dbc15fd69a",
       "unitPrice": "49,90 pr. l",
       "history": null,
-      "id": "63acb48c81a453be02a132719a98fa5b5b4a89fe0f97dbe96e3807f0eefc6041"
+      "id": "57677d6dfeda33f03cff0d3ea818e856ddac56b6748ad5bb44bbf6bc252fab11"
     },
     {
       "store": "REMA 1000",
@@ -3748,16 +3958,16 @@
         "20%"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 5,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-5.webp&w=1400&s=d40a991d033b7776d4f7b18675d52647",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-5.webp&w=1400&s=c7f321388d0af926c4ac7960c0504bf2",
       "unitPrice": null,
       "history": null,
       "memberRequired": true,
       "campaignDiscountPct": 20,
-      "id": "5d17e2fb8c4e944b2de724864810fdad6151a69172e6158f52427c7bbeaed2bf"
+      "id": "de7d9d80e5b4abf91ab5770282daa61047696b726d071152714712d1b79f7f9e"
     },
     {
       "store": "Extra",
@@ -3821,14 +4031,14 @@
         "+ PANT"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 5,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-5.webp&w=1400&s=d40a991d033b7776d4f7b18675d52647",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-5.webp&w=1400&s=c7f321388d0af926c4ac7960c0504bf2",
       "unitPrice": "14,32 pr. l",
       "history": null,
-      "id": "2f15b775681d3bcb3c6a229be127714541b034383c8c0afa3d98d1bd50f9c94d"
+      "id": "802473faa8cc5f35a5df8f623c1cbfb5692df39142d12a37f4f8c94543dd61b1"
     },
     {
       "store": "Extra",
@@ -3915,14 +4125,14 @@
         "+ PANT"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 11,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-11.webp&w=1400&s=1d57cf968b40d2062b5cc7970297baad",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-11.webp&w=1400&s=1e367eda182ab4819345c301dfd4d044",
       "unitPrice": "29,90 pr. l",
       "history": null,
-      "id": "95894e82eb223e76cac7d832d3f4c7ed85c00b9daec2ba139b6bb67ee879d90b"
+      "id": "8aa7ac2f030768b0d7a75ae99cae0f1fc97bf146fb931430ec02cf45f1306b92"
     },
     {
       "store": "Extra",
@@ -3978,14 +4188,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 1,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-1.webp&w=1400&s=af10b8f8e409919ec74b6b08dbd2f89f",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-1.webp&w=1400&s=1d8588c6287b7cbed69ee0fbeb22df81",
       "unitPrice": "159,60 pr. kg",
       "history": null,
-      "id": "9391db90e8b031f5810fc838c952d04ec584afd1bbde00b67702b03b0dd8c0f2"
+      "id": "6168ec94b98297ff8ad66036d5e97bda72a3a3c7043cf9743bcf5ba227d0ed2d"
     },
     {
       "store": "REMA 1000",
@@ -4001,14 +4211,14 @@
         "PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 2,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-2.webp&w=1400&s=6f3e7b309a68fbbdf4f2139ac5248b39",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-2.webp&w=1400&s=447b85762be044b0abfffcc2724da978",
       "unitPrice": "155,80 pr. kg",
       "history": null,
-      "id": "4b8e464d2d2ae78db2e5ad326979c6f4dcecc7b908f5f0c8882a3e30a12248a3"
+      "id": "8ed881b48aa6a554e1014c7aa59fdc776fe317914089f51e6082152451e15856"
     },
     {
       "store": "Extra",
@@ -4115,17 +4325,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 3,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-3.webp&w=1400&s=73fb8699cee8b2d5dbb18d04d5413727",
       "unitPrice": "262,50 pr. kg",
       "history": {
         "previous_price_ore": 3990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "013825af55b62db72204e09773c3a7b776aa398734a73ae7066679247fbad2fb"
+      "id": "247be3c431599721e98976eb847cb1e7a8ec83df259288c9c7d911214c36e869"
     },
     {
       "store": "REMA 1000",
@@ -4139,17 +4349,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 3,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-3.webp&w=1400&s=73fb8699cee8b2d5dbb18d04d5413727",
       "unitPrice": "299,00 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "29282655a1178a19c0d1b3c65e87439bcf4153595bee53c3d21606f63cbf4b59"
+      "id": "dcbb6d2b73f4b5762792c5c10071bf8a2143777d2de0ab5c22fbf28077c04a2b"
     },
     {
       "store": "REMA 1000",
@@ -4163,17 +4373,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 3,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-3.webp&w=1400&s=73fb8699cee8b2d5dbb18d04d5413727",
       "unitPrice": "206,74 pr. kg",
       "history": {
         "previous_price_ore": 3990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "bf51c270f907e99a43bc04c57f61ba3267d5fe7a8667e559c86783cdaa525561"
+      "id": "e1523e6fb84cd6a2ed2f5b0d02fdd1d73f39ee6917d25927016779a7fd67ec51"
     },
     {
       "store": "REMA 1000",
@@ -4189,14 +4399,14 @@
         "PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 3,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-3.webp&w=1400&s=73fb8699cee8b2d5dbb18d04d5413727",
       "unitPrice": "99,60-103,75 pr. kg",
       "history": null,
-      "id": "1aa46d44106e3c29f53e6e99faea5d2a05e9d04e174047b01a3d1f55ccfb8f39"
+      "id": "a9a95288cb2677bf079c78f74c9cb9abaa1fb5845a5e631191140137ab9ce6ef"
     },
     {
       "store": "REMA 1000",
@@ -4210,17 +4420,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 3,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-3.webp&w=1400&s=4b756a456c1ce45765d339808ab9e74a",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-3.webp&w=1400&s=73fb8699cee8b2d5dbb18d04d5413727",
       "unitPrice": "271,82 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "fd920a7ffb61814a89a00fd6a781222b4bd68b233d4a208f25ff6dc7a894d560"
+      "id": "62609abfaed455597978231ae0e6dde36e1edd49580b42c2fbd1d13c675954c6"
     },
     {
       "store": "Extra",
@@ -4246,27 +4456,6 @@
       "id": "96b18e2e782daae475a8c5ca7b7664cf34d66ea0a8361c24ac5765d8f622991c"
     },
     {
-      "store": "Extra",
-      "name": "70 % kokesjokolade",
-      "brand": "Freia",
-      "package": "100 g",
-      "basis": "piece",
-      "priceOre": 3490,
-      "beforeOre": null,
-      "category": "Snacks og godteri",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "349,00",
-      "history": null,
-      "id": "ee92afb4ebfc48b0a3508b5eec15c943b21c4833fde7b792440a618b3d841c15"
-    },
-    {
       "store": "REMA 1000",
       "name": "Bondens potetchips – Himalaya salt, Solmoden paprika, Havsalt & pepper og Parmesan",
       "brand": "Bondens",
@@ -4280,15 +4469,15 @@
         "2 FOR"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 21,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-21.webp&w=1400&s=ca27a3c53128fe26d47c2831f0438ee6",
+      "sourcePage": 22,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-22.webp&w=1400&s=24020b219abe926b452a1fe7c5b9b75f",
       "unitPrice": "136,11 pr. kg",
       "history": null,
       "bundleLabel": "2 FOR 49,00",
-      "id": "c2976b9f743f1c720a451284dd9a7715c544c980386266d1f239854a3728feec"
+      "id": "9d7877c1cd9ad033acf8c2881543f9f24e05d520533f2c5f5fb796fb53ef22fa"
     },
     {
       "store": "REMA 1000",
@@ -4304,14 +4493,14 @@
         "PR. KOPP"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 21,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-21.webp&w=1400&s=ca27a3c53128fe26d47c2831f0438ee6",
+      "sourcePage": 22,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-22.webp&w=1400&s=24020b219abe926b452a1fe7c5b9b75f",
       "unitPrice": "59,90 pr. kopp",
       "history": null,
-      "id": "d612d768095a708875b8538bb1ea79de56dd84ecab7cc1391027385e7e768a33"
+      "id": "d68788d91fd8804abe4feba2592ac2e43b0900a883acf8ec9275dc89bd4127c5"
     },
     {
       "store": "Extra",
@@ -4384,27 +4573,6 @@
     },
     {
       "store": "Extra",
-      "name": "Dronning sjokolade",
-      "brand": "Freia",
-      "package": "100 g",
-      "basis": "piece",
-      "priceOre": 2640,
-      "beforeOre": null,
-      "category": "Snacks og godteri",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "264,00",
-      "history": null,
-      "id": "879aab0e09ba233ad75bd5aca8c38e9426a884637e62c9a9a15a8cfdf475bf74"
-    },
-    {
-      "store": "Extra",
       "name": "Freia/Nidar storplater",
       "brand": "Freia/Nidar",
       "package": "150-200 g",
@@ -4430,48 +4598,6 @@
     },
     {
       "store": "Extra",
-      "name": "hvit sjokolade",
-      "brand": "Freia",
-      "package": "90 g",
-      "basis": "piece",
-      "priceOre": 3340,
-      "beforeOre": null,
-      "category": "Snacks og godteri",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "371,11",
-      "history": null,
-      "id": "d4e614c045f09d442ddfded06b04082bba3ca686617b46277f9a0699e8e16d15"
-    },
-    {
-      "store": "Extra",
-      "name": "lys kokesjokolade",
-      "brand": "Freia",
-      "package": "100 g",
-      "basis": "piece",
-      "priceOre": 2990,
-      "beforeOre": null,
-      "category": "Snacks og godteri",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "299,00",
-      "history": null,
-      "id": "d4996ecf5d1f103ddfd878141fb99ef9471aae9ac0c0f75c679e007572994e3b"
-    },
-    {
-      "store": "Extra",
       "name": "Maarud potetgull Clasic salt",
       "brand": "Maarud",
       "package": "240 g. Pr pose",
@@ -4492,27 +4618,6 @@
       "id": "c30be345ce6b01a8bc7bfc6e40b6e56bfc769680d2f965c4964771bd6e0ecacf"
     },
     {
-      "store": "Extra",
-      "name": "selskapssjokolade",
-      "brand": "Freia",
-      "package": "100 g",
-      "basis": "piece",
-      "priceOre": 1590,
-      "beforeOre": null,
-      "category": "Snacks og godteri",
-      "section": "PRISHISTORIKK",
-      "conditions": [],
-      "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-13"
-      },
-      "sourcePage": 16,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-50.pdf#page=16",
-      "unitPrice": "159,00",
-      "history": null,
-      "id": "e93f0d2f9398e5db06ec2e4d0c54a1bca2fb661bd52b2d4690fdb611cc958132"
-    },
-    {
       "store": "REMA 1000",
       "name": "SJOKOLADE STORPLATER",
       "brand": "Freia, Nidar",
@@ -4526,15 +4631,15 @@
         "PR. STK"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 2,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-2.webp&w=1400&s=6f3e7b309a68fbbdf4f2139ac5248b39",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-2.webp&w=1400&s=447b85762be044b0abfffcc2724da978",
       "unitPrice": "149,50-199,33 pr. kg",
       "history": null,
       "beforePriceText": "46,90-49,90",
-      "id": "ecccaa0e35c48a2d97aa31e51068ed65a55b19d17df1a857f1208b0144f9f871"
+      "id": "2a359e9de81def329741bf077b15e42e2cc3912575149a3ed9444c1ce5c639f5"
     },
     {
       "store": "REMA 1000",
@@ -4548,14 +4653,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 2,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-2.webp&w=1400&s=6f3e7b309a68fbbdf4f2139ac5248b39",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-2.webp&w=1400&s=447b85762be044b0abfffcc2724da978",
       "unitPrice": "17,45 pr. 100 m",
       "history": null,
-      "id": "ef1cccec8021fdf8fad4234b15288388d72d3e821a2c554ef4a125744997c4d6"
+      "id": "fecee38014d9bb7924a72e08c91429fc9c6d887e930bf05eac29fbb77dd458b2"
     },
     {
       "store": "Extra",
@@ -4593,17 +4698,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 23,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-23.webp&w=1400&s=9156533bbd88641f16613d8bbe0e96ab",
+      "sourcePage": 24,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-24.webp&w=1400&s=20a246e7119bd9ccbd13d03b4012a516",
       "unitPrice": "1,00 pr. stk",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "cbdb2f925be72617eae72a351e5180bd0039381e9153e29195ec5d4534c5659a"
+      "id": "4ec68c1d59c77f7427d06b641f1dd447319008df25a13663ab062fdc143c80ca"
     },
     {
       "store": "Extra",
@@ -4701,7 +4806,7 @@
     {
       "store": "Extra",
       "name": "Alle bind, tamponger, truseinnlegg og inkontinensprodukter",
-      "brand": "Always, Libresse, o.b., TENA",
+      "brand": null,
       "package": null,
       "basis": "unknown",
       "priceOre": null,
@@ -4709,7 +4814,7 @@
       "category": "Personlig pleie",
       "section": "MEDLEMSFORDELER",
       "conditions": [
-        "Som Coop-medlem får du -50 % på alle bind, tamponger truseinnlegg og inkontinensprodukter. Ikke-medlem: se hyllepris. Kun på EXTRA. Kun til private husholdninger.",
+        "Som Coop-medlem får du -50 % på alle bind, tamponger truseinnlegg og inkontinensprodukter. Ikke-medlem: se hyllepris. Kun på EXTRA",
         "-50%"
       ],
       "period": {
@@ -4722,7 +4827,7 @@
       "history": null,
       "memberRequired": true,
       "campaignDiscountPct": 50,
-      "id": "b1b631d6cdd01880a7be8a46773450e33a5234cc16e50fa80484570d3141573a"
+      "id": "6f4472ca1fbfacc7f0f9191bb709c9568ed6ac929abce6bdcbecd65c56a3cd59"
     },
     {
       "store": "Extra",
@@ -4809,14 +4914,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 25,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-25.webp&w=1400&s=07939947cffd39366746f748b8811491",
+      "sourcePage": 26,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-26.webp&w=1400&s=1ef893e003784cec3690d86084bcd133",
       "unitPrice": "936,25 pr. l",
       "history": null,
-      "id": "70c9e7b2de13cd9426df829ca993bae2589f8c2456585cafa058e727388bfc2e"
+      "id": "6b438f5ad9e8528c238d6bcbf07262c00bf8775aa7098fcc044d9c20ef4ef59a"
     },
     {
       "store": "REMA 1000",
@@ -4830,14 +4935,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 25,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-25.webp&w=1400&s=07939947cffd39366746f748b8811491",
+      "sourcePage": 26,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-26.webp&w=1400&s=1ef893e003784cec3690d86084bcd133",
       "unitPrice": "598,75 pr. l",
       "history": null,
-      "id": "508183af568dde476bbbda3afcd3c8f458c0c519624a1799f14152452f57a800"
+      "id": "91d9ed5ed490a4f49fd66e9169a8c6ec52a4e12cdc2f9f67c85f1ed42681ca26"
     },
     {
       "store": "REMA 1000",
@@ -4851,14 +4956,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 25,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-25.webp&w=1400&s=07939947cffd39366746f748b8811491",
+      "sourcePage": 26,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-26.webp&w=1400&s=1ef893e003784cec3690d86084bcd133",
       "unitPrice": "364,50 pr. l",
       "history": null,
-      "id": "a9795163574c0c3fd1c3bb99f8a54fbcba6b4942d6ec734eb405fa1ff7c38a50"
+      "id": "0e1ba89623f625617ac554ccfea99c498d8eba4e13c65269e12c0c44a9b613da"
     },
     {
       "store": "Extra",
@@ -4920,14 +5025,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 25,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-25.webp&w=1400&s=07939947cffd39366746f748b8811491",
+      "sourcePage": 26,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-26.webp&w=1400&s=1ef893e003784cec3690d86084bcd133",
       "unitPrice": "299,50 pr. l",
       "history": null,
-      "id": "2269b6a08d774ab7f309fc227812a20aef5976757df72451a015922671e3f7d4"
+      "id": "91615d21d8900e1595fb87e451ba7e862a6b4b5865e92ab75f937cda0fb54bce"
     },
     {
       "store": "REMA 1000",
@@ -4941,14 +5046,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 25,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-25.webp&w=1400&s=07939947cffd39366746f748b8811491",
+      "sourcePage": 26,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-26.webp&w=1400&s=1ef893e003784cec3690d86084bcd133",
       "unitPrice": "239,60 pr. l",
       "history": null,
-      "id": "ab3a5a6da0f5203ecbfe624ac0be777ab011552e01c384b4393556eee424a13c"
+      "id": "b5c1d62371e474d3be67ee6b6e5f940cf53b5241c841f7b0791256e482a464e4"
     },
     {
       "store": "Extra",
@@ -4976,7 +5081,7 @@
     {
       "store": "Extra",
       "name": "Alle bleier",
-      "brand": "Libero (blant de avbildede merkene)",
+      "brand": null,
       "package": null,
       "basis": "unknown",
       "priceOre": null,
@@ -4984,7 +5089,7 @@
       "category": "Barn og baby",
       "section": "MEDLEMSFORDELER",
       "conditions": [
-        "Som Coop-medlem får du -50 % på alle bleier. Ikke-medlem: se hyllepris. Kun på EXTRA. Kun til private husholdninger.",
+        "Som Coop-medlem får du -50 % på alle bleier. Ikke-medlem: se hyllepris. Kun på EXTRA",
         "-50%"
       ],
       "period": {
@@ -4997,7 +5102,7 @@
       "history": null,
       "memberRequired": true,
       "campaignDiscountPct": 50,
-      "id": "81e378646d463d0fd97a6fdef4641ac65b17877362b2f0a5c491075adea691e0"
+      "id": "2d0fee82225a691be6d78ad268890b611e7e3f815b7cd69af4c7b99185aee646"
     },
     {
       "store": "REMA 1000",
@@ -5011,14 +5116,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "497,50 pr. kg",
       "history": null,
-      "id": "a66c4e12d57847c31bf1e49dc2a8599c83ab1686d825f877a8ce0caa05a76a06"
+      "id": "7e2bb8de7e3bcbcbbdef4e8ab5f175f3f1297269302adfac940a51887f4f48b6"
     },
     {
       "store": "REMA 1000",
@@ -5032,17 +5137,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "213,57 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "09262a07126a090316e1804992cc7e9accb8326ffe29b08d8e1dc1782c7d8c56"
+      "id": "a567f4094e6da8782a68a12cc8a3b4b8a07ab54a82eb1dc7893a11c78c22a567"
     },
     {
       "store": "REMA 1000",
@@ -5056,17 +5161,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "331,67 pr. kg",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "92e2376886330f196e26a5e46868000011a27b9a8c5214655f4e457eb839f2fc"
+      "id": "a974f983fa06ede6ee5f09bbd9cb0100e5601e012d58706ffd70e757676c17fd"
     },
     {
       "store": "REMA 1000",
@@ -5080,23 +5185,23 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "331,67 pr. kg",
       "history": {
         "previous_price_ore": 1990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "e34980a50bff72ed0cba5065791f5a09e44d12ad53fe76a203a6181b276b87cd"
+      "id": "a07c7992f92f25ea591e1874c95901a0f4683e016d774addbe47651728bacecb"
     },
     {
       "store": "REMA 1000",
       "name": "DENTASTIX 7PK",
       "brand": "Pedigree",
-      "package": "110 g, 7PK",
+      "package": "7PK, 110 g",
       "basis": "package",
       "priceOre": 2990,
       "beforeOre": 3640,
@@ -5104,14 +5209,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "271,82 pr. kg",
       "history": null,
-      "id": "47a91f4b1dac77769630eedae1dd7e70b4e93b63972cd0451fb3c771e586b5fd"
+      "id": "6c39cc5cd822ede8d90d00b117a05103e3a0bc7ba4dc12e0708e08a9a4e53f90"
     },
     {
       "store": "REMA 1000",
@@ -5125,17 +5230,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "498,33 pr. kg",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "d619339d7f4731afdbb23a1ba90fc21a70da87514f33d5e6d61ae8a10a258ed8"
+      "id": "17babae6ebc4986a28cdb7d6093708a72ad9ae02ea8105b4f4382cd69de303f4"
     },
     {
       "store": "REMA 1000",
@@ -5149,14 +5254,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "133,00 pr. kg",
       "history": null,
-      "id": "37fb0782e063cb6958e732c97c865e9566cc0f5d7cc442f4f05f204403ea12e0"
+      "id": "427152f7409bfa6e1c5e102437d038b1bb4b99a60c27c2f4bf4bfcce4283abfe"
     },
     {
       "store": "REMA 1000",
@@ -5170,14 +5275,14 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "133,00 pr. kg",
       "history": null,
-      "id": "aa2496468420e79e3c99915edf682f690ebd6898ea5c56bf21de9c8dfb9c39fe"
+      "id": "3fa870f6c0e82f3aee472795689d435eb165bda7bb125de8015a2e52c3b3284d"
     },
     {
       "store": "REMA 1000",
@@ -5191,17 +5296,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "249,38 pr. kg",
       "history": {
         "previous_price_ore": 3990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "73f4e5ac532ad1db32b4b0d1e34b0a1783149c5f099b5d60e2b36a9f967ab679"
+      "id": "b6b85cbf821376093da753468c34723fc763e161760246c7254ca3bb44962c1e"
     },
     {
       "store": "REMA 1000",
@@ -5215,17 +5320,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "128,24 pr. kg",
       "history": {
         "previous_price_ore": 1090,
         "previous_period_to": "2026-12-05"
       },
-      "id": "874bbaaf50fffc5228cf525e93bea385f33d5df5a7a274651a897a98eaecf158"
+      "id": "336be61f142745ee67b78e23176b2ce73f77f13ad287351d0916a625a46502ec"
     },
     {
       "store": "REMA 1000",
@@ -5239,17 +5344,17 @@
       "section": "FAKTISKE TILBUD",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 26,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-26.webp&w=1400&s=64b2359a9dc309bd51c2b23735e38507",
+      "sourcePage": 27,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-27.webp&w=1400&s=7445a3366d4c6dcb2b58587969e14a14",
       "unitPrice": "128,24 pr. kg",
       "history": {
         "previous_price_ore": 1090,
         "previous_period_to": "2026-12-05"
       },
-      "id": "874d9177c3f2b22f150c642054994fbf94611dc67d634e9bbc380fc3d2ee62b5"
+      "id": "6b56f449acb443df3573faabcaabaf6cedb405f304165d9e8c0a10819abc8cfc"
     },
     {
       "store": "REMA 1000",
@@ -5266,15 +5371,15 @@
         "Inntil, 33%"
       ],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 24,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-24.webp&w=1400&s=664508f93aec5db9d39dfd59b88532e5",
+      "sourcePage": 25,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-25.webp&w=1400&s=899d7f505b9c371abebf940c90a05687",
       "unitPrice": null,
       "history": null,
       "bundleLabel": "3 for 2",
-      "id": "e988faddd89bee5abeaa6d976282cdb2827e4e695f23f78b899d60ce735e7c4f"
+      "id": "1579641a623f6ea54f2cc24c4aaed5fc4108964dc2eb1ecdbd3e5dbeaff2988c"
     },
     {
       "store": "REMA 1000",
@@ -5288,14 +5393,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 13,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-13.webp&w=1400&s=51e645a57456ca7a863f5df7fe7e3501",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-13.webp&w=1400&s=39cc7e4f6f9565f130a11e4049c9c42d",
       "unitPrice": "99,90 pr. stk",
       "history": null,
-      "id": "c3274f2b827c52f579911884a64861537d5124236d5b00976536e7fe6ef632d4"
+      "id": "72d5ffb49c72d2433365cab121a59bbb49697cbef30c20d55b1ae3d6bf6b7456"
     },
     {
       "store": "Extra",
@@ -5359,14 +5464,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 13,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-13.webp&w=1400&s=51e645a57456ca7a863f5df7fe7e3501",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-13.webp&w=1400&s=39cc7e4f6f9565f130a11e4049c9c42d",
       "unitPrice": "49,90 pr.stk",
       "history": null,
-      "id": "91fcf131496696616d4f9a445fec53fa2fe7831afd24c52bdf9ec42c24ab0945"
+      "id": "ad3dc82624dfab6e48b4c092112e27e54013a0342029d35fab570a70e95d08af"
     },
     {
       "store": "Extra",
@@ -5501,14 +5606,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 23,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-23.webp&w=1400&s=9156533bbd88641f16613d8bbe0e96ab",
+      "sourcePage": 24,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-24.webp&w=1400&s=20a246e7119bd9ccbd13d03b4012a516",
       "unitPrice": "4,99-6,65 pr. stk",
       "history": null,
-      "id": "8ecf7bcc6b6267999232ddacb8257afd7f756dc78f8b12bf910c23a5b48b523d"
+      "id": "148cdca3bfe101b9ac49916f36a9b32e683e60838d2556aad33b35c27df87daf"
     },
     {
       "store": "REMA 1000",
@@ -5522,17 +5627,17 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
-      "sourcePage": 23,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-23.webp&w=1400&s=9156533bbd88641f16613d8bbe0e96ab",
+      "sourcePage": 24,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-24.webp&w=1400&s=20a246e7119bd9ccbd13d03b4012a516",
       "unitPrice": "29,90 pr. stk",
       "history": {
         "previous_price_ore": 2990,
         "previous_period_to": "2026-12-05"
       },
-      "id": "8b0210a11a6d76c79f970498c22fdca20db85e271da5bea9766bc3ceb9ad0b93"
+      "id": "d7cb5c8a05faa59b40cb574cd9ef2fdb016fc5b8920a759b05db1a3088e50795"
     },
     {
       "store": "Extra",
@@ -5596,14 +5701,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 13,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-13.webp&w=1400&s=51e645a57456ca7a863f5df7fe7e3501",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-13.webp&w=1400&s=39cc7e4f6f9565f130a11e4049c9c42d",
       "unitPrice": "10,00 pr. stk",
       "history": null,
-      "id": "25c066fe74508054cbbba1f2de0474b00544c3c4db453103d1e984c7c3758868"
+      "id": "83af41dee00c9f762520a0119c24ad2cb8c7306e38114de7aced7c95ee70b710"
     },
     {
       "store": "REMA 1000",
@@ -5617,14 +5722,14 @@
       "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
-        "from": "2026-12-07",
-        "to": "2026-12-12"
+        "from": "2026-12-10",
+        "to": "2026-12-13"
       },
       "sourcePage": 13,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F-ISC4rOd%2Fp-13.webp&w=1400&s=51e645a57456ca7a863f5df7fe7e3501",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FRw0y4Dkl%2Fp-13.webp&w=1400&s=39cc7e4f6f9565f130a11e4049c9c42d",
       "unitPrice": "39,90 pr. stk",
       "history": null,
-      "id": "862f6084b070c17da919d4f21bc84d32d204eb8eb42a500dfc34a5fcfb083884"
+      "id": "2c2982c82140e75f3feb60dfb61e65004e0b205d26a74f821bb3254afc4867d2"
     },
     {
       "store": "Extra",
