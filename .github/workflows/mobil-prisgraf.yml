@@ -1,0 +1,33 @@
+name: Oppdater prisgrafer fra publiserte kundeaviser
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Oppdater tilbudsapp og prishistorikk mandag og torsdag"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: mobil-feed-produksjon
+  cancel-in-progress: false
+jobs:
+  graf:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: mobil-feed
+          fetch-depth: 0
+      - run: python3 mobil_prisgraf.py
+      - working-directory: mobil-feed
+        run: |
+          git add -- price-chart.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Oppdater prisgrafer'
+            git push origin HEAD:refs/heads/mobilutgaver
+          fi
