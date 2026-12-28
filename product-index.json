@@ -17,13 +17,6 @@
       "sha": "c828514a73d5b652b2b36670ec0cae4f6ece3a04861588f4d047924c295a8a08"
     },
     {
-      "offer": "bfe78c52a989e53d543a35aff36e65b00979b6fe81b5b44bcc31268f4e30031c",
-      "page": 8,
-      "start": 3232143,
-      "size": 26255,
-      "sha": "969da7872ba0c21a8c269c8e2ec82eca4ba3d2732719b4d8037f9da5063a583b"
-    },
-    {
       "offer": "077ed4797d15c13706c5813b49072c2d28445a657f4db10327482097e7d9111c",
       "page": 8,
       "start": 3335960,
@@ -36,13 +29,6 @@
       "start": 3424065,
       "size": 31769,
       "sha": "766503ac332e71d7962b37d2d74569d857240290bc089d7bc61cfc72ee5db252"
-    },
-    {
-      "offer": "b0799e1bd27625bc611bc2501b40a80810393e81c2f0896c532cb72778e9e3ea",
-      "page": 10,
-      "start": 4071660,
-      "size": 20652,
-      "sha": "fb04fd8055b60a26c17e184f22afc2d05dc2eea7ee22661696d2736519eea860"
     },
     {
       "offer": "8d81003c61cbefccf21f61378abf8bf820f0d36c26d94ee176f3d6687c65e5ee",
