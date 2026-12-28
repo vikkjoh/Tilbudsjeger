@@ -34,10 +34,16 @@ def single(o):
 
 def page_matches(page, offers):
     labels=[]
+    warnings=[]
     for b in page.get_text('dict',flags=0)['blocks']:
         for line in b.get('lines',[]):
             spans=line['spans']
-            if not spans or 'Medium' not in spans[0]['font'] or not 12<=spans[0]['size']<=26:
+            if not spans:
+                continue
+            text=words(''.join(s['text'] for s in spans))
+            if re.search(r'\b(?:uten (?:tilsatt )?sukker|sukkerfri|laktosefri|glutenfri|krydret|usaltet|vellagret|lettsaltet)\b', text):
+                warnings.append((text,fitz.Rect(line['bbox'])))
+            if not spans or 'Medium'  not in spans[0]['font'] or not 12<=spans[0]['size']<=26:
                 continue
             t=words(''.join(s['text'] for s in spans))
             if t and t[0].isalpha():
@@ -57,6 +63,8 @@ def page_matches(page, offers):
         if o.get('variant') and words(o['variant']) not in target:
             continue
         x=(r.x0+r.x1)/2
+        if any(abs(x-(a.x0+a.x1)/2)<90 and r.y0<=a.y0<=r.y1+22 and t!=target for t,a in warnings):
+            continue
         candidates=[(i,b) for i,b in images if -4<=r.y0-b.y1<=110 and b.x0-26<=x<=b.x1+26]
         if len(candidates)!=1:
             continue
