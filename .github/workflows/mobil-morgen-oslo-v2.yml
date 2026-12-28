@@ -1,7 +1,10 @@
 name: Oppdater tilbudsapp og prishistorikk mandag og torsdag
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/mobil-morgen-oslo-v2.yml']
   schedule:
-    - cron: '0 6 * * 1,4'
+    - cron: '0 4 * * 1,4'
       timezone: Europe/Oslo
   workflow_dispatch:
 
