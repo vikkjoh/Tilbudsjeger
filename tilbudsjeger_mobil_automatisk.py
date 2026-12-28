@@ -12,6 +12,7 @@ from zoneinfo import ZoneInfo
 from PIL import Image
 
 import tilbudsjeger_kandidat_20261202 as vision
+from mobil_sideanalyse_v3 import analyze_page
 from test_categories_20261202 import ORDER, category
 from test_merge_20261202 import name as normalize, price
 from tilbudsjeger_extra_uke49_mobil import fingerprint, order
@@ -161,7 +162,7 @@ def read_pages(store, pictures, period):
     offers = {}
     review = []
     for page, (data, url) in enumerate(pictures, 1):
-        result = vision.analyze(data, PROMPT, 'offers')
+        result = analyze_page(data, PROMPT, store, page, period)
         review.extend({'store': store, 'page': page, 'item': row} for row in result['unclear'])
         for row in result['offers']:
             offer = card(row, store, page, url, period)
