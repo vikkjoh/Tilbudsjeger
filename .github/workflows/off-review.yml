@@ -1,0 +1,39 @@
+name: Finn produktbilder fra Open Food Facts
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Legg KIWI Oslo til mobilutgaven"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ["off_candidates.py", ".github/workflows/off-review.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: off-photo-review
+  cancel-in-progress: true
+jobs:
+  candidates:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: feed
+          persist-credentials: false
+          sparse-checkout: |
+            offers.json
+          sparse-checkout-cone-mode: false
+      - run: python3 -m unittest test_off_candidates
+      - run: python3 off_candidates.py feed/offers.json off-review.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: off-review
+          path: off-review.json
+          retention-days: 30
