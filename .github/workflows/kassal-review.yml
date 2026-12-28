@@ -1,0 +1,43 @@
+name: Finn strekkoder via Kassalapp og bilder via Open Food Facts
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Legg KIWI Oslo til mobilutgaven"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ["kassal_candidates.py", "test_kassal_candidates.py", ".github/workflows/kassal-review.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: kassal-photo-review
+  cancel-in-progress: true
+jobs:
+  candidates:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: feed
+          persist-credentials: false
+          sparse-checkout: |
+            offers.json
+          sparse-checkout-cone-mode: false
+      - run: python3 -m unittest test_kassal_candidates
+      - id: lookup
+        env:
+          KASSALAPP_API_KEY: ${{ secrets.KASSALAPP_API_KEY }}
+        run: python3 kassal_candidates.py feed/offers.json kassal-review.json
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('kassal-review.json') != ''
+        with:
+          name: kassal-review
+          path: kassal-review.json
+          retention-days: 30
