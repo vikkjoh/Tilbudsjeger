@@ -1,0 +1,52 @@
+name: Oppdater bildebank fra Extra Øst
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Oppdater tilbudsapp og prishistorikk mandag og torsdag"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: [".github/workflows/product-images.yml", "extra_product_images.py"]
+permissions:
+  contents: write
+concurrency:
+  group: produktbilder-v1
+  cancel-in-progress: false
+jobs:
+  bilder:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: feed
+          persist-credentials: false
+          sparse-checkout: |
+            offers.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m pip install --disable-pip-version-check --only-binary=:all: pymupdf==1.26.6
+      - run: python -m unittest test_extra_product_images
+      - run: python extra_product_images.py feed/offers.json product-index.json
+      - uses: actions/checkout@v4
+        with:
+          ref: produktbilder-v1
+          path: published
+      - name: Publiser kun kildeposisjoner og kontrollsummer
+        run: |
+          cp product-index.json published/product-index.json
+          cd published
+          git add product-index.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Oppdater kildeposisjoner for produktbilder'
+            git push origin HEAD:refs/heads/produktbilder-v1
+          fi
