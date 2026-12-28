@@ -1,0 +1,60 @@
+name: Kassalapp med alternativt nøkkelnavn
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Legg KIWI Oslo til mobilutgaven"]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: [".github/workflows/kassal-alias-review.yml"]
+permissions:
+  contents: read
+concurrency:
+  group: kassal-alias-review
+  cancel-in-progress: true
+jobs:
+  candidates:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: feed
+          persist-credentials: false
+          sparse-checkout: |
+            offers.json
+          sparse-checkout-cone-mode: false
+      - run: python3 -m unittest test_kassal_candidates
+      - id: lookup
+        env:
+          KASSALAPP_API_KEY: ${{ secrets.KASSALAP_API_KEY }}
+          PRIMARY_CONFIGURED: ${{ secrets.KASSALAPP_API_KEY != '' }}
+        run: |
+          if [ "$PRIMARY_CONFIGURED" = true ]; then
+            echo "Standardjobben håndterer oppslagene."
+            exit 0
+          fi
+          python3 kassal_candidates.py feed/offers.json kassal-review.json
+      - name: Vis entydige treff for offentlige tilbud
+        if: always() && hashFiles('kassal-review.json') != ''
+        run: |
+          python3 - <<'PY'
+          import json, re
+          with open('kassal-review.json') as f:
+              data = json.load(f)
+          for m in data['matches']:
+              if re.fullmatch('[a-f0-9]{64}',m['offer']) and re.fullmatch('[0-9]{13}',m['code']):
+                  print('Match',m['offer'],m['code'],any(r['offer']==m['offer'] for r in data['rows']))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('kassal-review.json') != ''
+        with:
+          name: kassal-review
+          path: kassal-review.json
+          retention-days: 30
