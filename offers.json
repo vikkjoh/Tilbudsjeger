@@ -2,11 +2,63 @@
   "edition": {
     "label": "Uke 53",
     "isPreview": false,
-    "checkedAt": "2026-12-28T07:59:00+01:00",
+    "checkedAt": "2026-12-28T06:59:34+00:00",
     "from": "2026-12-28",
     "to": "2027-01-03"
   },
   "offers": [
+    {
+      "store": "KIWI",
+      "name": "PINNEKJØTT",
+      "brand": "Gilde",
+      "package": "Ca. 1,5 kg",
+      "basis": "kg",
+      "priceOre": 24900,
+      "beforeOre": 35900,
+      "category": "Kjøtt og fjørfe",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-1.webp&w=1400&s=b6ef7fe9715d1566a3acd2a681331e93",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 24900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "231caee1599da1e7180fee53b3174c6a5f7858dae9581acad47260c080ded1a6",
+      "variant": "kappet, urøkt/røkt",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PINNEKJØTT",
+      "brand": "Gilde",
+      "package": "Ca. 1,5 kg",
+      "basis": "kg",
+      "priceOre": 27900,
+      "beforeOre": 36900,
+      "category": "Kjøtt og fjørfe",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 4,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-4.webp&w=1400&s=a24bc66dc9bf4647d50ea1d79cb8e859",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 27900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "fba22613e445a3c9a19f212925d3c2938a0081e7755818e00416d2cf19e6cbec",
+      "variant": "lammebog, røkt/urøkt",
+      "catalogId": "Ao-J9tll"
+    },
     {
       "store": "REMA 1000",
       "name": "Spekepølser (Rødvin og Jalapeño)",
@@ -147,6 +199,32 @@
       "unitPrice": "399,00 pr. kg",
       "history": null,
       "id": "8a027656452c3d7badc460be5010e192c7eeef8d1c9e1681ee452a004bb87afa"
+    },
+    {
+      "store": "KIWI",
+      "name": "BACON TERNET",
+      "brand": "Folkets",
+      "package": "2 x 125 g",
+      "basis": "package",
+      "priceOre": 4990,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-5.webp&w=1400&s=dddcdf9d5d3c89c9aaf6846fb1c98d48",
+      "unitPrice": "Pr. kg 199,60",
+      "history": {
+        "previous_price_ore": 4990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "c18c6a022410b021db31e118b7185cdf34383ffc11084e9bae24f666f2837e17",
+      "variant": "bog",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "REMA 1000",
@@ -425,6 +503,136 @@
       "id": "37a740d75dd63853b21f3abc0edffebc45d5ca6bc1cb006162971436b317afb2"
     },
     {
+      "store": "KIWI",
+      "name": "LUTEFISKBACON",
+      "brand": "First Price",
+      "package": "250 g",
+      "basis": "package",
+      "priceOre": 2590,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-5.webp&w=1400&s=dddcdf9d5d3c89c9aaf6846fb1c98d48",
+      "unitPrice": "Pr. kg 103,60",
+      "history": {
+        "previous_price_ore": 2590,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "95b7a03bf0632b86f85d67d0e92d9ce7b417029c8eaf47b59d948dc73fbc3094",
+      "variant": "biter",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PINNEKJØTT",
+      "brand": "First Price",
+      "package": "Ca. 1,2 kg",
+      "basis": "kg",
+      "priceOre": 9900,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 3,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-3.webp&w=1400&s=6c4b5362d0b02d9ebda67960c59f4554",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 9900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "f4342cb20c22cde9d0443ccaebf7d425d0b247b30fd9727a54b3b612abc3edec",
+      "variant": "urøkt, lam",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PINNEKJØTT",
+      "brand": "Folkets",
+      "package": "Ca. 1,8 kg",
+      "basis": "kg",
+      "priceOre": 22900,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 3,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-3.webp&w=1400&s=6c4b5362d0b02d9ebda67960c59f4554",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 22900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "af9bec5e1a3923ad7966115772e3e66190724075f3f873d492dfee87f7cc3d6e",
+      "variant": "urøkt, Oppdal",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PINNEKJØTT/-BOG",
+      "brand": "Stranda",
+      "package": "Ca. 1,5 kg",
+      "basis": "kg",
+      "priceOre": 39900,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 4,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-4.webp&w=1400&s=a24bc66dc9bf4647d50ea1d79cb8e859",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 39900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "ff73247373c7da69c98409935408019e14b96ef26c084f5f707f39eef5c4e101",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PINNEKJØTT/-STEIK",
+      "brand": "Vossakjøt",
+      "package": "Ca. 1,6-1,8 kg",
+      "basis": "kg",
+      "priceOre": 34900,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 4,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-4.webp&w=1400&s=a24bc66dc9bf4647d50ea1d79cb8e859",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 34900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "403161f4fbb0fd5fad3545cf6e09e650c576e73c0ea41e755c26930e9643e6f0",
+      "variant": "urøkt",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "REMA 1000",
       "name": "Utvalgte kjøttprodukter – kjøttkaker med 28% grønnsaker, svenske kjøttboller, stekte kyllingkjøttboller og kjøttkaker",
       "brand": "Nordfjord, Solvinge",
@@ -476,6 +684,58 @@
       },
       "beforePriceText": "69,90-78,90",
       "id": "071495c158ec03d05a4a7e3d3f4e7c1cc7fd1afb1913e10d8ac009d7fa245629"
+    },
+    {
+      "store": "KIWI",
+      "name": "VOSSAKORV",
+      "brand": "Gilde",
+      "package": "350 g",
+      "basis": "package",
+      "priceOre": 1890,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 3,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-3.webp&w=1400&s=6c4b5362d0b02d9ebda67960c59f4554",
+      "unitPrice": "Pr. kg 54,00",
+      "history": {
+        "previous_price_ore": 1890,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "ec25537180371d6d1d266b7418e1b6587601154d23affb282344edeaf5cc2408",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "VOSSAKORV",
+      "brand": "First Price",
+      "package": "350 g",
+      "basis": "package",
+      "priceOre": 1690,
+      "beforeOre": null,
+      "category": "Kjøtt og fjørfe",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 3,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-3.webp&w=1400&s=6c4b5362d0b02d9ebda67960c59f4554",
+      "unitPrice": "Pr. kg 48,29",
+      "history": {
+        "previous_price_ore": 1690,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "95f2eb57ac824008e86691472acdee147a5aa52d93f82f9edfff6ee6cef558c5",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -573,6 +833,84 @@
       "id": "91266e66bea4e53ba86c168bc2ecf7b1ad612915fb1c1cbea60630777fada18a"
     },
     {
+      "store": "KIWI",
+      "name": "LUTEFISK",
+      "brand": "Lerøy",
+      "package": "Ca. 1,25 kg",
+      "basis": "kg",
+      "priceOre": 22900,
+      "beforeOre": null,
+      "category": "Fisk og sjømat",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-5.webp&w=1400&s=dddcdf9d5d3c89c9aaf6846fb1c98d48",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 22900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "56a2b8962f0d6b60929a7a43ab8521dc97eee8d0b5c54aa5049bbf76d05a43b9",
+      "variant": "midtstykke",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "LUTEFISK HELSIDE",
+      "brand": "Fiskemannen",
+      "package": "Ca. 1,2 kg",
+      "basis": "kg",
+      "priceOre": 15900,
+      "beforeOre": null,
+      "category": "Fisk og sjømat",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-5.webp&w=1400&s=dddcdf9d5d3c89c9aaf6846fb1c98d48",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 15900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "a074a68f9a72e2b43697e28e7074fd6a235b16690f5e53e2dc3c32948a8e09e6",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "LUTEFISK I STYKKER",
+      "brand": "First Price",
+      "package": "Ca. 800 g",
+      "basis": "kg",
+      "priceOre": 9900,
+      "beforeOre": null,
+      "category": "Fisk og sjømat",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-5.webp&w=1400&s=dddcdf9d5d3c89c9aaf6846fb1c98d48",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 9900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "ff0dea3f56a3ad36066f2758b7447d1028016b9d7c3e21a305153c93982db30b",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Xtra røkt laks",
       "brand": "Xtra",
@@ -619,6 +957,110 @@
       "id": "2e3f432351058519e5becadfa450a2f9cc7f7aa81ffbddf8e947d50d44df9a8e"
     },
     {
+      "store": "KIWI",
+      "name": "MANDELPOTETER",
+      "brand": "Gartner",
+      "package": "2 kg",
+      "basis": "package",
+      "priceOre": 1970,
+      "beforeOre": 5990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-6.webp&w=1400&s=2e12c838026968f90a1a572de3594f8b",
+      "unitPrice": "Pr. kg 9,85",
+      "history": {
+        "previous_price_ore": 1970,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "d4c61ecb134e95d949711141d624be6555a21612845d77e224cf05bbad1892a7",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "RØDKÅL",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 990,
+      "beforeOre": 2490,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-8.webp&w=1400&s=4ee56f941f8d21c4d093fda709e1f7be",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "5c7ca404f75e6125da96abc2d52d6c0df4dac31971a6154798ea54371eec492f",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "ROSENKÅL",
+      "brand": null,
+      "package": "400 g",
+      "basis": "package",
+      "priceOre": 1990,
+      "beforeOre": 4690,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-8.webp&w=1400&s=4ee56f941f8d21c4d093fda709e1f7be",
+      "unitPrice": "Pr. kg 49,75",
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-20"
+      },
+      "id": "5dcf02798dbd2c5715c70f832e6c6e2e9e21370f7a663c5310b1c51c76cee7b4",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "KÅLROT",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 890,
+      "beforeOre": 1990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-7.webp&w=1400&s=ff6e7739fc69e39de8a49582bde5f142",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 890,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "3a5bd8aadff0438e92ecae1f3b227d32f1672e9814fbfdc3da41bf1d6b43ced4",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Klementiner",
       "brand": null,
@@ -643,6 +1085,260 @@
         "previous_period_to": "2026-12-13"
       },
       "id": "eb2b42145971ae8f6981cf9291827aa9e2ff15ced22ac7dd662dd43aa3b294b6"
+    },
+    {
+      "store": "KIWI",
+      "name": "GULROT",
+      "brand": "Gartner",
+      "package": "750 g",
+      "basis": "package",
+      "priceOre": 1990,
+      "beforeOre": 3490,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-7.webp&w=1400&s=ff6e7739fc69e39de8a49582bde5f142",
+      "unitPrice": "Pr. kg 26,53",
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "aa70f1faeb911a2d133c15a14fa71412e246dfbeb8697488b96646e3f033b1bd",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "KINAKÅL",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "piece",
+      "priceOre": 1990,
+      "beforeOre": 3490,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-7.webp&w=1400&s=ff6e7739fc69e39de8a49582bde5f142",
+      "unitPrice": null,
+      "history": null,
+      "id": "de102d5914b92eeeab62f29e93c036f19017eb9733a017a304ceb3b007e4f75b",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "HODEKÅL",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 990,
+      "beforeOre": 1690,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-8.webp&w=1400&s=4ee56f941f8d21c4d093fda709e1f7be",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "cd540603a3371245a91f3a7b3b9c6ff0cea7dabf2a794ac8a7f281fdbf3be57c",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "POTETER",
+      "brand": "Gartner",
+      "package": "900 g",
+      "basis": "package",
+      "priceOre": 1990,
+      "beforeOre": 2990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-6.webp&w=1400&s=2e12c838026968f90a1a572de3594f8b",
+      "unitPrice": "Pr. kg 22,11",
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "14182aada554f2569c54c0ae80fbf3a0c45441802696175b9cf475afc4988e63",
+      "variant": "små, gule",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "BETEMIKS",
+      "brand": "Gartner",
+      "package": "550 g",
+      "basis": "package",
+      "priceOre": 2790,
+      "beforeOre": 3990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-6.webp&w=1400&s=2e12c838026968f90a1a572de3594f8b",
+      "unitPrice": "Pr. kg 50,73",
+      "history": {
+        "previous_price_ore": 2790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "2200de61dad85971d145c764d0579599a7840d82475ee9175fa5642a4afcb4a5",
+      "variant": "pose",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "RØD/GRØNN SPISSKÅL",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "piece",
+      "priceOre": 1690,
+      "beforeOre": 1990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-7.webp&w=1400&s=ff6e7739fc69e39de8a49582bde5f142",
+      "unitPrice": null,
+      "history": null,
+      "id": "8f72858aece44f4fb315fa896622f95244f40880133fbb0b50952b4fcb644173",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "RØDLØK",
+      "brand": "Gartner",
+      "package": "2 stk",
+      "basis": "package",
+      "priceOre": 1690,
+      "beforeOre": 1990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-8.webp&w=1400&s=4ee56f941f8d21c4d093fda709e1f7be",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 1690,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "90a5ce02fdf8bb969271f03dda7c82ec55afab6a04735bc38803efa63f9f20ab",
+      "variant": "strømpe",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PURRE",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "kg",
+      "priceOre": 2790,
+      "beforeOre": 2990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-7.webp&w=1400&s=ff6e7739fc69e39de8a49582bde5f142",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 2790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "98ad4475b45b14bf5d3b6ecfa3bc0b328a8829e7d92a8ba3d9b3fb0128968897",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "ROTMIKS",
+      "brand": "Gartner",
+      "package": "1 kg",
+      "basis": "package",
+      "priceOre": 2790,
+      "beforeOre": 2990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-6.webp&w=1400&s=2e12c838026968f90a1a572de3594f8b",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 2790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "3d9167e5f6b1f2d60299c7cb1effa9faf4a3ca0c34c6156a5a24d76ec41d3874",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "RØDBETER",
+      "brand": "Gartner",
+      "package": "500 g",
+      "basis": "package",
+      "priceOre": 2790,
+      "beforeOre": 2990,
+      "category": "Frukt og grønt",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 6,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-6.webp&w=1400&s=2e12c838026968f90a1a572de3594f8b",
+      "unitPrice": "Pr. kg 55,80",
+      "history": {
+        "previous_price_ore": 2790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "5aed3417bf0b3a4b3b3a127746d96246d883979cbfb468bcdf6543b6b3791adc",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -1027,6 +1723,58 @@
       "id": "96166c1228e7fdedbafbe656a3bbd60ddf757abb7327dab1d51c2919668ac872"
     },
     {
+      "store": "KIWI",
+      "name": "KLEMENTINER",
+      "brand": "First Price",
+      "package": "1 kg",
+      "basis": "package",
+      "priceOre": 1490,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 9,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-9.webp&w=1400&s=fef1239efc8d364b73ac5bb385b8f62e",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 1490,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "96acf05e1a1c7a1294e68f9368c6e1e786a06c4d82130c8488b72151c44c7145",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "KLEMENTINER",
+      "brand": null,
+      "package": null,
+      "basis": "kg",
+      "priceOre": 1990,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 9,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-9.webp&w=1400&s=fef1239efc8d364b73ac5bb385b8f62e",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "ad8c136f1a2249d238c0426b1c3dd6b43765e7a263d7d26e0758e996591b672a",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "REMA 1000",
       "name": "Klementiner",
       "brand": "BAMA",
@@ -1144,6 +1892,32 @@
       "unitPrice": "29,90 pr. kg",
       "history": null,
       "id": "2e166b0f5fe26eb6426c2e5be633702819ae4b7b7f109ae7d9dd5772cdd091a8"
+    },
+    {
+      "store": "KIWI",
+      "name": "MANDELPOTETER",
+      "brand": "Grønn&Frisk",
+      "package": "1 kg",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-10.webp&w=1400&s=39ca45479cf96c6ff7992f26750a9d8f",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "04163246aabdaab7306d240788bd214cc59c0762ffa132a5be0b0b908cb16740",
+      "variant": "kokt, u/skall",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -1266,6 +2040,32 @@
       "id": "aff02cd25d420616da4b5cce35c016021f622093098af6bd0a8284ebf1d62011"
     },
     {
+      "store": "KIWI",
+      "name": "SPRØ SALAT/BLANDING",
+      "brand": "Bjærtnes&Hoel",
+      "package": "80 g",
+      "basis": "package",
+      "priceOre": 1990,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 9,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-9.webp&w=1400&s=fef1239efc8d364b73ac5bb385b8f62e",
+      "unitPrice": "Pr. kg 248,75",
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "6948c5dd9974e40cc26266ef2726dbbec99ce7aba51209a87be3bd5032796785",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "REMA 1000",
       "name": "Stangselleri",
       "brand": "BAMA",
@@ -1306,6 +2106,29 @@
       "unitPrice": "119,60 pr. kg",
       "history": null,
       "id": "fffd4d945698f6da34ac7d7c62db016c54abeb47a463b078d9c654e26927ff23"
+    },
+    {
+      "store": "KIWI",
+      "name": "URTER",
+      "brand": "Gartner",
+      "package": null,
+      "basis": "piece",
+      "priceOre": 1990,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 9,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-9.webp&w=1400&s=fef1239efc8d364b73ac5bb385b8f62e",
+      "unitPrice": null,
+      "history": null,
+      "id": "3e590ed83d39afb779ecf4331ed0243269b2fbde2a1f38f1b73b28e0d383d880",
+      "variant": "Minipotte",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -1598,32 +2421,6 @@
     },
     {
       "store": "REMA 1000",
-      "name": "Tapas/ferdigretter merket 3 for 2",
-      "brand": "Taga",
-      "package": "80-150 g",
-      "basis": "unknown",
-      "priceOre": null,
-      "beforeOre": null,
-      "category": "Middag og tørrvarer",
-      "section": "KAMPANJER",
-      "conditions": [
-        "PLUKK OG MIKS. Gjelder tapas/ferdigretter merket 3 FOR 2.",
-        "33% trekkes fra i kassen"
-      ],
-      "period": {
-        "from": "2026-12-28",
-        "to": "2026-12-31"
-      },
-      "sourcePage": 15,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk_sxCt1R%2Fp-15.webp&w=1400&s=bb93a17c57fb6b029fe027c6ec51a5a5",
-      "unitPrice": null,
-      "history": null,
-      "campaignDiscountPct": 33,
-      "bundleLabel": "3 for 2",
-      "id": "8e05a2dec9667a84558cdf5db96b2e9838413da0608a86cdf210df3e62e2c10c"
-    },
-    {
-      "store": "REMA 1000",
       "name": "Stange sauser (Kremet soppsaus, Smaksrik béarnaise, Julesaus, Rund peppersaus)",
       "brand": "Stange",
       "package": "250 ml",
@@ -1858,6 +2655,84 @@
       "id": "af81e0bd49492334f672c43ecd4e2ab90ac2ceb97367397f18784934f3152278"
     },
     {
+      "store": "KIWI",
+      "name": "ERTESTUING",
+      "brand": "Grønn&Frisk",
+      "package": "400 g",
+      "basis": "package",
+      "priceOre": 1990,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-10.webp&w=1400&s=39ca45479cf96c6ff7992f26750a9d8f",
+      "unitPrice": "Pr. kg 49,75",
+      "history": {
+        "previous_price_ore": 1990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "52dc858478c78e724c25a360be0ed4cf554bd432f20eaca1d74bb8808cc8e6e7",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "FLØTEPOTET",
+      "brand": "Grønn&Frisk",
+      "package": "1,2 kg",
+      "basis": "package",
+      "priceOre": 3990,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-10.webp&w=1400&s=39ca45479cf96c6ff7992f26750a9d8f",
+      "unitPrice": "Pr. kg 33,25",
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "e0c66be3b900321cd8c9a2871da3b5cd334f2e38467143677b25118ff8467576",
+      "variant": "hvitløk",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "FLØTEPOTET",
+      "brand": "Grønn&Frisk",
+      "package": "500 g",
+      "basis": "package",
+      "priceOre": 2790,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-10.webp&w=1400&s=39ca45479cf96c6ff7992f26750a9d8f",
+      "unitPrice": "Pr. kg 55,80",
+      "history": {
+        "previous_price_ore": 2790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "85a76d2e5ab4fd3a0ff9ea638b65bc5760f58f8965bed4a276623ee3bbf9bcf4",
+      "variant": "hvitløk",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Freia 70 % kokesjokolade",
       "brand": "Freia",
@@ -2005,6 +2880,58 @@
       "id": "6b16167bf481a1bce19d6b317b23b41a6ac7cd3153cc232fd036d3d322aace37"
     },
     {
+      "store": "KIWI",
+      "name": "KÅLROTSTAPPE",
+      "brand": "Grønn&Frisk",
+      "package": "400 g",
+      "basis": "package",
+      "priceOre": 2190,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-10.webp&w=1400&s=39ca45479cf96c6ff7992f26750a9d8f",
+      "unitPrice": "Pr. kg 54,75",
+      "history": {
+        "previous_price_ore": 2190,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "946d832c649c51e65f50e475537a3117ed9cec1169c72b2fc1fa6b2cd32d1427",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "KÅLROTSTAPPE",
+      "brand": "Grønn&Frisk",
+      "package": "1 kg",
+      "basis": "package",
+      "priceOre": 3990,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-10.webp&w=1400&s=39ca45479cf96c6ff7992f26750a9d8f",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "c06d98412a03e610f5e366d599192567c8848feff71a6122ff2025a5247423b2",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Regal siktet hvetmel",
       "brand": "Regal",
@@ -2075,6 +3002,32 @@
       "unitPrice": null,
       "history": null,
       "id": "c1786b4ae0c43b11ab8b8f170e9c7cc1ebb8b063b5b8e105bacc48880e644e17"
+    },
+    {
+      "store": "REMA 1000",
+      "name": "Tapas/ferdigretter merket 3 for 2",
+      "brand": "Taga",
+      "package": "80-150 g",
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Middag og tørrvarer",
+      "section": "KAMPANJER",
+      "conditions": [
+        "PLUKK OG MIKS. Gjelder tapas/ferdigretter merket 3 FOR 2.",
+        "33% trekkes fra i kassen"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk_sxCt1R%2Fp-15.webp&w=1400&s=bb93a17c57fb6b029fe027c6ec51a5a5",
+      "unitPrice": null,
+      "history": null,
+      "campaignDiscountPct": 33,
+      "bundleLabel": "3 for 2",
+      "id": "8e05a2dec9667a84558cdf5db96b2e9838413da0608a86cdf210df3e62e2c10c"
     },
     {
       "store": "Extra",
@@ -2219,6 +3172,79 @@
       "id": "9f7568ae666235b136d94a637ab4de04ca27e13ffdda479d0137d836030d6ce4"
     },
     {
+      "store": "REMA 1000",
+      "name": "Grandiosa Original",
+      "brand": "Grandiosa",
+      "package": "575 g",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": 3990,
+      "category": "Frysevarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk_sxCt1R%2Fp-1.webp&w=1400&s=8d5149c2b4bdfbc50ec2b3e9915d3fd0",
+      "unitPrice": "52,00 pr. kg",
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-26"
+      },
+      "id": "67b0f8ec91d10a92f5714d85b84bc27ea0f4b5bb3e1211f9bc5c4425ad514257"
+    },
+    {
+      "store": "KIWI",
+      "name": "PREMIUM FLØTEIS",
+      "brand": "Hennig-Olsen",
+      "package": "0,8 - 0,85 l",
+      "basis": "package",
+      "priceOre": 6990,
+      "beforeOre": 8990,
+      "category": "Frysevarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 14,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-14.webp&w=1400&s=6bc37319739c9438a30a4e9e1c740846",
+      "unitPrice": "Pr. l 82,24-87,38",
+      "history": {
+        "previous_price_ore": 6990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "b59d2e64a1a9c3d7f921eb955881e08d2beb9f1ec7981f99a8c3092f94494cf0",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "FLANK STEAK",
+      "brand": "Folkets",
+      "package": "Ca. 600 g",
+      "basis": "kg",
+      "priceOre": 29900,
+      "beforeOre": null,
+      "category": "Frysevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-2.webp&w=1400&s=e56101cb7854ab5c11cf920a9785e978",
+      "unitPrice": null,
+      "history": null,
+      "id": "cd01b13537040b2444780aac15db609d00c2ba6a9adf6ad961848915e53ee571",
+      "variant": "storfe, fryst",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Fryste grønnsaker og poteter",
       "brand": "Coop",
@@ -2244,28 +3270,122 @@
       "id": "6f77fa0dc1ee3584da95798bc1e8c6ae8d38611156a1022d03a67cd39003800a"
     },
     {
-      "store": "REMA 1000",
-      "name": "Grandiosa Original",
-      "brand": "Grandiosa",
-      "package": "575 g",
-      "basis": "package",
-      "priceOre": 2990,
-      "beforeOre": 3990,
+      "store": "KIWI",
+      "name": "HEL KALKUN",
+      "brand": null,
+      "package": "3,9-6,9 kg",
+      "basis": "kg",
+      "priceOre": 7900,
+      "beforeOre": null,
       "category": "Frysevarer",
-      "section": "FAKTISKE TILBUD",
+      "section": "PRISHISTORIKK",
       "conditions": [],
       "period": {
         "from": "2026-12-28",
         "to": "2026-12-31"
       },
       "sourcePage": 1,
-      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk_sxCt1R%2Fp-1.webp&w=1400&s=8d5149c2b4bdfbc50ec2b3e9915d3fd0",
-      "unitPrice": "52,00 pr. kg",
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-1.webp&w=1400&s=b6ef7fe9715d1566a3acd2a681331e93",
+      "unitPrice": null,
+      "history": null,
+      "id": "f584d37f7b31d2e629e30e24e1343a54e76e4b925c53ebdbfffe29308173458c",
+      "variant": "fryst, Prior",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "KALKUNBRYST",
+      "brand": null,
+      "package": "Ca. 1,6 kg",
+      "basis": "kg",
+      "priceOre": 17900,
+      "beforeOre": null,
+      "category": "Frysevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-1.webp&w=1400&s=b6ef7fe9715d1566a3acd2a681331e93",
+      "unitPrice": null,
+      "history": null,
+      "id": "e3d5d0aa33b957f9274ff435f98410622aabbd5faca453dc5b3fe4aa8af845e2",
+      "variant": "marinert, fryst, Prior",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PICANHA",
+      "brand": "Folkets",
+      "package": "Ca. 600 g",
+      "basis": "kg",
+      "priceOre": 29900,
+      "beforeOre": null,
+      "category": "Frysevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-2.webp&w=1400&s=e56101cb7854ab5c11cf920a9785e978",
+      "unitPrice": null,
+      "history": null,
+      "id": "a108aec05ed3e2a6e96f0ae5abafbf8173daeb1875bce3e9cd76e81b30faa7a7",
+      "variant": "storfe, fryst",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "PIZZA GRANDIOSA",
+      "brand": null,
+      "package": "575 g",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": null,
+      "category": "Frysevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-13.webp&w=1400&s=15e6935eabb8e299a84b41b64f1ec627",
+      "unitPrice": "Pr. kg 52,00",
       "history": {
         "previous_price_ore": 2990,
-        "previous_period_to": "2026-12-26"
+        "previous_period_to": "2026-12-27"
       },
-      "id": "67b0f8ec91d10a92f5714d85b84bc27ea0f4b5bb3e1211f9bc5c4425ad514257"
+      "id": "ff82e404132707e7995b6dd5c09a511d5a452e86fcde2d5235fbbb64b857f3ad",
+      "variant": "fryst, original",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "SKIRT STEAK",
+      "brand": "Folkets",
+      "package": "Ca. 600 g",
+      "basis": "kg",
+      "priceOre": 29900,
+      "beforeOre": null,
+      "category": "Frysevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-2.webp&w=1400&s=e56101cb7854ab5c11cf920a9785e978",
+      "unitPrice": null,
+      "history": null,
+      "id": "d1b00f821bfec3477347fe2b2e7d0c2d29f7e69bec144960da11f605f5c080ec",
+      "variant": "storfe, fryst",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -2580,30 +3700,79 @@
       "id": "0b330e5a57ab4ee5e50e07caa562b691f82eafea448b321bb724f285f9949e54"
     },
     {
-      "store": "Extra",
-      "name": "Smak* juice/limonade",
-      "brand": "Smak*",
-      "package": "1 l",
-      "basis": "unknown",
-      "priceOre": null,
+      "store": "KIWI",
+      "name": "EVERGOOD KAFFE",
+      "brand": null,
+      "package": "250 g",
+      "basis": "package",
+      "priceOre": 3990,
+      "beforeOre": 6990,
+      "category": "Drikkevarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-12.webp&w=1400&s=1e5ca58172516737878988d95403884a",
+      "unitPrice": "Pr. kg 159,60",
+      "history": {
+        "previous_price_ore": 3990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "7e399bcd646fa3705bbf4557a016ff00b5fd90bdfde141dbd14b0be8e6e45a30",
+      "variant": "filtermalt/kokmalt",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "CLAUSTHALER",
+      "brand": null,
+      "package": "0,33 l",
+      "basis": "package",
+      "priceOre": 790,
       "beforeOre": null,
       "category": "Drikkevarer",
-      "section": "MEDLEMSFORDELER",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-15.webp&w=1400&s=c8f81d0962f06a469954dc534e4c6053",
+      "unitPrice": "Pr. l 23,94",
+      "history": {
+        "previous_price_ore": 790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "f97118abbeaf2046343b0f0d585f122f32223dbf431f4cca7ba456235a8f231b",
+      "variant": "boks",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "Extra",
+      "name": "Coca-Cola original",
+      "brand": "Coca-Cola",
+      "package": "6 x 1,5 l",
+      "basis": "package",
+      "priceOre": 9900,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
       "conditions": [
-        "coop MEDLEMS-KUPP! Ikke-medlem? Se hyllepris. Utvalget kan variere fra butikk til butikk",
-        "-30%"
+        "PARTI-VARE. Pr pk. + pant"
       ],
       "period": {
         "from": "2026-12-28",
         "to": "2027-01-03"
       },
-      "sourcePage": 3,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf#page=3",
-      "unitPrice": null,
+      "sourcePage": 2,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf#page=2",
+      "unitPrice": "Pr l 11,00",
       "history": null,
-      "memberRequired": true,
-      "campaignDiscountPct": 30,
-      "id": "8b65e417359307dbc12b1ead6b236e9fb0f0a6e32075d64cf691c9fc08eb3ca6"
+      "id": "e6cd390d7deb11e73fe296b5678960e3dca057fa099aeb7917a80339b7aba39e"
     },
     {
       "store": "REMA 1000",
@@ -2635,54 +3804,6 @@
       "id": "87ecce0a784710d39f3927c9ad75e42c00f1c618295872645a41f45b2a455105"
     },
     {
-      "store": "Extra",
-      "name": "Utvalgt alkoholfritt øl",
-      "brand": null,
-      "package": "4/6 x 0,33 l",
-      "basis": "package",
-      "priceOre": null,
-      "beforeOre": null,
-      "category": "Drikkevarer",
-      "section": "KAMPANJER",
-      "conditions": [
-        "Utvalget kan variere fra butikk til butikk. Førprisen er laveste pris siste 30 dager ved kampanjestart. Førprisen kan variere mellom butikker. Vi tar forbehold om prisendringer mellom trykk og kampanjestart",
-        "-20%"
-      ],
-      "period": {
-        "from": "2026-12-28",
-        "to": "2027-01-03"
-      },
-      "sourcePage": 4,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf#page=4",
-      "unitPrice": null,
-      "history": null,
-      "campaignDiscountPct": 20,
-      "id": "969f4c6c1b9deeed27d5a105f2bb450b037d9c144eebb719a80264fa86a8c2b9"
-    },
-    {
-      "store": "Extra",
-      "name": "Coca-Cola original",
-      "brand": "Coca-Cola",
-      "package": "6 x 1,5 l",
-      "basis": "package",
-      "priceOre": 9900,
-      "beforeOre": null,
-      "category": "Drikkevarer",
-      "section": "PRISHISTORIKK",
-      "conditions": [
-        "PARTI-VARE. Pr pk. + pant"
-      ],
-      "period": {
-        "from": "2026-12-28",
-        "to": "2027-01-03"
-      },
-      "sourcePage": 2,
-      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf#page=2",
-      "unitPrice": "Pr l 11,00",
-      "history": null,
-      "id": "e6cd390d7deb11e73fe296b5678960e3dca057fa099aeb7917a80339b7aba39e"
-    },
-    {
       "store": "REMA 1000",
       "name": "COCA-COLA U/SUKKER",
       "brand": "Coca-Cola",
@@ -2707,6 +3828,34 @@
         "previous_period_to": "2026-12-26"
       },
       "id": "7abeec662af5552c98d92b33aeef54f6d27981dbd11f38a5353a37a811501301"
+    },
+    {
+      "store": "KIWI",
+      "name": "COCA-COLA ZERO",
+      "brand": null,
+      "package": "6 x 1,5 l",
+      "basis": "package",
+      "priceOre": 8900,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "Partivare"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-13.webp&w=1400&s=15e6935eabb8e299a84b41b64f1ec627",
+      "unitPrice": "Pr. l 9,89",
+      "history": {
+        "previous_price_ore": 8900,
+        "previous_period_to": "2026-12-20"
+      },
+      "id": "af468e74dcc47fbe6dd584804b4306812181fcb80be2eb85c2ab33f53d231505",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -2806,6 +3955,32 @@
       "id": "a8949f56a84098c8abd595965cd7fd0b7795ff6c49b091cdf7a715e29fbbd37d"
     },
     {
+      "store": "KIWI",
+      "name": "EVERGOOD KAFFE",
+      "brand": null,
+      "package": "500 g",
+      "basis": "package",
+      "priceOre": 7790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-12.webp&w=1400&s=1e5ca58172516737878988d95403884a",
+      "unitPrice": "Pr. kg 155,80",
+      "history": {
+        "previous_price_ore": 7790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "31c80267a5fc19782e0bfd450a918cf5365e89eb23d314508d87cc736c420d6e",
+      "variant": "filtermalt/hele bønner",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "REMA 1000",
       "name": "FERSK JUICE",
       "brand": "REMA 1000, BAMA",
@@ -2880,6 +4055,58 @@
       "id": "d53d2b3c2eeb2f5db256ea471537a3e9173d91bf88313941f7ca2ebfb4a105aa"
     },
     {
+      "store": "KIWI",
+      "name": "MUNKHOLM",
+      "brand": null,
+      "package": "0,33 l",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-15.webp&w=1400&s=c8f81d0962f06a469954dc534e4c6053",
+      "unitPrice": "Pr. l 23,94",
+      "history": {
+        "previous_price_ore": 790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "1d93bc0ace0383e42ff34d4fc513c00057adda54bf999777e2e9382cffd8b9bf",
+      "variant": "boks",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "MUNKHOLM JULEØL",
+      "brand": null,
+      "package": "0,33 l",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-15.webp&w=1400&s=c8f81d0962f06a469954dc534e4c6053",
+      "unitPrice": "Pr. l 23,94",
+      "history": {
+        "previous_price_ore": 790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "7e02e7356b967678b40a3e127a240e9f080d97525cf8c0f4aa247d161c0488c0",
+      "variant": "boks",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Presset Cloudy Eple",
       "brand": "Sunniva",
@@ -2906,6 +4133,132 @@
       "id": "5b88b66da6739ea918ab9f5b9c4cf4f57e5846a86043a408f62eadc79341431b"
     },
     {
+      "store": "KIWI",
+      "name": "SANTA CLAUSTHALER",
+      "brand": null,
+      "package": "0,33 l",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-15.webp&w=1400&s=c8f81d0962f06a469954dc534e4c6053",
+      "unitPrice": "Pr. l 23,94",
+      "history": {
+        "previous_price_ore": 790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "04aa36a5977a4838ffc55498e95198381cdfaaa2cc64c7e634a9eb28ea982c90",
+      "variant": "boks",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "Extra",
+      "name": "Smak* juice/limonade",
+      "brand": "Smak*",
+      "package": "1 l",
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "MEDLEMSFORDELER",
+      "conditions": [
+        "coop MEDLEMS-KUPP! Ikke-medlem? Se hyllepris. Utvalget kan variere fra butikk til butikk",
+        "-30%"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2027-01-03"
+      },
+      "sourcePage": 3,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf#page=3",
+      "unitPrice": null,
+      "history": null,
+      "memberRequired": true,
+      "campaignDiscountPct": 30,
+      "id": "8b65e417359307dbc12b1ead6b236e9fb0f0a6e32075d64cf691c9fc08eb3ca6"
+    },
+    {
+      "store": "KIWI",
+      "name": "STORT UTVALG ALKOHOLFRITT ØL",
+      "brand": null,
+      "package": null,
+      "basis": "unknown",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-15.webp&w=1400&s=c8f81d0962f06a469954dc534e4c6053",
+      "unitPrice": null,
+      "history": null,
+      "id": "febd570624ee85f510daad24d8d3826146ee3113d7659552350a8655e954da67",
+      "variant": "UANSETT FØRPRIS",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "Extra",
+      "name": "Utvalgt alkoholfritt øl",
+      "brand": null,
+      "package": "4/6 x 0,33 l",
+      "basis": "package",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "KAMPANJER",
+      "conditions": [
+        "Utvalget kan variere fra butikk til butikk. Førprisen er laveste pris siste 30 dager ved kampanjestart. Førprisen kan variere mellom butikker. Vi tar forbehold om prisendringer mellom trykk og kampanjestart",
+        "-20%"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2027-01-03"
+      },
+      "sourcePage": 4,
+      "sourceUrl": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf#page=4",
+      "unitPrice": null,
+      "history": null,
+      "campaignDiscountPct": 20,
+      "id": "969f4c6c1b9deeed27d5a105f2bb450b037d9c144eebb719a80264fa86a8c2b9"
+    },
+    {
+      "store": "KIWI",
+      "name": "VØRTERØL",
+      "brand": null,
+      "package": "0,33 l",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-15.webp&w=1400&s=c8f81d0962f06a469954dc534e4c6053",
+      "unitPrice": "Pr. l 23,94",
+      "history": {
+        "previous_price_ore": 790,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "bbc667bff752ee14bbd53669505262afa49d97c46d9fb212216585b11ff73ea9",
+      "variant": "boks",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Änglamark plantedrikk – soyadrikk med vanilje, risdrikk, mandeldrikk, soyadrikk og havredrikk med kakao",
       "brand": "Änglamark",
@@ -2928,6 +4281,60 @@
       "history": null,
       "bundleLabel": "2 for 50,00",
       "id": "7b6eb3eadcaf4c5d4567b4fb9f89a167354b31baaea5a37c18c5bd3e5db622f7"
+    },
+    {
+      "store": "KIWI",
+      "name": "POTETGULL",
+      "brand": "Maarud",
+      "package": "240 - 250 g",
+      "basis": "package",
+      "priceOre": 2490,
+      "beforeOre": 4190,
+      "category": "Snacks og godteri",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 14,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-14.webp&w=1400&s=6bc37319739c9438a30a4e9e1c740846",
+      "unitPrice": "Pr. kg 99,60-103,75",
+      "history": {
+        "previous_price_ore": 2490,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "6816e0555cd9136ba22b973b286dddcdd0d063831d6e6f524529cab016067dcc",
+      "variant": "assortert",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "FREIA SJOKOLADE",
+      "brand": "Freia",
+      "package": "150 - 200 g",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": 4990,
+      "category": "Snacks og godteri",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [
+        "Ekstra presset pris"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-13.webp&w=1400&s=15e6935eabb8e299a84b41b64f1ec627",
+      "unitPrice": "Pr. kg 149,50-199,33",
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "df51dba2df2d4acc6eba676b141db51268d211982dc3909f3690d2756c256746",
+      "variant": "assortert",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -2955,6 +4362,34 @@
         "previous_period_to": "2026-12-20"
       },
       "id": "67d94bd3ab5772661875c2a72dc053afb389b38c14b91350230e02d486003fb5"
+    },
+    {
+      "store": "KIWI",
+      "name": "STRATOS SJOKOLADE",
+      "brand": "Nidar",
+      "package": "150 - 185 g",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": 4690,
+      "category": "Snacks og godteri",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [
+        "Ekstra presset pris"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-13.webp&w=1400&s=15e6935eabb8e299a84b41b64f1ec627",
+      "unitPrice": "Pr. kg 161,62-199,33",
+      "history": {
+        "previous_price_ore": 2990,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "921dddd8acdcae1ccfd41a57d506cb9c14838b4b9a2e1adf0b25850eb2c94ded",
+      "variant": "assortert",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "Extra",
@@ -3379,6 +4814,29 @@
       "id": "3eb520362b8929760a9ce899d6797679c8ea0f587c33c2d374a5a479796b9853"
     },
     {
+      "store": "KIWI",
+      "name": "FAVORITTBUKETT",
+      "brand": null,
+      "package": null,
+      "basis": "piece",
+      "priceOre": 19900,
+      "beforeOre": null,
+      "category": "Øvrige varer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 11,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-11.webp&w=1400&s=6185ab6bc41d2ed498593751481408b2",
+      "unitPrice": null,
+      "history": null,
+      "id": "c084fc7bc594d172cd642b8ee67bbfb42a8fe3251ad1dff183e7c97204e6fe1a",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "REMA 1000",
       "name": "Flergrenet julestjerne",
       "brand": "BAMA",
@@ -3515,6 +4973,78 @@
       "id": "4c1fd0e111a037069b8b747023cce98263510b35859141b593acd7c01db1073f"
     },
     {
+      "store": "KIWI",
+      "name": "RIB EYE",
+      "brand": "Folkets",
+      "package": "Ca. 600 g",
+      "basis": "kg",
+      "priceOre": 39900,
+      "beforeOre": null,
+      "category": "Øvrige varer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-2.webp&w=1400&s=e56101cb7854ab5c11cf920a9785e978",
+      "unitPrice": null,
+      "history": null,
+      "id": "488bb5613a219c8867abc8835d46c5cfdb12627017c48d94e222d69ec5ec726d",
+      "variant": "storfe",
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "ROSER",
+      "brand": null,
+      "package": "10 stk",
+      "basis": "package",
+      "priceOre": 9900,
+      "beforeOre": null,
+      "category": "Øvrige varer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 11,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-11.webp&w=1400&s=6185ab6bc41d2ed498593751481408b2",
+      "unitPrice": null,
+      "history": {
+        "previous_price_ore": 9900,
+        "previous_period_to": "2026-12-27"
+      },
+      "id": "242579261348d1530c4961a37b0272f6b75c5e3986048361e3fc255b54b2d2e9",
+      "variant": null,
+      "catalogId": "Ao-J9tll"
+    },
+    {
+      "store": "KIWI",
+      "name": "SIRLOIN STEAK",
+      "brand": "Folkets",
+      "package": "Ca. 700 g",
+      "basis": "kg",
+      "priceOre": 35900,
+      "beforeOre": null,
+      "category": "Øvrige varer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-2.webp&w=1400&s=e56101cb7854ab5c11cf920a9785e978",
+      "unitPrice": null,
+      "history": null,
+      "id": "405c09d60b96ab91e3e5691a5ebef262fa3635a894f31a1770e0ac5fa8b47634",
+      "variant": "storfe",
+      "catalogId": "Ao-J9tll"
+    },
+    {
       "store": "Extra",
       "name": "Stjerneskudd 69 cm",
       "brand": null,
@@ -3537,6 +5067,29 @@
         "previous_period_to": "2026-12-27"
       },
       "id": "fb002e7050488c21dffd73461fcd05eaf33100e2008c7fbb921081218ddd2f14"
+    },
+    {
+      "store": "KIWI",
+      "name": "STRIPLOIN",
+      "brand": "Folkets",
+      "package": "Ca. 600 g",
+      "basis": "kg",
+      "priceOre": 39900,
+      "beforeOre": null,
+      "category": "Øvrige varer",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-2.webp&w=1400&s=e56101cb7854ab5c11cf920a9785e978",
+      "unitPrice": null,
+      "history": null,
+      "id": "8f26441cc5ceff29d9debff5e357b4290c49b6223b3b1f9a1ef4c62195c6a346",
+      "variant": "storfe",
+      "catalogId": "Ao-J9tll"
     },
     {
       "store": "REMA 1000",
