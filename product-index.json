@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "url": "https://kundeavis.coop.no/aviser/extra/ost/ost-53.pdf",
+  "rows": [
+    {
+      "offer": "91c50f4015a0368d9d16de9ff3f6380c7151ec32b87bc4c21ac99acf437c6ebc",
+      "page": 5,
+      "start": 2334878,
+      "size": 23722,
+      "sha": "2576e2a1b214174a823becf844a69499cdb2efd7bffc3d0adc0c46cfe281b869"
+    },
+    {
+      "offer": "7b25efcbbaa9f78c7fae49a8524850196bddfcc4ad189fe38703857e1a9b4c5b",
+      "page": 6,
+      "start": 2530345,
+      "size": 22439,
+      "sha": "c828514a73d5b652b2b36670ec0cae4f6ece3a04861588f4d047924c295a8a08"
+    },
+    {
+      "offer": "bfe78c52a989e53d543a35aff36e65b00979b6fe81b5b44bcc31268f4e30031c",
+      "page": 8,
+      "start": 3232143,
+      "size": 26255,
+      "sha": "969da7872ba0c21a8c269c8e2ec82eca4ba3d2732719b4d8037f9da5063a583b"
+    },
+    {
+      "offer": "077ed4797d15c13706c5813b49072c2d28445a657f4db10327482097e7d9111c",
+      "page": 8,
+      "start": 3335960,
+      "size": 18715,
+      "sha": "283608d2539b1332d7840f4e2fc75354423e16179c27bd0a0850a45b601b3482"
+    },
+    {
+      "offer": "53e040eed828a3e712ed063964160c57f8d766ed70576eccc17d2e878edfeef1",
+      "page": 8,
+      "start": 3424065,
+      "size": 31769,
+      "sha": "766503ac332e71d7962b37d2d74569d857240290bc089d7bc61cfc72ee5db252"
+    },
+    {
+      "offer": "b0799e1bd27625bc611bc2501b40a80810393e81c2f0896c532cb72778e9e3ea",
+      "page": 10,
+      "start": 4071660,
+      "size": 20652,
+      "sha": "fb04fd8055b60a26c17e184f22afc2d05dc2eea7ee22661696d2736519eea860"
+    },
+    {
+      "offer": "8d81003c61cbefccf21f61378abf8bf820f0d36c26d94ee176f3d6687c65e5ee",
+      "page": 10,
+      "start": 4005656,
+      "size": 20061,
+      "sha": "7c3ab94dd56f74c29c2dba84f7f3187e2d73314e8ca536d19c4f00e114e55b58"
+    },
+    {
+      "offer": "7e0f1fc3d2d75c19c06c7fb4e10749d2d8d50ac579ae5ebf77aafa662138e30a",
+      "page": 10,
+      "start": 4025951,
+      "size": 21474,
+      "sha": "723768eacfd641ad60546f4f158939b9860cf7f81778d922a6154788c61a3687"
+    },
+    {
+      "offer": "62dd5b6b9f21f647cd13369a58bac507b42a1778ce5aac46eb5b8a74dd1b7f89",
+      "page": 10,
+      "start": 3966139,
+      "size": 19419,
+      "sha": "389a105497cbf20ffd08fe8cb5e5fda7f4a8eaa19c1cbdfe638058636589c245"
+    },
+    {
+      "offer": "e5e6059e2299c1446ef09159b17f7ddc81f3a8a5ba629ee45bd08baecad95ed8",
+      "page": 10,
+      "start": 3915118,
+      "size": 26240,
+      "sha": "cd35a05db5b5aec2cc2812deeb3674bc3f7724a4d603e11cb02f3450645f6b4a"
+    },
+    {
+      "offer": "42f89c14a07542c89257e7ea46397a1e74c52efbb46f6af0857f2be7aa213e4c",
+      "page": 10,
+      "start": 3941592,
+      "size": 24313,
+      "sha": "3c993f9f2067d77788cd9073a90cc017c7aea6b0968663308578a895abab7b12"
+    },
+    {
+      "offer": "f0478692ffc28d6df7795b30bfe78068ca28fc579710775a68107cde926f0ef8",
+      "page": 11,
+      "start": 4126828,
+      "size": 25885,
+      "sha": "04c1110c33e8550e6b06ab980aab1d8f28a4160198586ed8a331f015af0ed6ad"
+    },
+    {
+      "offer": "83a3b40a1ea720ab31f7abdf37bf62aec844fe61f6bc2973e4a9f9aa263ae7d8",
+      "page": 11,
+      "start": 4185593,
+      "size": 27009,
+      "sha": "80681a0460ca03834d36a78041cd442188c2e691e8abb01f77f0e876f83b0893"
+    },
+    {
+      "offer": "395ba0f17f67ff143c2153579c5d8af93a84a43b3a080f7c3346565220f79b64",
+      "page": 11,
+      "start": 4300768,
+      "size": 24194,
+      "sha": "3e705b044fc90da07144f0b8956bde69420dac618e0595dcd5945a36473dc5e1"
+    },
+    {
+      "offer": "ebb8daca7ef3ce88a6147618c058b6b3e1876455d181020cb8961826cd3c0006",
+      "page": 11,
+      "start": 4325196,
+      "size": 30962,
+      "sha": "1f4eabda70c321ba87bd0f8e87d2028f24cfc8985c2d0ed61b5591e3ef9891ea"
+    },
+    {
+      "offer": "a6370394372544d22db39c37971644468fba78a5260481510586539fd8e00641",
+      "page": 11,
+      "start": 4239919,
+      "size": 19106,
+      "sha": "29d3c4bd1e7aa94cdc325b26a41f4014504f9ad9c06a754944336762a550ecbc"
+    },
+    {
+      "offer": "8622c1fae2817b5450cd346f1d2d3417febdf417cde78288a2fd3fe09a2c6ae7",
+      "page": 11,
+      "start": 4276718,
+      "size": 23816,
+      "sha": "4736a20902d554166616a4e71d421e7a779ced7c4d2568cd784059a16c3848a7"
+    },
+    {
+      "offer": "fb6e9326a349129bb4382a8e537c50955802eb3b3a0c1d3d59ea095d82f1a56f",
+      "page": 11,
+      "start": 4259259,
+      "size": 17225,
+      "sha": "f6c7c380c5c4efe2d1b7fa5cd9464e2a7cadbcdac0baee03a4024c125e98a900"
+    },
+    {
+      "offer": "e2580b881b54584311b3477df841ca9d0c06991e90506bb3e9a923dc5d4e467a",
+      "page": 12,
+      "start": 4405698,
+      "size": 33145,
+      "sha": "eceb49fdb446ff7d6923f262f96b83d012db13c0c9bec159b1120497e3faf2ef"
+    },
+    {
+      "offer": "3bc5a68b4df5a7febb234538d30f30c0e45272aaf9b56499cd48feb4fe7ffefd",
+      "page": 12,
+      "start": 4439077,
+      "size": 22309,
+      "sha": "72c70c00658f09cc37d04ea9ff265fa1a3a08b33662d96f82f1516329fbd03bc"
+    },
+    {
+      "offer": "2e3f432351058519e5becadfa450a2f9cc7f7aa81ffbddf8e947d50d44df9a8e",
+      "page": 13,
+      "start": 4604595,
+      "size": 14390,
+      "sha": "40928c28408a903bf211be73985972302b87181ad4893317dab7c94fbaf2dc02"
+    },
+    {
+      "offer": "34d0b80fe3cd55abc86a7d27e057e734cb9f4b00cdc2349afdaf7b8b8ed17a33",
+      "page": 13,
+      "start": 4564250,
+      "size": 20466,
+      "sha": "97a1b4047a7803608b2968e0607c5c15c9808b4ad7a9204134b619970c0d1d63"
+    },
+    {
+      "offer": "485aecd2af5f608bcde5ec8a8abb3c1d5a2367c5439760429eb312cc9e0a157f",
+      "page": 13,
+      "start": 4545022,
+      "size": 18994,
+      "sha": "3b1267fb8b2259e704a05e74a0db66acfcea510816bfc61952d2eba9e4893a8b"
+    },
+    {
+      "offer": "a38a5073f9541300a1b4b9243ebe8720d86ed9128cb8cba298dd59c0593629f9",
+      "page": 13,
+      "start": 4676730,
+      "size": 21359,
+      "sha": "9510f1c32400aa4ee821b912d94e65ea3b7420318a0e1d4132539936c61735c1"
+    },
+    {
+      "offer": "9f7568ae666235b136d94a637ab4de04ca27e13ffdda479d0137d836030d6ce4",
+      "page": 13,
+      "start": 4584950,
+      "size": 19411,
+      "sha": "24b99c44828c410787ef60de578fd5a4a48b576bbee50beaea3c5ab526545276"
+    },
+    {
+      "offer": "0b330e5a57ab4ee5e50e07caa562b691f82eafea448b321bb724f285f9949e54",
+      "page": 13,
+      "start": 4532763,
+      "size": 12025,
+      "sha": "6c67c86a96ce33a7aed0f97265fb09137e38898dbdd86561517c0ecf5c6a9717"
+    }
+  ]
+}
