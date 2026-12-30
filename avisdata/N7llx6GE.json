@@ -1,0 +1,285 @@
+{
+  "from": "2026-12-25",
+  "to": "2026-12-31",
+  "offers": [
+    {
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-2.webp&w=1400&s=ed5de3fef223fdad78a49519705a9321",
+      "name": "Fersk norsk angusbiff",
+      "brand": null,
+      "variant": "Fra ferskvaredisken",
+      "package": null,
+      "category": "Kjøtt og fjørfe",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 30
+    },
+    {
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-2.webp&w=1400&s=ed5de3fef223fdad78a49519705a9321",
+      "name": "Angus Slow Cooked",
+      "brand": "MENY",
+      "variant": "Brisket, tri tip eller høyrygg",
+      "package": "700 g",
+      "category": "Kjøtt og fjørfe",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 30
+    },
+    {
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-1.webp&w=1400&s=71e47f95699c7b953e8c5e1ddb4154ec",
+      "name": "Ristorante pizza",
+      "brand": "Dr. Oetker",
+      "variant": "Utvalgte varianter",
+      "package": "320–370 g",
+      "category": "Frysevarer",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 30
+    },
+    {
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-5.webp&w=1400&s=d544e611c12c35c4f29520d5390767d1",
+      "name": "Fiskeloins",
+      "brand": null,
+      "variant": "Utvalgte varianter av torsk og laks",
+      "package": "180–650 g",
+      "category": "Fisk og sjømat",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 20
+    },
+    {
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-7.webp&w=1400&s=717e5f0b4f1faacc5c390dfbb9c047f6",
+      "name": "Jacobs Utvalgte",
+      "brand": null,
+      "variant": "Alle produkter",
+      "package": null,
+      "category": "Øvrige varer",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2"
+    },
+    {
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-8.webp&w=1400&s=1640256dfe760ced19dc266d7f928f76",
+      "name": "Juice",
+      "brand": "Cevita",
+      "variant": "Alle varianter",
+      "package": "1 l",
+      "category": "Drikkevarer",
+      "conditions": [
+        "+ pant",
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2"
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Oatly",
+      "brand": null,
+      "variant": "Alle varianter",
+      "package": null,
+      "category": "Drikkevarer",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2"
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "YT-produkter",
+      "brand": null,
+      "variant": "Alle varianter",
+      "package": null,
+      "category": "Meieriprodukter og egg",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2"
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Farris, Bris og Frus",
+      "brand": null,
+      "variant": "Alle varianter",
+      "package": "1,5 l",
+      "category": "Drikkevarer",
+      "conditions": [
+        "+ pant",
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2"
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Barnegrøt og barnematglass",
+      "brand": null,
+      "variant": "Stort utvalg fra Nestlé, Semper og GroGro",
+      "package": null,
+      "category": "Barn og baby",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2"
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Alle bleier",
+      "brand": null,
+      "variant": "Libero, Pampers og Vilje",
+      "package": null,
+      "category": "Barn og baby",
+      "conditions": [
+        "Plukk og miks. 50 % rabatt ved kjøp av to."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "2 for 1"
+    },
+    {
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-13.webp&w=1400&s=0baa0d325f22c51344b5410dfccd3492",
+      "name": "Tacoprodukter",
+      "brand": null,
+      "variant": "Utvalgte varer",
+      "package": null,
+      "category": "Middag og tørrvarer",
+      "conditions": [
+        "MENY MER – fast Trumf-bonus av ordinær pris"
+      ],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": true,
+      "section": "MEDLEMSFORDELER",
+      "memberBonusPct": 40
+    },
+    {
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-13.webp&w=1400&s=0baa0d325f22c51344b5410dfccd3492",
+      "name": "Vilje-produkter",
+      "brand": null,
+      "variant": "Utvalgte varer",
+      "package": null,
+      "category": "Øvrige varer",
+      "conditions": [
+        "MENY MER – fast Trumf-bonus av ordinær pris"
+      ],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": true,
+      "section": "MEDLEMSFORDELER",
+      "memberBonusPct": 20
+    },
+    {
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-10.webp&w=1400&s=8adc3a244b1010cad9a882e193a749ab",
+      "name": "Sjokoladeplater",
+      "brand": "Nidar",
+      "variant": "Stort utvalg",
+      "package": "150–185 g",
+      "category": "Snacks og godteri",
+      "conditions": [],
+      "basis": "package",
+      "priceOre": 3490,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "FAKTISKE TILBUD",
+      "beforeRangeOre": [
+        4990,
+        5590
+      ]
+    },
+    {
+      "sourcePage": 11,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-11.webp&w=1400&s=beab28f767336df02f632c5cb1dbfe69",
+      "name": "Wienerpølser",
+      "brand": "Gilde",
+      "variant": null,
+      "package": "520 g",
+      "category": "Kjøtt og fjørfe",
+      "conditions": [],
+      "basis": "package",
+      "priceOre": 6990,
+      "beforeOre": 9800,
+      "memberRequired": false,
+      "section": "FAKTISKE TILBUD"
+    },
+    {
+      "sourcePage": 11,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-11.webp&w=1400&s=beab28f767336df02f632c5cb1dbfe69",
+      "name": "Coca-Cola Original",
+      "brand": null,
+      "variant": null,
+      "package": "8 x 1,5 l",
+      "category": "Drikkevarer",
+      "conditions": [
+        "+ pant"
+      ],
+      "basis": "package",
+      "priceOre": 12900,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "PRISHISTORIKK"
+    }
+  ]
+}
