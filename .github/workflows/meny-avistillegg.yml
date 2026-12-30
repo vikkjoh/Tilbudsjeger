@@ -1,0 +1,45 @@
+name: Kontrollerte tillegg fra MENY-avisen
+on:
+  push:
+    branches: [main]
+    paths: ['avisdata/*.json']
+  workflow_run:
+    workflows: ['Legg MENY Manglerud til mobilutgaven']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  avis:
+    if: github.event_name == 'push' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency:
+      group: mobil-feed-produksjon
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: mobilutgaver
+          path: mobil-feed
+          fetch-depth: 0
+      - run: |
+          python3 -m unittest test_meny_avistillegg
+          python3 meny_avistillegg.py
+          if ! git -C mobil-feed diff --quiet -- offers.json; then
+            python3 mobil_prishistorikk_v1.py
+            python3 mobil_prisgraf.py
+          fi
+      - working-directory: mobil-feed
+        run: |
+          git add -- offers.json price-chart.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Ta med verifiserte MENY-tilbud fra kundeavisen'
+            git push origin HEAD:refs/heads/mobilutgaver
+          fi
