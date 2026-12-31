@@ -6028,6 +6028,445 @@
       "history": null,
       "memberRequired": true,
       "id": "4c249f929fdfe2abedbdca9f7405c705fdf9208885fbc2c1109fec56d2a0a090"
+    },
+    {
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-2.webp&w=1400&s=ed5de3fef223fdad78a49519705a9321",
+      "name": "Fersk norsk angusbiff",
+      "brand": null,
+      "variant": "Fra ferskvaredisken",
+      "package": null,
+      "category": "Kjøtt og fjørfe",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 30,
+      "store": "MENY",
+      "id": "ce2fdda90b31ddc8d140d9e1857578ee46bd6557866ed878adbf559dc5a9f7a6",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 2,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-2.webp&w=1400&s=ed5de3fef223fdad78a49519705a9321",
+      "name": "Angus Slow Cooked",
+      "brand": "MENY",
+      "variant": "Brisket, tri tip eller høyrygg",
+      "package": "700 g",
+      "category": "Kjøtt og fjørfe",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 30,
+      "store": "MENY",
+      "id": "df9040b59f8fd1f151d1b40815372388665340cdd77238bf8779b45687a5f5f5",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-1.webp&w=1400&s=71e47f95699c7b953e8c5e1ddb4154ec",
+      "name": "Ristorante pizza",
+      "brand": "Dr. Oetker",
+      "variant": "Utvalgte varianter",
+      "package": "320–370 g",
+      "category": "Frysevarer",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 30,
+      "store": "MENY",
+      "id": "f577db81377a0abfa761b6a7fa72ae479000882a947086a19e9a4822d0b7c1c3",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 5,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-5.webp&w=1400&s=d544e611c12c35c4f29520d5390767d1",
+      "name": "Fiskeloins",
+      "brand": null,
+      "variant": "Utvalgte varianter av torsk og laks",
+      "package": "180–650 g",
+      "category": "Fisk og sjømat",
+      "conditions": [],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "campaignDiscountPct": 20,
+      "store": "MENY",
+      "id": "5a216f9d8ff16d71256a8caa3d5d5335b4947d5d87cacefcb951ed7347d59b4f",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 7,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-7.webp&w=1400&s=717e5f0b4f1faacc5c390dfbb9c047f6",
+      "name": "Jacobs Utvalgte",
+      "brand": null,
+      "variant": "Alle produkter",
+      "package": null,
+      "category": "Øvrige varer",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2",
+      "store": "MENY",
+      "id": "2275c87966b508a19371a6795d61c222ea0a080be3015e13cbfee95b0e1d639e",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 8,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-8.webp&w=1400&s=1640256dfe760ced19dc266d7f928f76",
+      "name": "Juice",
+      "brand": "Cevita",
+      "variant": "Alle varianter",
+      "package": "1 l",
+      "category": "Drikkevarer",
+      "conditions": [
+        "+ pant",
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2",
+      "store": "MENY",
+      "id": "99e5aabef8b8b0ef3e567c329757fb635bc57a2d3b08b29201d5ae83cd2e056b",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Oatly",
+      "brand": null,
+      "variant": "Alle varianter",
+      "package": null,
+      "category": "Drikkevarer",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2",
+      "store": "MENY",
+      "id": "f6aecd3fbb31028dd41d1a67d2027463b9c84e7e0df9cd5df142357f29c54cbc",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "YT-produkter",
+      "brand": null,
+      "variant": "Alle varianter",
+      "package": null,
+      "category": "Meieriprodukter og egg",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2",
+      "store": "MENY",
+      "id": "fc3c6f09e1e5b3d4c20763a47d127b44c097be81b0e745952438807fc503e4ca",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Farris, Bris og Frus",
+      "brand": null,
+      "variant": "Alle varianter",
+      "package": "1,5 l",
+      "category": "Drikkevarer",
+      "conditions": [
+        "+ pant",
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2",
+      "store": "MENY",
+      "id": "c40c1386332af15d0840a38b2c733cca027b8ea57bb726fd50d514321eb562a4",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Barnegrøt og barnematglass",
+      "brand": null,
+      "variant": "Stort utvalg fra Nestlé, Semper og GroGro",
+      "package": null,
+      "category": "Barn og baby",
+      "conditions": [
+        "Plukk og miks. 33 % rabatt ved kjøp av tre."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "3 for 2",
+      "store": "MENY",
+      "id": "889ef86f43639d882177cc5e591084e2ccea089c61c8f820b19154387d825cc4",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-12.webp&w=1400&s=782a46dd46ac7896b2e13f3b2a1abd9d",
+      "name": "Alle bleier",
+      "brand": null,
+      "variant": "Libero, Pampers og Vilje",
+      "package": null,
+      "category": "Barn og baby",
+      "conditions": [
+        "Plukk og miks. 50 % rabatt ved kjøp av to."
+      ],
+      "basis": "bundle",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "KAMPANJER",
+      "bundleLabel": "2 for 1",
+      "store": "MENY",
+      "id": "1596e7d41010bfa9bd7c0af8366c44a43b58fea973ec79b2a07a5e49de6526cf",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-13.webp&w=1400&s=0baa0d325f22c51344b5410dfccd3492",
+      "name": "Tacoprodukter",
+      "brand": null,
+      "variant": "Utvalgte varer",
+      "package": null,
+      "category": "Middag og tørrvarer",
+      "conditions": [
+        "MENY MER – fast Trumf-bonus av ordinær pris"
+      ],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": true,
+      "section": "MEDLEMSFORDELER",
+      "memberBonusPct": 40,
+      "store": "MENY",
+      "id": "6a231d59a9430acba3f284568bc2c65cb5c06922dc374ba2044e3f1d2d6cbbeb",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 13,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-13.webp&w=1400&s=0baa0d325f22c51344b5410dfccd3492",
+      "name": "Vilje-produkter",
+      "brand": null,
+      "variant": "Utvalgte varer",
+      "package": null,
+      "category": "Øvrige varer",
+      "conditions": [
+        "MENY MER – fast Trumf-bonus av ordinær pris"
+      ],
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "memberRequired": true,
+      "section": "MEDLEMSFORDELER",
+      "memberBonusPct": 20,
+      "store": "MENY",
+      "id": "da876e40ebf17d9b5d8d3a6f1e04944a7fbff659aa73fb97ccf64d681f61a209",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 10,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-10.webp&w=1400&s=8adc3a244b1010cad9a882e193a749ab",
+      "name": "Sjokoladeplater",
+      "brand": "Nidar",
+      "variant": "Stort utvalg",
+      "package": "150–185 g",
+      "category": "Snacks og godteri",
+      "conditions": [],
+      "basis": "package",
+      "priceOre": 3490,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "FAKTISKE TILBUD",
+      "beforeRangeOre": [
+        4990,
+        5590
+      ],
+      "store": "MENY",
+      "id": "f00ebe2becac42a2ee469bdb9c4189a22a949e953fc1bb78dfb37751834b26fc",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 11,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-11.webp&w=1400&s=beab28f767336df02f632c5cb1dbfe69",
+      "name": "Wienerpølser",
+      "brand": "Gilde",
+      "variant": null,
+      "package": "520 g",
+      "category": "Kjøtt og fjørfe",
+      "conditions": [],
+      "basis": "package",
+      "priceOre": 6990,
+      "beforeOre": 9800,
+      "memberRequired": false,
+      "section": "FAKTISKE TILBUD",
+      "store": "MENY",
+      "id": "be833121e6474b71be5b44708ddefdcbaaa4542b0e6b312332fc5eaf48815bd2",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
+    },
+    {
+      "sourcePage": 11,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-11.webp&w=1400&s=beab28f767336df02f632c5cb1dbfe69",
+      "name": "Coca-Cola Original",
+      "brand": null,
+      "variant": null,
+      "package": "8 x 1,5 l",
+      "category": "Drikkevarer",
+      "conditions": [
+        "+ pant"
+      ],
+      "basis": "package",
+      "priceOre": 12900,
+      "beforeOre": null,
+      "memberRequired": false,
+      "section": "PRISHISTORIKK",
+      "store": "MENY",
+      "id": "5b9d59da031a49f2785a3525a199e3453d0bdd68cc463ff896bbdee448373f87",
+      "catalogId": "N7llx6GE",
+      "history": null,
+      "unitPrice": null,
+      "verifiedBy": "meny-flyer-v1",
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      }
     }
   ]
 }
