@@ -6467,6 +6467,271 @@
         "from": "2026-12-28",
         "to": "2026-12-31"
       }
+    },
+    {
+      "store": "KIWI",
+      "name": "Trumf-bonus på ALL fersk frukt og grønt",
+      "brand": null,
+      "package": null,
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "MEDLEMSFORDELER",
+      "conditions": [
+        "med KIWI PLUSS"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-1.webp&w=1400&s=8b41b8756c589a6287a66541a788cc31",
+      "unitPrice": null,
+      "history": null,
+      "memberRequired": true,
+      "memberBonusPct": 15,
+      "id": "63fdca1d3c97de7f734e81d0f37cdc39559a6f93ea2129c4572587613b64483b",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Evergood kaffe, filtermalt/hele bønner",
+      "brand": "Evergood",
+      "package": "500 g",
+      "basis": "package",
+      "priceOre": 7790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [
+        "EKSTRA PRESSET helt fram til 31. desember"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-12.webp&w=1400&s=793d0aee35b60e7b4009ea608ffa8daf",
+      "unitPrice": "pr. kg 155,80",
+      "history": null,
+      "id": "234ebee9fd0cf0782b4141be8bb8524d5516c6ab718956341476fc03d86a212b",
+      "beforeRangeOre": [
+        12290,
+        12900
+      ],
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Evergood kaffe, filtermalt/kokmalt",
+      "brand": "Evergood",
+      "package": "250 g",
+      "basis": "package",
+      "priceOre": 3990,
+      "beforeOre": 6990,
+      "category": "Drikkevarer",
+      "section": "FAKTISKE TILBUD",
+      "conditions": [
+        "EKSTRA PRESSET helt fram til 31. desember"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 12,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-12.webp&w=1400&s=793d0aee35b60e7b4009ea608ffa8daf",
+      "unitPrice": "pr. kg 159,60",
+      "history": null,
+      "id": "672cdba0168ddd6901c4b7fb031fc753d9dd182a9941a15d19bd18fe9134b5ab",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Clausthaler Original",
+      "brand": "Clausthaler",
+      "package": "0,33 liter, boks",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "+ pant"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-15.webp&w=1400&s=275376b5c029a5c94c42697ceb6d0b92",
+      "unitPrice": "pr. l 23,94",
+      "history": null,
+      "id": "df6eec3556364380e88829d38a17fe939264598595737adee1d7c767ab59ad3f",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Munkholm Original",
+      "brand": "Munkholm",
+      "package": "0,33 liter, boks",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "+ pant"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-15.webp&w=1400&s=275376b5c029a5c94c42697ceb6d0b92",
+      "unitPrice": "pr. l 23,94",
+      "history": null,
+      "id": "1ff3e04a40e990cdc86d2780f47b47d8f27383ce054e73f0bf65565a17711a7c",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Clausthaler Radler Lemon / Radler lite pear",
+      "brand": "Clausthaler",
+      "package": "0,33 liter, boks",
+      "basis": "package",
+      "priceOre": 790,
+      "beforeOre": null,
+      "category": "Drikkevarer",
+      "section": "PRISHISTORIKK",
+      "conditions": [
+        "+ pant"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 15,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-15.webp&w=1400&s=275376b5c029a5c94c42697ceb6d0b92",
+      "unitPrice": "pr. l 23,94",
+      "history": null,
+      "id": "9a51e6a5342adc9d95f73ff52016975d759cdac67d28f67452a7b586259b0d3f",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Bleieavtale",
+      "brand": "Libero, Pampers og Vilje",
+      "package": null,
+      "basis": "package",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Barn og baby",
+      "section": "MEDLEMSFORDELER",
+      "conditions": [
+        "på hver eneste pakke!",
+        "*Gjelder Libero, Pampers og Vilje bleiepakker.",
+        "*Digital avtale med KIWI PLUSS."
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-16.webp&w=1400&s=6ea8d06147b807ae74a535275ab1c27d",
+      "unitPrice": null,
+      "history": null,
+      "memberRequired": true,
+      "memberBonusPct": 50,
+      "id": "aa4a7ea271d991cf50c58500896bf70927fd9609c50d766990564d45befb8aca",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "KIWI",
+      "name": "Bind- og tampongavtale",
+      "brand": null,
+      "package": null,
+      "basis": "package",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Personlig pleie",
+      "section": "MEDLEMSFORDELER",
+      "conditions": [
+        "på hver eneste pakke!",
+        "*Gjelder alle bind-, tampong- og truseinnleggpakker.",
+        "*Digital avtale med KIWI PLUSS."
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 16,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAo-J9tll%2Fp-replacement-fVPAWiKq-16.webp&w=1400&s=6ea8d06147b807ae74a535275ab1c27d",
+      "unitPrice": null,
+      "history": null,
+      "memberRequired": true,
+      "memberBonusPct": 50,
+      "id": "074d14cbbc981247ca3d3cea4d3ba29efa06a7ea21dac47b577e666f2bc26591",
+      "catalogId": "Ao-J9tll",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "MENY",
+      "name": "Jacobs Utvalgte Plukk & Miks",
+      "brand": "Jacobs Utvalgte",
+      "package": null,
+      "basis": "unknown",
+      "priceOre": null,
+      "beforeOre": null,
+      "category": "Øvrige varer",
+      "section": "KAMPANJER",
+      "conditions": [
+        "ALLE PRODUKTER",
+        "33% AV SUMMEN TREKKES FRA I KASSEN"
+      ],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 1,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-1.webp&w=1400&s=71e47f95699c7b953e8c5e1ddb4154ec",
+      "unitPrice": null,
+      "history": null,
+      "campaignDiscountPct": 33,
+      "bundleLabel": "3 for 2",
+      "id": "441fbb12c7b7a0cfcb6d6a5e59d4a8238033db5f5fad7ae96c08ddefaac1bc9f",
+      "catalogId": "N7llx6GE",
+      "extraction": "aviski-v1"
+    },
+    {
+      "store": "MENY",
+      "name": "Morene-, perle- og polkapoteter",
+      "brand": "Bjertnæs & Hoel",
+      "package": "500-1500G",
+      "basis": "package",
+      "priceOre": 2990,
+      "beforeOre": null,
+      "category": "Frukt og grønt",
+      "section": "PRISHISTORIKK",
+      "conditions": [],
+      "period": {
+        "from": "2026-12-28",
+        "to": "2026-12-31"
+      },
+      "sourcePage": 4,
+      "sourceUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FN7llx6GE%2Fp-4.webp&w=1400&s=3521aca5b90e16f7ce0098eb367d2f9b",
+      "unitPrice": "19,93-59,80/KG",
+      "history": null,
+      "id": "5b707c9710cc37eca390e879e82c4acb9cf992a97888d20c657b4ce0fe0e3028",
+      "catalogId": "N7llx6GE",
+      "extraction": "aviski-v1"
     }
   ]
 }
